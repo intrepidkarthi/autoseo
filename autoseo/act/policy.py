@@ -39,6 +39,18 @@ from autoseo.core.config import settings
 MAX_POSTS_PER_DAY = 1
 MAX_POSTS_PER_WEEK = 7
 
+
+def posts_per_day() -> int:
+    """The daily cap, or a one-run burst from AUTOSEO_POST_BURST.
+
+    For catching up by hand, as on 2026-11-29 after three weeks with nothing written. The weekly
+    cap still holds, so a burst cannot publish more than a week's worth.
+    """
+    try:
+        return max(MAX_POSTS_PER_DAY, int(os.environ.get("AUTOSEO_POST_BURST") or 0))
+    except ValueError:
+        return MAX_POSTS_PER_DAY
+
 # On-page fixes, per run and per week. Small for two reasons. Each one is a commit against a page
 # that already earns impressions, so a bad batch is harder to unpick than a bad new page. And
 # changing twenty titles in a week destroys the ability to attribute any movement to any of them —
@@ -109,7 +121,7 @@ def post_budget() -> tuple[int, str]:
     week = ledger.shipped_since(ledger.Kind.POST, days=7)
     queued = len(ledger.planned(ledger.Kind.POST))
 
-    day_left = MAX_POSTS_PER_DAY - today - queued
+    day_left = posts_per_day() - today - queued
     week_left = MAX_POSTS_PER_WEEK - week - queued
     budget = max(0, min(day_left, week_left))
 

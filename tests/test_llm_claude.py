@@ -1,4 +1,4 @@
-"""The Claude writer: which provider answers, and what a refusal does to the run.
+"""The Claude writer: what it is sent, and what a refusal does to the run.
 
 No test here starts the CLI. `subprocess.run` is replaced, so the suite needs neither a login nor
 the network.
@@ -7,19 +7,14 @@ from __future__ import annotations
 
 import json
 import subprocess
-from dataclasses import replace
-
 import pytest
 
 from autoseo.compose import llm
-from autoseo.core import config
 
 
 @pytest.fixture
 def claude(monkeypatch):
     """Point the settings at a Claude token and the CLI at a scripted reply."""
-    monkeypatch.setattr(llm, "settings", replace(config.settings, claude_oauth_token="tok",
-                                                 llm_provider=""))
     monkeypatch.setattr(llm, "_CLAUDE_DEAD", "")
     monkeypatch.setattr(llm.shutil, "which", lambda _: "/usr/bin/claude")
     calls = []
@@ -31,18 +26,6 @@ def claude(monkeypatch):
         monkeypatch.setattr(llm.subprocess, "run", run)
         return calls
     return script
-
-
-def test_a_claude_token_makes_claude_the_writer(monkeypatch):
-    monkeypatch.setattr(llm, "settings", replace(config.settings, claude_oauth_token="tok",
-                                                 llm_provider=""))
-    assert llm.provider() == "claude"
-    monkeypatch.setattr(llm, "settings", replace(config.settings, claude_oauth_token="",
-                                                 llm_provider=""))
-    assert llm.provider() == "gemini"
-    monkeypatch.setattr(llm, "settings", replace(config.settings, claude_oauth_token="tok",
-                                                 llm_provider="gemini"))
-    assert llm.provider() == "gemini"
 
 
 def test_the_writer_gets_the_prompt_on_stdin_and_no_tools(claude):

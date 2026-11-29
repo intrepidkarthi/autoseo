@@ -101,7 +101,7 @@ def run(dry_run: bool = False) -> Applied:
             result.dropped.append(f"#{item.id} {item.title}")
             continue
 
-        if item.kind == ledger.Kind.POST and posts_today >= policy.MAX_POSTS_PER_DAY:
+        if item.kind == ledger.Kind.POST and posts_today >= policy.posts_per_day():
             print(f"  holding #{item.id} — {posts_today} post(s) already published today")
             continue
 

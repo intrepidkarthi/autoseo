@@ -45,10 +45,6 @@ on:
         description: "Sitemap URLs to inspect this run (156 total, quota 2000/day)"
         required: false
         default: "200"
-      aeo_tier:
-        description: "AEO panel tier: core | extended | all | skip (default: weekly, on Mondays)"
-        required: false
-        default: ""
       backfill:
         description: "One-time: pull the full 16-month GSC history (true/false)"
         required: false
@@ -132,7 +128,7 @@ jobs:
 
       # The writer. Articles, retitles, FAQs and translations go through `claude -p` on the
       # subscription token, not a metered key: the Gemini key's prepaid credit ran out on
-      # 2026-11-06 and nothing was written for three weeks. Gemini stays for the AEO panel only.
+      # 2026-11-06 and nothing was written for three weeks. Gemini is gone entirely.
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code
 
@@ -141,7 +137,6 @@ jobs:
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # Optional; without it PageSpeed answers 429 and the audit skips Core Web Vitals.
           PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
@@ -166,29 +161,9 @@ jobs:
           PSI=0; if [ "$(date -u +%u)" = "7" ]; then PSI=10; fi
           autoseo audit --psi "$PSI" || echo "::warning::audit failed — continuing"
 
-          # The AEO panel costs a few minutes of free-tier quota and moves slowly. Weekly is
-          # enough to keep the outreach list current; the input overrides it on demand.
-          #
-          # Two days, not one, and the second is what keeps the composer supplied. `core` alone is
-          # ten questions, and by 2026-08-29 the loop had written an article for every gap they
-          # surfaced — the answer-engine arm then produced nothing for three days while twelve
-          # `extended` questions sat in panel.yaml having never been asked once. A gap pool that
-          # never refills is a pool that empties.
-          #
-          # `frontier` stays out of the rotation on purpose (see cli.py): it measures a cluster the
-          # site has no foothold in, which is a strategy question, not a trend. That is why this
-          # names the tiers rather than using `all`.
-          #
-          # Quota: (10 core + 30 extended) x 3 repeats = 120 calls/week, ~520/month. This panel is now
-          # the only Gemini consumer (Claude writes), and a 402 raises a CI error and turns the run
-          # red rather than thirty warnings.
-          TIER="${{ github.event.inputs.aeo_tier }}"
-          if [ -z "$TIER" ] && [ "$(date -u +%u)" = "1" ]; then TIER=core; fi
-          if [ -z "$TIER" ] && [ "$(date -u +%u)" = "4" ]; then TIER=extended; fi
-          if [ -n "$TIER" ] && [ "$TIER" != "skip" ]; then
-            autoseo aeo --tier "$TIER" || echo "::warning::AEO panel failed — continuing"
-            autoseo outreach || true
-          fi
+          # The AEO panel (`autoseo aeo`) left this workflow on 2026-11-29 with the rest of Gemini:
+          # it asks Google's answer engine, so it cannot run on Claude, and the key was not worth
+          # paying for. The gaps it already recorded still feed the composer. Run it by hand if needed.
 
           # The listing check, weekly: are the roundups that list DailyVox still listing it? It reads
           # third-party pages, which is why it lives in this job and never in `apply`. Its findings go
@@ -375,5 +350,5 @@ jobs:
         run: |
           echo "::error::the model refused to compose this run (see the plan job's annotations)."
           echo "::error::Claude: a usage cap clears on its own; an auth error means replacing"
-          echo "::error::CLAUDE_CODE_OAUTH_TOKEN (run \`claude setup-token\`). Gemini: top up or swap the key."
+          echo "::error::CLAUDE_CODE_OAUTH_TOKEN (run \`claude setup-token\`)."
           exit 1

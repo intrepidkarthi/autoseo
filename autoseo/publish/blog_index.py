@@ -52,20 +52,21 @@ ENTRY = """<a href="/blog/{slug}" class="blog-list-item">
         </a>"""
 
 
-def build_entry(slug: str, title: str, description: str, cluster: str = "voice") -> str:
+def build_entry(slug: str, title: str, description: str, cluster: str = "voice",
+                day: dt.date | None = None) -> str:
     tag_class, tag_label = TAG_FOR_CLUSTER.get(cluster, TAG_FOR_CLUSTER["voice"])
     return ENTRY.format(
         slug=slug,
         tag_class=tag_class,
         tag_label=tag_label,
-        date=dt.date.today().strftime("%B %-d, %Y"),
+        date=(day or dt.date.today()).strftime("%B %-d, %Y"),
         title=htmllib.escape(title),
         description=htmllib.escape(description),
     )
 
 
 def insert(index_html: str, slug: str, title: str, description: str,
-           cluster: str = "voice") -> str:
+           cluster: str = "voice", day: dt.date | None = None) -> str:
     """Return the index with the new post inserted above the current first entry.
 
     Anchors on the first existing entry rather than on a container element or a marker comment:
@@ -85,7 +86,7 @@ def insert(index_html: str, slug: str, title: str, description: str,
         )
 
     indent = re.match(r"[ \t]*", match.group(0)).group(0)
-    entry = build_entry(slug, title, description, cluster)
+    entry = build_entry(slug, title, description, cluster, day)
     block = indent + entry + "\n" + indent
     return index_html[: match.start()] + block + index_html[match.start():].lstrip(" \t")
 

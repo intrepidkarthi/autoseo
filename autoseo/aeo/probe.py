@@ -167,6 +167,20 @@ def _ask(question: str, model: str) -> tuple[str, list[tuple[str, str]]]:
     return text, citations
 
 
+_BILLING_REPORTED = False
+
+
+def billing_alarm(detail: str) -> None:
+    """Say once, as a CI error, that the Gemini key has no credit left. Manual runs only now:
+    the panel left the nightly workflow with the rest of Gemini on 2026-11-29."""
+    global _BILLING_REPORTED
+    if _BILLING_REPORTED:
+        return
+    _BILLING_REPORTED = True
+    print("::error title=Gemini credits exhausted::The Gemini API key returned 402 — prepaid "
+          "credits are depleted. Detail: " + detail[:160])
+
+
 def list_models() -> None:
     """Ask the API which models exist rather than guessing an ID.
 
@@ -219,7 +233,6 @@ def run(tier: str = "core", model: str = DEFAULT_MODEL, repeats: int = REPEATS,
             except (httpx.HTTPError, RuntimeError) as exc:
                 if "Gemini 402" in str(exc):
                     # No credit is not a flaky answer. Every remaining call fails identically.
-                    from autoseo.compose.llm import billing_alarm
                     billing_alarm(str(exc))
                     out_of_credit = True
                     break

@@ -86,7 +86,18 @@ def _align_slug(markdown: str, slug: str) -> str:
     return markdown[:m.start(1)] + front + markdown[m.end(1):]
 
 
-def render(changes: dict[str, str]) -> dict[str, str]:
+def publish_day(markdown: str) -> dt.date | None:
+    """The `date:` a hand-queued article carries in its frontmatter, if any.
+
+    For a catch-up batch, so five posts written on one morning do not all claim the same day on the
+    index and in the sitemap. The renderer ignores the key; only the index card and `lastmod` use it.
+    """
+    m = FRONTMATTER.match(markdown)
+    found = m and re.search(r"^date:\s*\"?(\d{4}-\d{2}-\d{2})", m.group(1), re.M)
+    return dt.date.fromisoformat(found.group(1)) if found else None
+
+
+def render(changes: dict[str, str], day: dt.date | None = None) -> dict[str, str]:
     """Render the site's articles with `changes` ({slug: markdown}) applied.
 
     Returns {repo_path: content} covering the changed markdown, every rendered page, and the
@@ -192,7 +203,7 @@ def render(changes: dict[str, str]) -> dict[str, str]:
             live = site.read_text(articles_path) or ""
             files[articles_path] = sitemaps.with_lastmod(
                 sitemap.read_text(encoding="utf-8"),
-                day=dt.date.today().isoformat(),
+                day=(day or dt.date.today()).isoformat(),
                 fresh={f"{settings.site.rstrip('/')}/blog/{slug}" for slug in changes},
                 carry=sitemaps.lastmods(live),
             )
@@ -220,7 +231,8 @@ def publish(draft: Draft, dry_run: bool = False) -> str:
     if site.exists(f"{site.content_dir()}/{draft.slug}.md"):
         log.warning("%s.md exists but renders no page — replacing the orphaned source", draft.slug)
 
-    files = render({draft.slug: draft.markdown})
+    day = publish_day(draft.markdown)
+    files = render({draft.slug: draft.markdown}, day=day)
 
     # Link it from the index. Nothing in the site repo generates that file, so without this step the
     # page exists and is completely unreachable by a reader — which is exactly how the first
@@ -231,7 +243,7 @@ def publish(draft: Draft, dry_run: bool = False) -> str:
         raise RuntimeError(f"{index_path} not found — cannot link the new post")
     files[index_path] = blog_index.insert(
         index, draft.slug, draft.title, draft.description,
-        cluster=blog_index.cluster_from_markdown(draft.markdown),
+        cluster=blog_index.cluster_from_markdown(draft.markdown), day=day,
     )
 
     return site.commit(
