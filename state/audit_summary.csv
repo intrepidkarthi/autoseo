@@ -249,3 +249,11 @@ date,check_name,n
 2026-11-29,orphan-page,1
 2026-11-29,thin-content,5
 2026-11-29,title-length,25
+2026-11-30,_pages,180
+2026-11-30,description-length,50
+2026-11-30,heading-skip,33
+2026-11-30,image-missing-alt,132
+2026-11-30,link-to-redirect,2
+2026-11-30,orphan-page,1
+2026-11-30,thin-content,5
+2026-11-30,title-length,25
