@@ -8,7 +8,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog,heading-skip,notice,h2 -> h4
 2026-12-03,https://getdailyvox.com/blog,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/adhd-voice-journaling-protocol,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/adhd-voice-journaling-protocol,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/ai-journal-that-works-offline,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/ai-journaling-2026,description-length,warning,160 chars (want 70-158)
 2026-12-03,https://getdailyvox.com/blog/ai-journaling-2026,image-missing-alt,notice,1 image(s)
@@ -21,7 +20,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog/best-free-journal-app,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/best-free-journal-app,title-length,warning,70 chars (want 10-62)
 2026-12-03,https://getdailyvox.com/blog/best-journal-app-for-adhd,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/best-journal-app-for-adhd,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/best-journal-app-for-adhd,title-length,warning,69 chars (want 10-62)
 2026-12-03,https://getdailyvox.com/blog/best-journal-app-for-couples,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/best-journal-app-for-men,image-missing-alt,notice,1 image(s)
@@ -34,7 +32,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog/best-journal-app-without-subscription,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/best-offline-journal-app,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/best-voice-journal-app,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/best-voice-journal-app,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/body-twin-healthkit-watch,heading-skip,notice,h2 -> h4
 2026-12-03,https://getdailyvox.com/blog/body-twin-healthkit-watch,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/body-twin-v1-5-what-shipped,description-length,warning,229 chars (want 70-158)
@@ -134,7 +131,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog/on-device-ai-without-apple-frameworks,description-length,warning,190 chars (want 70-158)
 2026-12-03,https://getdailyvox.com/blog/on-device-ai-without-apple-frameworks,heading-skip,notice,h2 -> h4
 2026-12-03,https://getdailyvox.com/blog/on-device-ai-without-apple-frameworks,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/page/6,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/retrieval-that-worked-in-demos,description-length,warning,181 chars (want 70-158)
 2026-12-03,https://getdailyvox.com/blog/retrieval-that-worked-in-demos,heading-skip,notice,h2 -> h4
 2026-12-03,https://getdailyvox.com/blog/retrieval-that-worked-in-demos,image-missing-alt,notice,1 image(s)
@@ -142,7 +138,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog/science-of-talking-to-yourself,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/science-of-voice-journaling,description-length,warning,161 chars (want 70-158)
 2026-12-03,https://getdailyvox.com/blog/science-of-voice-journaling,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/science-of-voice-journaling,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/search-journal-by-meaning,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/signs-your-journal-app-is-selling-your-data,description-length,warning,161 chars (want 70-158)
 2026-12-03,https://getdailyvox.com/blog/signs-your-journal-app-is-selling-your-data,image-missing-alt,notice,1 image(s)
@@ -167,7 +162,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog/voice-journaling-vs-therapy,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/voice-journaling-vs-therapy,title-length,warning,68 chars (want 10-62)
 2026-12-03,https://getdailyvox.com/blog/voice-journaling-why-speaking-beats-typing,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/voice-journaling-why-speaking-beats-typing,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/voice-journaling-why-speaking-beats-typing,title-length,warning,71 chars (want 10-62)
 2026-12-03,https://getdailyvox.com/blog/voice-to-text-journal,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/what-is-mood-tracking,image-missing-alt,notice,1 image(s)
@@ -177,7 +171,6 @@ date,url,check_name,severity,detail
 2026-12-03,https://getdailyvox.com/blog/what-is-the-best-journaling-app-for-someone-with-adhd-who-ha,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/what-is-voice-journaling,description-length,warning,163 chars (want 70-158)
 2026-12-03,https://getdailyvox.com/blog/what-is-voice-journaling,image-missing-alt,notice,1 image(s)
-2026-12-03,https://getdailyvox.com/blog/what-is-voice-journaling,link-to-redirect,notice,/blog/voice-journal-for-adhd -> /blog/adhd-voice-journaling-protocol
 2026-12-03,https://getdailyvox.com/blog/why-95-percent-ai-journals-not-on-device,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/why-your-journal-app-shouldnt-need-internet,image-missing-alt,notice,1 image(s)
 2026-12-03,https://getdailyvox.com/blog/your-journal-app-should-predict-not-just-record,description-length,warning,161 chars (want 70-158)
