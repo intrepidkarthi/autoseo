@@ -17,8 +17,15 @@ SITE = "https://getdailyvox.com"
 DATE = (dt.date.today() - dt.timedelta(days=5)).isoformat()
 
 
-def seed(conn, page, *, imp, clicks=0, pos, queries=(), indexed=True):
+OLD = (dt.date.today() - dt.timedelta(days=200)).isoformat()
+
+
+def seed(conn, page, *, imp, clicks=0, pos, queries=(), indexed=True, first_seen=OLD):
     url = f"{SITE}/blog/{page}"
+    conn.execute(
+        "INSERT INTO url_inventory (url, cluster, in_sitemap, first_seen) VALUES (?,?,1,?)",
+        (url, "blog", first_seen),
+    )
     conn.execute(
         "INSERT INTO gsc_page_daily (date, page, clicks, impressions, position) VALUES (?,?,?,?,?)",
         (DATE, url, clicks, imp, pos),
@@ -123,4 +130,39 @@ def test_winner_that_redirects_would_chain_or_loop(db, live):
     redirect points back at the live page. A permanent redirect cycle, shipped unattended."""
     winner, loser = pair(db, live)
     live.add(winner)
+    assert consolidate.candidates() == []
+
+
+# --- guards added 2026-12-10, after four of the five 29 Nov posts were merged inside a fortnight --
+
+def test_young_loser_is_not_judged_against_a_full_window(db, live):
+    from autoseo.core.db import session
+
+    young = (dt.date.today() - dt.timedelta(days=10)).isoformat()
+    qs = ["query 0", "query 1"]
+    with session() as conn:
+        seed(conn, "a-winner", imp=1721, pos=12.5, queries=qs)
+        seed(conn, "b-loser", imp=14, pos=12.6, queries=qs, first_seen=young)
+        conn.commit()
+    assert consolidate.candidates() == []
+
+
+def test_loser_missing_from_inventory_counts_as_young(db, live):
+    from autoseo.core.db import session
+
+    pair(db, live, shared=5)
+    with session() as conn:
+        conn.execute("DELETE FROM url_inventory WHERE url LIKE '%b-loser'")
+        conn.commit()
+    assert consolidate.candidates() == []
+
+
+def test_paginated_listing_is_never_a_winner(db, live):
+    from autoseo.core.db import session
+
+    qs = ["query 0", "query 1", "query 2"]
+    with session() as conn:
+        seed(conn, "page/3", imp=162, pos=7.1, queries=qs)
+        seed(conn, "voice-journal-app-that-finds-patterns", imp=14, pos=8.2, queries=qs)
+        conn.commit()
     assert consolidate.candidates() == []

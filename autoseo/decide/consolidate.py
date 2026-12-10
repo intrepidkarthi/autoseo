@@ -57,6 +57,21 @@ DOMINANT_SHARED_QUERIES = 2
 DOMINANT_IMPRESSION_RATIO = 10.0
 DOMINANT_MAX_LOSER_CLICKS = 1
 
+# Nothing young, the same month and a half the declined arm gives a page. Added 2026-12-10: four of
+# the five posts published on 29 Nov were 301'd between 5 and 10 Dec, each judged on 9-14
+# impressions from its first week against a winner's full 90 days. A ratio between a week and a
+# quarter measures age, not duplication. Fail-closed: a page with no first_seen is treated as new.
+MERGE_MIN_PAGE_AGE_DAYS = 45
+
+# Both sides must be articles. /blog/page/3 is a paginated listing that ranks only because it
+# quotes the excerpts of the posts on it, and on 5-6 Dec two articles were 301'd to it. The page's
+# contents shift with every new post, so the redirect would soon point at neither of them.
+_ARTICLE = re.compile(r"^https://getdailyvox\.com/blog/(?!page/|tag/|category/)[^/?#]+/?$")
+
+
+def _is_article(url: str) -> bool:
+    return bool(_ARTICLE.match(url))
+
 
 @dataclass
 class Merge:
@@ -148,11 +163,16 @@ def candidates(days: int = 90) -> list[Merge]:
             """,
             (start, end, start, end, DOMINANT_SHARED_QUERIES),
         ).fetchall()
+        first_seen = {r["url"]: r["first_seen"] for r in
+                      conn.execute("SELECT url, first_seen FROM url_inventory")}
+    age_cutoff = (dt.date.today() - dt.timedelta(days=MERGE_MIN_PAGE_AGE_DAYS)).isoformat()
 
     for row in overlaps:
         pa, pb = row["pa"], row["pb"]
         if pa not in pages or pb not in pages:
             continue
+        if not (_is_article(pa) and _is_article(pb)):
+            continue                       # a listing page is not a duplicate of anything
         a_imp, a_clk, a_pos, a_idx = pages[pa]
         b_imp, b_clk, b_pos, b_idx = pages[pb]
 
@@ -168,6 +188,8 @@ def candidates(days: int = 90) -> list[Merge]:
 
         if not l_imp:
             continue                       # a page drawing nothing is not splitting anything
+        if not (first_seen.get(loser) or "9999") <= age_cutoff:
+            continue                       # too young to compare against a full window
         ratio = w_imp / l_imp
         ordinary = (row["shared"] >= MIN_SHARED_QUERIES
                     and l_clk <= MAX_LOSER_CLICKS
