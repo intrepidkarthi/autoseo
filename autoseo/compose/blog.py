@@ -36,7 +36,9 @@ recogniser and requests no internet permission at all. There is a "Digital Twin"
 writer's emotional patterns locally. iPhone has optional iCloud sync between Apple devices; Android
 has no sync, and nothing syncs between iPhone and Android (an encrypted backup file moves a journal
 between phones). There is no web, Mac or Windows app. Android does not have the on-device AI chat,
-health data or photo attachments that iPhone has.
+health data or photo attachments that iPhone has. Both apps can send journaling reminders. On
+iPhone there is also a Face ID / Touch ID lock, weekly journaling goals, and a suggested mood on
+each entry that the writer can change with one tap.
 
 Never claim: a web or desktop version, sync between iPhone and Android, AI chat, health data or
 photos on Android, any feature not listed above. Never mention pricing beyond "free". Never mention
