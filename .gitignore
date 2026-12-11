@@ -52,3 +52,6 @@ state/kit/
 
 # Hand-written article drafts, same reason: unpublished copy in a public repo is published copy.
 state/drafts/
+
+# daily-article scratch drafts
+drafts/
