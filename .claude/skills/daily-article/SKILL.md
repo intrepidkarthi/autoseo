@@ -34,8 +34,9 @@ Stop, and report why, if any of these is true:
 - `.venv/bin/autoseo index-corpus --from-live` indexes 0 pages. Without the corpus the duplication
   check passes everything, so nothing gets written unchecked.
 
-If you stop here, still run the setup checks in step 7 (`git push --dry-run`) so a broken
-environment shows up on a quiet day rather than a busy one.
+If you stop here, still run `.venv/bin/autoseo index-corpus --from-live` and
+`git push --dry-run origin main`, and report both results. A broken environment (no network to the
+site, no push access) should show up on a quiet day, not on the day there is an article to ship.
 
 ## 2. Pick the topic
 
