@@ -1,6 +1,6 @@
 date,url,check_name,severity,detail
 2026-12-11,https://getdailyvox.com/,heading-skip,notice,h2 -> h4
-2026-12-11,https://getdailyvox.com/,image-missing-alt,notice,8 image(s)
+2026-12-11,https://getdailyvox.com/,image-missing-alt,notice,3 image(s)
 2026-12-11,https://getdailyvox.com/about,description-length,warning,161 chars (want 70-158)
 2026-12-11,https://getdailyvox.com/about,heading-skip,notice,h2 -> h4
 2026-12-11,https://getdailyvox.com/about,image-missing-alt,notice,1 image(s)
@@ -9,6 +9,7 @@ date,url,check_name,severity,detail
 2026-12-11,https://getdailyvox.com/blog,image-missing-alt,notice,1 image(s)
 2026-12-11,https://getdailyvox.com/blog/adhd-voice-journaling-protocol,image-missing-alt,notice,1 image(s)
 2026-12-11,https://getdailyvox.com/blog/ai-journal-that-works-offline,image-missing-alt,notice,1 image(s)
+2026-12-11,https://getdailyvox.com/blog/ai-journal-that-writes-back,title-length,warning,67 chars (want 10-62)
 2026-12-11,https://getdailyvox.com/blog/ai-journaling-2026,description-length,warning,160 chars (want 70-158)
 2026-12-11,https://getdailyvox.com/blog/ai-journaling-2026,image-missing-alt,notice,1 image(s)
 2026-12-11,https://getdailyvox.com/blog/ai-journaling-2026,title-length,warning,72 chars (want 10-62)
@@ -118,6 +119,7 @@ date,url,check_name,severity,detail
 2026-12-11,https://getdailyvox.com/blog/journal-app-privacy-labels-explained,image-missing-alt,notice,1 image(s)
 2026-12-11,https://getdailyvox.com/blog/journal-every-day-90-days,description-length,warning,160 chars (want 70-158)
 2026-12-11,https://getdailyvox.com/blog/journal-every-day-90-days,image-missing-alt,notice,1 image(s)
+2026-12-11,https://getdailyvox.com/blog/journaling-app-that-calls-you,title-length,warning,64 chars (want 10-62)
 2026-12-11,https://getdailyvox.com/blog/journaling-for-couples,image-missing-alt,notice,1 image(s)
 2026-12-11,https://getdailyvox.com/blog/llm-that-cannot-cite-what-it-did-not-read,description-length,warning,174 chars (want 70-158)
 2026-12-11,https://getdailyvox.com/blog/llm-that-cannot-cite-what-it-did-not-read,heading-skip,notice,h2 -> h4
@@ -198,7 +200,7 @@ date,url,check_name,severity,detail
 2026-12-11,https://getdailyvox.com/faq,heading-skip,notice,h2 -> h4
 2026-12-11,https://getdailyvox.com/faq,image-missing-alt,notice,1 image(s)
 2026-12-11,https://getdailyvox.com/featured,heading-skip,notice,h2 -> h4
-2026-12-11,https://getdailyvox.com/featured,image-missing-alt,notice,1 image(s)
+2026-12-11,https://getdailyvox.com/featured,image-missing-alt,notice,133 image(s)
 2026-12-11,https://getdailyvox.com/for-students,description-length,warning,217 chars (want 70-158)
 2026-12-11,https://getdailyvox.com/for-students,heading-skip,notice,h2 -> h4
 2026-12-11,https://getdailyvox.com/for-students,image-missing-alt,notice,1 image(s)
