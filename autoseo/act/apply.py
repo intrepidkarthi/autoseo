@@ -91,6 +91,9 @@ def run(dry_run: bool = False) -> Applied:
 
     # --- composed items
     posts_today = ledger.shipped_today(ledger.Kind.POST)
+    # Slugs of posts that did not go out this run. A link to one of them would point at a 404:
+    # on 2026-12-11 three hand-queued links shipped while the daily cap held their posts back.
+    unpublished: set[str] = set()
 
     for item in ledger.planned():
         if _stale(item):
@@ -103,6 +106,11 @@ def run(dry_run: bool = False) -> Applied:
 
         if item.kind == ledger.Kind.POST and posts_today >= policy.posts_per_day():
             print(f"  holding #{item.id} — {posts_today} post(s) already published today")
+            unpublished.add(item.meta.get("slug", ""))
+            continue
+
+        if item.kind == ledger.Kind.LINK and item.meta.get("target_slug") in unpublished:
+            print(f"  holding #{item.id} — its target /blog/{item.meta['target_slug']} is not live yet")
             continue
 
         try:
@@ -205,6 +213,8 @@ def run(dry_run: bool = False) -> Applied:
 
         except Exception as exc:  # noqa: BLE001 — record it against the item and keep going
             log.error("%s #%s failed: %s", item.kind, item.id, exc)
+            if item.kind == ledger.Kind.POST:
+                unpublished.add(item.meta.get("slug", ""))
             if not dry_run:
                 ledger.fail(item.id, str(exc))
             result.failed.append(f"#{item.id} {item.title}: {str(exc)[:120]}")
