@@ -132,6 +132,7 @@ date,url,check_name,severity,detail
 2026-12-12,https://getdailyvox.com/blog/on-device-ai-without-apple-frameworks,description-length,warning,190 chars (want 70-158)
 2026-12-12,https://getdailyvox.com/blog/on-device-ai-without-apple-frameworks,heading-skip,notice,h2 -> h4
 2026-12-12,https://getdailyvox.com/blog/on-device-ai-without-apple-frameworks,image-missing-alt,notice,1 image(s)
+2026-12-12,https://getdailyvox.com/blog/on-device-transcription-without-cloud,title-length,warning,67 chars (want 10-62)
 2026-12-12,https://getdailyvox.com/blog/retrieval-that-worked-in-demos,description-length,warning,181 chars (want 70-158)
 2026-12-12,https://getdailyvox.com/blog/retrieval-that-worked-in-demos,heading-skip,notice,h2 -> h4
 2026-12-12,https://getdailyvox.com/blog/retrieval-that-worked-in-demos,image-missing-alt,notice,1 image(s)
