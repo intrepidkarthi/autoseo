@@ -44,6 +44,9 @@ date,url,check_name,severity,detail
 2026-12-16,https://getdailyvox.com/blog/constellation-update,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/constellation-update,title-length,warning,63 chars (want 10-62)
 2026-12-16,https://getdailyvox.com/blog/dailyvox-on-android,description-length,warning,162 chars (want 70-158)
+2026-12-16,https://getdailyvox.com/blog/dailyvox-time-capsule,heading-skip,notice,h2 -> h4
+2026-12-16,https://getdailyvox.com/blog/dailyvox-time-capsule,image-missing-alt,notice,1 image(s)
+2026-12-16,https://getdailyvox.com/blog/dailyvox-time-capsule,title-length,warning,68 chars (want 10-62)
 2026-12-16,https://getdailyvox.com/blog/dailyvox-vs-audio-diary,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/dailyvox-vs-bear,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/dailyvox-vs-calmplot,description-length,warning,184 chars (want 70-158)
@@ -121,6 +124,8 @@ date,url,check_name,severity,detail
 2026-12-16,https://getdailyvox.com/blog/journal-every-day-90-days,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/journaling-app-that-calls-you,title-length,warning,64 chars (want 10-62)
 2026-12-16,https://getdailyvox.com/blog/journaling-for-couples,image-missing-alt,notice,1 image(s)
+2026-12-16,https://getdailyvox.com/blog/letter-to-future-self,heading-skip,notice,h2 -> h4
+2026-12-16,https://getdailyvox.com/blog/letter-to-future-self,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/llm-that-cannot-cite-what-it-did-not-read,description-length,warning,174 chars (want 70-158)
 2026-12-16,https://getdailyvox.com/blog/llm-that-cannot-cite-what-it-did-not-read,heading-skip,notice,h2 -> h4
 2026-12-16,https://getdailyvox.com/blog/llm-that-cannot-cite-what-it-did-not-read,image-missing-alt,notice,1 image(s)
@@ -175,6 +180,9 @@ date,url,check_name,severity,detail
 2026-12-16,https://getdailyvox.com/blog/what-is-voice-journaling,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/why-95-percent-ai-journals-not-on-device,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/blog/why-your-journal-app-shouldnt-need-internet,image-missing-alt,notice,1 image(s)
+2026-12-16,https://getdailyvox.com/blog/year-in-pixels-mood-calendar,heading-skip,notice,h2 -> h4
+2026-12-16,https://getdailyvox.com/blog/year-in-pixels-mood-calendar,image-missing-alt,notice,1 image(s)
+2026-12-16,https://getdailyvox.com/blog/year-in-pixels-mood-calendar,title-length,warning,66 chars (want 10-62)
 2026-12-16,https://getdailyvox.com/blog/your-journal-app-should-predict-not-just-record,description-length,warning,161 chars (want 70-158)
 2026-12-16,https://getdailyvox.com/blog/your-journal-app-should-predict-not-just-record,image-missing-alt,notice,1 image(s)
 2026-12-16,https://getdailyvox.com/changelog,image-missing-alt,notice,1 image(s)
