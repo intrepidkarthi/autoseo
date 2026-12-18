@@ -21,7 +21,7 @@ RENDERED = """<!DOCTYPE html>
 HAND_BUILT = """<!DOCTYPE html>
 <html lang="en"><head>
 <title>Older Post</title>
-<meta property="og:image" content="https://getdailyvox.com/og-image.png">
+<meta property="og:image" content="https://getdailyvox.com/og-image.png?v=1211">
 <meta name="twitter:card" content="summary_large_image">
 </head><body>hi</body></html>"""
 
@@ -33,7 +33,7 @@ def _meta(doc: str, attr: str, key: str) -> str | None:
 
 def test_a_rendered_page_gains_the_card():
     out = social.insert(RENDERED)
-    assert _meta(out, "property", "og:image") == "https://getdailyvox.com/og-image.png"
+    assert _meta(out, "property", "og:image") == "https://getdailyvox.com/og-image.png?v=1211"
     assert _meta(out, "name", "twitter:card") == "summary_large_image"
 
 
@@ -95,3 +95,17 @@ def test_the_image_meets_googles_discover_floor():
     w, h = int(social.WIDTH), int(social.HEIGHT)
     assert w >= 1200
     assert w * h > 300_000
+
+
+def test_a_page_with_its_own_card_keeps_it():
+    """A launch post carries a card made for it; the site card must not overwrite it."""
+    own = HAND_BUILT.replace("https://getdailyvox.com/og-image.png?v=1211",
+                             "https://getdailyvox.com/img/og/launch.png?v=1")
+    out = social.insert(own)
+    assert _meta(out, "property", "og:image") == "https://getdailyvox.com/img/og/launch.png?v=1"
+    assert social.insert(out) == out
+
+
+def test_an_unversioned_site_card_is_moved_to_the_versioned_url():
+    old = HAND_BUILT.replace("og-image.png?v=1211", "og-image.png")
+    assert _meta(social.insert(old), "property", "og:image") == "https://getdailyvox.com/og-image.png?v=1211"

@@ -36,7 +36,10 @@ log = get_logger(__name__)
 #: 300,000-pixel floor, though at 1.91:1 it is the Open Graph ratio rather than the 16:9 Google asks
 #: for in Discover. Left as it is: it is the image the other 134 pages already use, and having the
 #: loop invent a second, differently-shaped one is not a way to make the site more coherent.
-IMAGE = "og-image.png"
+IMAGE = "og-image.png?v=1211"
+#: A page that names its own card (not og-image.png) keeps it: refreshing it to the site card would
+#: undo a launch post's bespoke image every time the loop touched the page.
+_OWN_CARD = re.compile(r'(og|twitter):image"\s+content="(?![^"]*/og-image\.png)[^"]+"', re.I)
 WIDTH, HEIGHT = "1200", "630"
 
 _HEAD_END = re.compile(r"\s*</head>", re.I)
@@ -70,7 +73,10 @@ def insert(doc: str) -> str:
     stays wrong on every page that already has one.
     """
     updated, added = doc, []
+    own = bool(_OWN_CARD.search(doc))
     for pattern, rendered in tags():
+        if own and ('og:image"' in rendered or 'twitter:image"' in rendered) and pattern.search(updated):
+            continue
         if pattern.search(updated):
             updated = pattern.sub(rendered, updated, count=1)
         else:
