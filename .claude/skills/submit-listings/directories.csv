@@ -1,7 +1,13 @@
 domain,name,category,submit_url,price,link,needs_backlink,dr,http,sources,state
+github.com/topics,GitHub Showcase,open source / dev,https://github.com/topics,free,nofollow,,97,200,krsna,todo
+n8n.io,n8n Integrations,open source / dev,https://n8n.io/integrations,free,dofollow,,90,200,krsna,todo
+opencollective.com,Open Collective,open source / dev,https://opencollective.com,free,nofollow,,89,200,krsna,todo
+pipedream.com,Pipedream Sources,open source / dev,https://pipedream.com/apps,free,nofollow,,83,200,krsna,todo
 apt.izzysoft.de,IzzyOnDroid,open source / dev,,free,,,,200,ours,todo
-changelog.com,,open source / dev,https://changelog.com/news/submit,free,dofollow,,,200,linkdr,todo
-devhunt.org,DevHunt,open source / dev,https://devhunt.org/account/tools/new,free,dofollow,,,200,linkdr+oiov+corey,todo
+changelog.com,,open source / dev,https://changelog.com/news/submit,free,dofollow,,,200,linkdr+krsna,todo
+chromewebstore.google.com,Chrome Web Store,open source / dev,https://chromewebstore.google.com/,free,,,,200,cmo,todo
+codepen.io,CodePen,open source / dev,https://codepen.io/,free,,,,403,cmo,todo
+devhunt.org,DevHunt,open source / dev,https://devhunt.org/account/tools/new,free,dofollow,,,200,linkdr+oiov+corey+cmo+krsna,todo
 github.com/anil-matcha/awesome-open-source-saas-alternatives,,awesome list,https://github.com/Anil-matcha/awesome-open-source-saas-alternatives/blob/main/CONTRIBUTING.md,free,nofollow,,,200,linkdr,todo
 github.com/arindam200/awesome-ai-apps,,awesome list,https://github.com/Arindam200/awesome-ai-apps/blob/main/CONTRIBUTING.md,free,nofollow,,,200,linkdr,todo
 github.com/ikaijua/awesome-aitools,,awesome list,https://github.com/ikaijua/Awesome-AITools/blob/main/CONTRIBUTING.md,free,nofollow,,,200,linkdr,todo
@@ -15,257 +21,555 @@ github.com/pluja/awesome-privacy,awesome-privacy,awesome list,,free,,,,200,ours,
 github.com/rafska/awesome-local-llm,,awesome list,https://github.com/rafska/awesome-local-llm/blob/main/CONTRIBUTING.md,free,nofollow,,,200,linkdr,todo
 github.com/viktorbezdek/awesome-ai-productivity,,awesome list,https://github.com/viktorbezdek/awesome-ai-productivity/pulls,free,nofollow,,,200,linkdr,todo
 github.com/vsouza/awesome-ios,,awesome list,https://github.com/vsouza/awesome-ios/blob/master/.github/CONTRIBUTING.md,free,nofollow,,,200,linkdr,todo
-libhunt.com,LibHunt,open source / dev,https://libhunt.com/repo/submit,free,dofollow,,,403,linkdr+oiov,todo
-openalternative.co,OpenAlternative,open source / dev,https://openalternative.co/submit,free,mixed,,,200,linkdr+oiov,todo
+gitlab.com,GitLab,open source / dev,https://gitlab.com/,free,,,,200,cmo,todo
+hub.docker.com,Docker Hub,open source / dev,https://hub.docker.com/,free,,,,200,cmo,todo
+huggingface.co,Hugging Face,open source / dev,https://huggingface.co/,free,,,,200,cmo,todo
+libhunt.com,LibHunt,open source / dev,https://libhunt.com/repo/submit,free,dofollow,,,403,linkdr+oiov+cmo+krsna,todo
+npmjs.com,npm,open source / dev,https://www.npmjs.com/,free,,,,403,cmo,todo
+openalternative.co,OpenAlternative,open source / dev,https://openalternative.co/submit,free,mixed,,,200,linkdr+oiov+cmo+krsna,todo
 opensourcealternative.to,,open source / dev,https://opensourcealternative.to/submit,free,dofollow,,,200,linkdr,todo
 osalt.com,osalt（Open Source Alternative）,open source / dev,https://www.osalt.com/suggest,free,,,,200,oiov,todo
+publicapis.dev,Public APIs,open source / dev,https://publicapis.dev/,free,,,,200,cmo+krsna,todo
+pypi.org,PyPI,open source / dev,https://pypi.org/,free,,,,200,cmo,todo
+stackoverflow.com,Stack Overflow,open source / dev,https://stackoverflow.com/,free,,,,403,cmo+krsna,todo
+wordpress.org,WordPress.org Plugins,open source / dev,https://wordpress.org/plugins/developers/,free,,,,200,cmo,todo
 app.g2digitalmarkets.com,Capterra / GetApp / Software Advice,software reviews,https://app.g2digitalmarkets.com/get-listed/start,free,,,91,200,oiov,todo
-capterra.com,Capterra（Gartner Digital Markets）,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,91,403,linkdr+oiov+corey,todo
-g2.com,G2,software reviews,https://sell.g2.com/create-a-profile,free,nofollow,,91,403,linkdr+oiov+corey,todo
-provenexpert.com,ProvenExpert,software reviews,https://provenexpert.com/en-us/registration,free,dofollow,,91,200,linkdr+oiov,todo
-financesonline.com,FinancesOnline,software reviews,https://financesonline.com/add-product,free,nofollow,,87,200,linkdr+oiov,todo
-goodfirms.co,GoodFirms,software reviews,https://www.goodfirms.co/get-listed,free,,,86,200,oiov,todo
-stackshare.io,StackShare,software reviews,https://stackshare.io/submit,free,dofollow,,79,429,linkdr+oiov+corey,todo
-serchen.com,Serchen,software reviews,https://serchen.com/get-listed,free,nofollow,,67,403,linkdr+oiov,todo
-alternative.me,Alternative.me,software reviews,https://alternative.me/how-to/submit-software,free,dofollow,,55,200,linkdr+oiov,todo
-crozdesk.com,Crozdesk,software reviews,https://vendor.revleads.com/user/signup,free,dofollow,,51,200,linkdr+oiov+corey,todo
-crowdreviews.com,CrowdReviews.com,software reviews,https://crowdreviews.com/registration,free,nofollow,,,200,linkdr+oiov,todo
+capterra.com,Capterra（Gartner Digital Markets）,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,91,403,linkdr+oiov+corey+cmo+krsna+krsna,todo
+g2.com,G2,software reviews,https://sell.g2.com/create-a-profile,free,nofollow,,91,403,linkdr+oiov+corey+cmo+krsna,todo
+provenexpert.com,ProvenExpert,software reviews,https://provenexpert.com/en-us/registration,free,dofollow,,91,200,linkdr+oiov+krsna,todo
+financesonline.com,FinancesOnline,software reviews,https://financesonline.com/add-product,free,nofollow,,87,200,linkdr+oiov+krsna,todo
+goodfirms.co,GoodFirms,software reviews,https://www.goodfirms.co/get-listed,free,,,86,200,oiov+cmo+krsna+krsna,todo
+comparably.com,Comparably,software reviews,https://comparably.com,free,dofollow,,79,403,krsna,todo
+stackshare.io,StackShare,software reviews,https://stackshare.io/submit,free,dofollow,,79,429,linkdr+oiov+corey+cmo+krsna,todo
+feedough.com,Feedough,software reviews,https://www.feedough.com/submit-',free,dofollow,,71,200,krsna,todo
+serchen.com,Serchen,software reviews,https://serchen.com/get-listed,free,nofollow,,67,403,linkdr+oiov+cmo+krsna,todo
+similarsites.com,Similar Sites,software reviews,http://www.similarsites.com,free,dofollow,,59,200,krsna,todo
+alternative.me,Alternative.me,software reviews,https://alternative.me/how-to/submit-software,free,dofollow,,55,200,linkdr+oiov+krsna,todo
+crozdesk.com,Crozdesk,software reviews,https://vendor.revleads.com/user/signup,free,dofollow,,51,200,linkdr+oiov+corey+cmo+krsna,todo
+about.me,About.me,profile / portfolio,https://about.me/,free,,,,200,cmo,todo
+contra.com,Contra,profile / portfolio,https://contra.com/,free,,,,200,cmo,todo
+crowdreviews.com,CrowdReviews.com,software reviews,https://crowdreviews.com/registration,free,nofollow,,,200,linkdr+oiov+krsna,todo
 cuspera.com,Cuspera,software reviews,,free,,,,200,ours,todo
 en.uptodown.com,,software reviews,https://en.uptodown.com/developers/zone,free,nofollow,,,200,linkdr,todo
-featuredcustomers.com,Featured Customers,software reviews,https://featuredcustomers.com/vendor-registration,free,nofollow,,,200,linkdr+oiov,todo
-gartner.com,,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,,403,linkdr,todo
-getapp.com,,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,,403,linkdr+corey,todo
+featuredcustomers.com,Featured Customers,software reviews,https://featuredcustomers.com/vendor-registration,free,nofollow,,,200,linkdr+oiov+krsna,todo
+filter.io,FilterIO,software reviews,https://filter.io,free,dofollow,,0,200,krsna,todo
+flickr.com,Flickr,profile / portfolio,https://www.flickr.com/,free,,,,200,cmo,todo
+gartner.com,,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,,403,linkdr+krsna,todo
+getapp.com,,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,,403,linkdr+corey+krsna,todo
+gravatar.com,Gravatar,profile / portfolio,https://gravatar.com/,free,,,,200,cmo,todo
+ko-fi.com,Ko-fi,profile / portfolio,https://ko-fi.com/,free,,,,200,cmo,todo
 macupdate.com,MacUpdate,software reviews,https://macupdate.com/developers,free,nofollow,,,200,linkdr+oiov,todo
+muckrack.com,Muck Rack,profile / portfolio,https://muckrack.com/,free,,,,403,cmo,todo
 peerspot.com,PeerSpot,software reviews,https://peerspot.com/vendors,free,nofollow,,,200,linkdr+oiov,todo
-saasworthy.com,SaaSWorthy,software reviews,https://saasworthy.com/vendorsportal/index.php,free,nofollow,,,403,linkdr+oiov+corey,todo
+pinterest.com,Pinterest,profile / portfolio,https://business.pinterest.com/,free,,,,200,cmo+krsna,todo
+saasworthy.com,SaaSWorthy,software reviews,https://saasworthy.com/vendorsportal/index.php,free,nofollow,,,403,linkdr+oiov+corey+cmo+krsna,todo
 slashdot.org,,software reviews,https://slashdot.org/software/vendors/new,free,nofollow,,,200,linkdr+corey,todo
-softonic.com,Softonic,software reviews,https://publishing-center.softonic.com/auth/register,free,nofollow,,,412,linkdr+oiov,todo
-softwareadvice.com,,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,,403,linkdr+corey,todo
-softwaresuggest.com,SoftwareSuggest,software reviews,https://softwaresuggest.com/vendors,free,nofollow,,,200,linkdr+oiov,todo
-softwareworld.co,Software World,software reviews,https://softwareworld.co/register,free,dofollow,,,403,linkdr+oiov,todo
-trustpilot.com,,software reviews,https://business.trustpilot.com/signup,free,nofollow,,,403,linkdr,todo
-trustradius.com,,software reviews,https://solutions.trustradius.com/claim-your-profile,free,nofollow,,,403,linkdr+corey,todo
+softonic.com,Softonic,software reviews,https://publishing-center.softonic.com/auth/register,free,nofollow,,,412,linkdr+oiov+krsna,todo
+softwareadvice.com,,software reviews,https://gartner.com/en/digital-markets/Role-Selection,free,nofollow,,,403,linkdr+corey+krsna,todo
+softwaresuggest.com,SoftwareSuggest,software reviews,https://softwaresuggest.com/vendors,free,nofollow,,,200,linkdr+oiov+krsna,todo
+softwareworld.co,Software World,software reviews,https://softwareworld.co/register,free,dofollow,,,403,linkdr+oiov+krsna,todo
+speakerdeck.com,Speaker Deck,profile / portfolio,https://speakerdeck.com/,free,,,,200,cmo,todo
+trustpilot.com,,software reviews,https://business.trustpilot.com/signup,free,nofollow,,,403,linkdr+krsna,todo
+trustradius.com,,software reviews,https://solutions.trustradius.com/claim-your-profile,free,nofollow,,,403,linkdr+corey+cmo+krsna,todo
 webcatalog.io,,software reviews,https://webcatalog.io/en/apps/submit,free,dofollow,,,200,linkdr,todo
-crunchbase.com,Crunchbase,startup database,https://crunchbase.com/add-new,free,nofollow,,91,200,linkdr+oiov,todo
-wellfound.com,Wellfound（AngelList）,startup database,https://wellfound.com/recruit,free,nofollow,,86,200,linkdr+oiov,todo
-f6s.com,F6S,startup database,https://f6s.com,free,nofollow,,83,200,linkdr+oiov+corey,todo
-fazier.com,Fazier,launch board,https://fazier.com/submit,free,dofollow,yes,82,200,linkdr+oiov+corey,todo
-betalist.com,BetaList,launch board,https://betalist.com/submit,free,dofollow,,76,200,linkdr+oiov+corey,todo
-uneed.best,Uneed,launch board,https://uneed.best/submit-a-tool,free,dofollow,,74,200,linkdr+oiov+corey,todo
-startupblink.com,StartupBlink,startup database,https://startupblink.com/startups,free,nofollow,,72,403,linkdr+oiov,todo
-spotsaas.com,spotsaas.com,launch board,https://spotsaas.com/get-listed,free,unknown,,66,200,linkdr+oiov,todo
-startupstash.com,Startup Stash,launch board,https://startupstash.com/add-listing,free,dofollow,,65,200,linkdr+oiov+corey,todo
-startupranking.com,Startup Ranking,launch board,https://startupranking.com/startup/create/url-validation,free,mixed,,62,403,linkdr+oiov,todo
-microlaunch.net,Microlaunch,launch board,https://microlaunch.net/submit,free,dofollow,,59,200,linkdr+oiov+corey,todo
-startupinspire.com,StartupInspire,launch board,https://startupinspire.com,free,unknown,,59,200,linkdr+oiov,todo
-betabound.com,betabound.com,launch board,https://betabound.com/submit-unsolicited,free,unknown,,56,200,linkdr+oiov+corey,todo
-launchingnext.com,Launching Next,launch board,https://launchingnext.com/submit,free,nofollow,,52,200,linkdr+oiov+corey,todo
-promoteproject.com,promoteproject,launch board,https://promoteproject.com,free,unknown,,51,200,linkdr+oiov+corey,todo
-rankinpublic.xyz,RankInPublic,launch board,https://rankinpublic.xyz,free,unknown,,46,200,linkdr+oiov,todo
-builtbyindies.com,BuiltByIndies,launch board,https://builtbyindies.com/submit,free,dofollow,,40,200,linkdr+oiov,todo
-nextbigproduct.com,Next Big Product,launch board,https://nextbigproduct.com/list-fast,free,,,35,200,oiov,todo
+youtube.com,YouTube,profile / portfolio,https://www.youtube.com/,free,,,,200,cmo,todo
+psychologytoday.com,Psychology Today,startup directory,https://www.psychologytoday.com/us,free,nofollow,,93,200,krsna,todo
+theguardian.com,Guardian Technology,startup directory,http://www.theguardian.com/uk/technology,free,nofollow,,93,403,krsna,todo
+wsj.com,The Wall Street Journal,startup directory,https://www.wsj.com,free,nofollow,,93,401,krsna,todo
+digg.com,Digg,startup directory,https://digg.com,free,nofollow,,92,200,krsna,todo
+fastcompany.com,Fastcompany,startup directory,http://www.fastcompany.com,free,nofollow,,92,403,krsna,todo
+healthline.com,Healthline,startup directory,https://healthline.com,free,nofollow,,92,200,krsna,todo
+huffpost.com,HuffPost,startup directory,https://www.huffpost.com,free,nofollow,,92,200,krsna,todo
+theverge.com,The Verge,startup directory,https://www.theverge.com,free,nofollow,,92,200,krsna,todo
+time.com,Tech | Time,startup directory,https://time.com/section/tech,free,nofollow,,92,200,krsna,todo
+bizjournals.com,"BostInno Startups, Tech News and Events",startup directory,https://bizjournals.com,free,nofollow,,91,403,krsna,todo
+cnet.com,CNET,startup directory,https://www.cnet.com/news,free,nofollow,,91,200,krsna,todo
+crunchbase.com,Crunchbase,startup database,https://crunchbase.com/add-new,free,nofollow,,91,200,linkdr+oiov+cmo+krsna,todo
+entrepreneur.com,Entrepreneur,startup directory,https://entrepreneur.com,free,nofollow,,91,200,krsna,todo
+huffingtonpost.com,Huffingtonpost,startup directory,http://www.huffingtonpost.com,free,nofollow,,91,200,krsna,todo
+in.mashable.com,Mashable India,startup directory,https://in.mashable.com,free,nofollow,,91,200,krsna,todo
+inc.com,Inc. Magazine,startup directory,https://www.inc.com,free,nofollow,,91,403,krsna+krsna,todo
+news.crunchbase.com,CrunchBase News,startup directory,https://news.crunchbase.com,free,nofollow,,91,200,krsna,todo
+engadget.com,Engadget,startup directory,http://www.engadget.com,free,nofollow,,90,200,krsna,todo
+gizmodo.com,Gizmodo,startup directory,http://www.gizmodo.com,free,nofollow,,90,403,krsna,todo
+slate.com,Slate,startup directory,https://slate.com/pitch,free,nofollow,,90,200,krsna,todo
+technologyreview.com,MIT Technology Review,startup directory,https://www.technologyreview.com,free,nofollow,,90,200,krsna,todo
+pcworld.com,PC World,startup directory,https://www.pcworld.com,free,nofollow,,88,200,krsna,todo
+towardsdatascience.com,Towards Data Science,startup directory,https://towardsdatascience.com,free,nofollow,,88,200,krsna,todo
+infoworld.com,InfoWorld,startup directory,https://www.infoworld.com,free,nofollow,,87,200,krsna,todo
+makeuseof.com,Make Use of,startup directory,https://www.makeuseof.com/contributor,free,nofollow,,87,200,krsna+krsna,todo
+theregister.co.uk,The Register UK,startup directory,http://www.theregister.co.uk,free,nofollow,,86,200,krsna,todo
+wellfound.com,Wellfound（AngelList）,startup database,https://wellfound.com/recruit,free,nofollow,,86,200,linkdr+oiov+cmo+krsna,todo
+androidauthority.com,Android Authority,startup directory,https://androidauthority.com,free,nofollow,,85,403,krsna,todo
+siliconangle.com,SiliconANGLE,startup directory,https://siliconangle.com,free,nofollow,,84,200,krsna,todo
+androidcentral.com,Android Central,startup directory,https://www.androidcentral.com,free,nofollow,,83,200,krsna,todo
+f6s.com,F6S,startup database,https://f6s.com,free,nofollow,,83,200,linkdr+oiov+corey+cmo+krsna,todo
+fazier.com,Fazier,launch board,https://fazier.com/submit,free,dofollow,yes,82,200,linkdr+oiov+corey+cmo+krsna,todo
+androidheadlines.com,Android Headlines,startup directory,https://www.androidheadlines.com,free,nofollow,,78,403,krsna,todo
+macstories.net,Mac Stories,startup directory,http://www.macstories.net,free,nofollow,,78,200,krsna,todo
+e27.co,e27,startup directory,https://e27.co,free,nofollow,,77,200,krsna,todo
+betalist.com,BetaList,launch board,https://betalist.com/submit,free,dofollow,,76,200,linkdr+oiov+corey+cmo+krsna,todo
+gettingsmart.com,Getting Smart,startup directory,https://www.gettingsmart.com,free,nofollow,,75,200,krsna,todo
+webrazzi.com,Webrazzi,startup directory,http://webrazzi.com/en/startup-form,free,nofollow,,75,200,krsna,todo
+uneed.best,Uneed,launch board,https://uneed.best/submit-a-tool,free,dofollow,,74,200,linkdr+oiov+corey+cmo+krsna,todo
+owler.com,Owler,startup database,https://owler.com,free,nofollow,,73,403,krsna,todo
+builtinchicago.org,Built in Chicago,startup directory,https://www.builtinchicago.org/contact/send_us_tip,free,nofollow,,72,200,krsna,todo
+startupblink.com,StartupBlink,startup database,https://startupblink.com/startups,free,nofollow,,72,403,linkdr+oiov+krsna,todo
+vator.tv,Vator,startup directory,https://vator.tv,free,nofollow,,71,200,krsna,todo
+earlyhunt.com,EarlyHunt,launch board,https://earlyhunt.com,free,dofollow,,66,200,krsna,todo
+spotsaas.com,spotsaas.com,launch board,https://spotsaas.com/get-listed,free,unknown,,66,200,linkdr+oiov+krsna,todo
+superbcrew.com,Superb Crew,startup directory,http://www.superbcrew.com,free,nofollow,,66,200,krsna,todo
+magnitt.com,MAGNiTT,startup directory,https://magnitt.com,free,nofollow,,65,403,krsna,todo
+startupstash.com,Startup Stash,launch board,https://startupstash.com/add-listing,free,dofollow,,65,200,linkdr+oiov+corey+krsna,todo
+startupranking.com,Startup Ranking,launch board,https://startupranking.com/startup/create/url-validation,free,mixed,,62,403,linkdr+oiov+krsna,todo
+launchvault.dev,Launch Vault,launch board,https://www.launchvault.dev,free,dofollow,,61,200,krsna,todo
+nextbigwhat.com,NextBigWhat,startup directory,https://nextbigwhat.com,free,nofollow,,60,200,krsna,todo
+microlaunch.net,Microlaunch,launch board,https://microlaunch.net/submit,free,dofollow,,59,200,linkdr+oiov+corey+cmo+krsna,todo
+startupinspire.com,StartupInspire,launch board,https://startupinspire.com,free,unknown,,59,200,linkdr+oiov+krsna+krsna,todo
+startupbeat.com,Startupbeat,startup directory,http://startupbeat.com,free,nofollow,,57,200,krsna,todo
+betabound.com,betabound.com,launch board,https://betabound.com/submit-unsolicited,free,unknown,,56,200,linkdr+oiov+corey+krsna,todo
+thetechpanda.com,Submit A Startup,startup directory,http://thetechpanda.com/submit-a-startup,free,nofollow,,55,200,krsna,todo
+betapage.co,BetaPage,startup directory,https://betapage.co,free,nofollow,,53,200,krsna,todo
+launchclash.com,LaunchClash,startup directory,https://launchclash.com,free,dofollow,,52,200,krsna,todo
+launchingnext.com,Launching Next,launch board,https://launchingnext.com/submit,free,nofollow,,52,200,linkdr+oiov+corey+cmo+krsna,todo
+wpnewsify.com,WP Newsify,startup directory,https://wpnewsify.com,free,nofollow,,52,200,krsna,todo
+aihub.org,AI Hub,startup directory,https://aihub.org/contribute,free,dofollow,,51,200,krsna,todo
+ideakiln.com,Idea Kiln,startup directory,https://ideakiln.com,free,dofollow,,51,200,krsna,todo
+promoteproject.com,promoteproject,launch board,https://promoteproject.com,free,unknown,,51,200,linkdr+oiov+corey+krsna,todo
+joinly.com,Joinly,startup directory,https://joinly.com,free,nofollow,,50,200,krsna,todo
+techli.com,Techli,startup directory,https://techli.com,free,nofollow,,50,200,krsna,todo
+venturevillage.eu,Venture Village,startup directory,http://venturevillage.eu,free,nofollow,,50,200,krsna,todo
+theinsaneapp.com,Insane,startup directory,https://theinsaneapp.com,free,dofollow,,49,200,krsna,todo
+netted.net,Netted,startup directory,http://netted.net/contact-us,free,nofollow,,48,200,krsna,todo
+startups.fm,Startups.fm,startup directory,https://startups.fm,free,nofollow,,48,200,krsna,todo
+startupvessel.com,Startup Vessel,startup directory,https://startupvessel.com,free,dofollow,,48,200,krsna,todo
+rankinpublic.xyz,RankInPublic,launch board,https://rankinpublic.xyz,free,unknown,,46,200,linkdr+oiov+krsna+krsna,todo
+launchtoday.co,LaunchToday,startup directory,https://launchtoday.co,free,dofollow,,44,200,krsna,todo
+builtbyindies.com,BuiltByIndies,launch board,https://builtbyindies.com/submit,free,dofollow,,40,200,linkdr+oiov+krsna,todo
+productburst.com,ProductBurst,startup directory,https://productburst.com,free,nofollow,,40,403,krsna,todo
+nextbigproduct.com,Next Big Product,launch board,https://nextbigproduct.com/list-fast,free,,,35,200,oiov+krsna,todo
+openstartuplist.com,Open Startup ListBase,startup directory,https://openstartuplist.com,free,nofollow,,35,200,krsna,todo
 startups.gallery,Startups Gallery,launch board,https://tally.so/r/3ylOB8,free,nofollow,,34,200,linkdr+oiov,todo
+techendo.com,Techendo,startup directory,https://techendo.com,free,nofollow,,34,200,krsna,todo
+bestofweb.site,Best of Web,launch board,https://www.bestofweb.site,free,dofollow,,33,200,krsna,todo
+builtbyme.com,BuiltByMe,startup directory,https://builtbyme.com,free,dofollow,,31,200,krsna,todo
+submitbear.com,SubmitBear,startup directory,https://www.submitbear.com,free,conditional,,31,200,krsna,todo
 tulimoa.com,Tulimoa,launch board,https://tulimoa.com/discover,free,dofollow,,29,200,linkdr+oiov,todo
+bigstartups.co,BigStartups,startup directory,https://bigstartups.co,free,nofollow,,28,200,krsna,todo
+launch.cab,launch.cab,startup directory,https://launch.cab,free,nofollow,,28,200,krsna,todo
+startuups.com,startuups,startup directory,https://startuups.com,free,dofollow,,28,200,krsna,todo
+trendystartups.com,Trendy Startups,startup directory,https://trendystartups.com,free,dofollow,,28,200,krsna,todo
+founderbeats.com,Founderbeats,startup database,https://founderbeats.com,free,dofollow,,27,200,krsna,todo
+yourfirst.app,YourFirstApp,launch board,https://yourfirst.app,free,dofollow,,26,200,krsna,todo
+indiehackerstacks.com,IndieHackerStacks,startup directory,https://indiehackerstacks.com,free,dofollow,,25,200,krsna,todo
+romanianstartups.com,RomanianStartups.com,startup directory,https://romanianstartups.com,free,nofollow,,25,200,krsna,todo
 startupcollections.com,Startup Collections,launch board,https://startupcollections.com/submit,free,unknown,,19,200,linkdr+oiov,todo
-10words.io,,launch board,https://portal.10words.io/auth/register,free,unknown,,,200,linkdr,todo
-aat.ee,,launch board,https://aat.ee,free,dofollow,,,200,linkdr,todo
-acidtools.com,,launch board,https://acidtools.com/submit,free,unknown,yes,,200,linkdr+corey,todo
-aitechviral.com,,launch board,https://aitechviral.com/submit,free,nofollow,,,200,linkdr,todo
-alltop.com,Alltop,blog directory,,free,,,,200,ours,todo
+indieworldwide.com,Indie Worldwide,launch board,https://indieworldwide.com,free,nofollow,,17,200,krsna,todo
+taalk.com,Taalk.com,startup directory,https://taalk.com,free,dofollow,,17,403,krsna,todo
+startuptile.com,StartupTile,startup directory,https://startuptile.com,free,dofollow,,16,200,krsna,todo
+goodtool.online,GoodToolOnline,launch board,https://goodtool.online,free,dofollow,,12,200,krsna,todo
+superlaunch.io,Super Launch,startup directory,https://superlaunch.io,free,nofollow,,12,200,krsna,todo
+startupranked.com,StartupRanked,startup directory,https://startupranked.com,free,nofollow,,11,200,krsna,todo
+builtvibing.com,Built Vibing,launch board,https://www.builtvibing.com,free,dofollow,,7,200,krsna,todo
+microsaasup.com,Micro SaaS Up,startup directory,https://microsaasup.com,free,nofollow,,3,403,krsna,todo
+indie.page,Indie Page,startup directory,https://indie.page,free,dofollow,,2,200,krsna,todo
+launchplatforms.makerlinks.page,MakerLinks Launch Platforms,launch board,https://launchplatforms.makerlinks.page,free,nofollow,,1,200,krsna,todo
+shipyardhq.com,Shipyard HQ,startup directory,https://shipyardhq.com,free,nofollow,,1,200,krsna,todo
+10words.io,,launch board,https://portal.10words.io/auth/register,free,unknown,,,200,linkdr+cmo+krsna,todo
+aat.ee,,launch board,https://aat.ee,free,dofollow,,,200,linkdr+krsna,todo
+acidtools.com,,launch board,https://acidtools.com/submit,free,unknown,yes,,200,linkdr+corey+krsna,todo
+aitechviral.com,,launch board,https://aitechviral.com/submit,free,nofollow,,,200,linkdr+krsna,todo
+alltop.com,Alltop,blog directory,,free,,,,200,ours+krsna,todo
 alternative.tools,,launch board,https://alternative.tools/submit,free,unknown,yes,,200,linkdr,todo
-appalist.com,,launch board,https://appalist.com/get-started,free,mixed,,,200,linkdr,todo
+appalist.com,,launch board,https://appalist.com/get-started,free,mixed,,,200,linkdr+krsna,todo
+beehiiv.com,beehiiv,publishing,https://www.beehiiv.com/,free,,,,200,cmo,todo
 beingguru.com,Being Guru,launch board,https://www.beingguru.com/submit-startup/,free,,,,200,oiov,todo
-betatesting.com,,launch board,https://betatesting.com/beta-testing,free,unknown,,,200,linkdr,todo
-bowora.com,,launch board,https://bowora.com/login,free,unknown,,,200,linkdr,todo
+betatesting.com,,launch board,https://betatesting.com/beta-testing,free,unknown,,,200,linkdr+krsna+krsna,todo
+bowora.com,,launch board,https://bowora.com/login,free,unknown,,,200,linkdr+krsna,todo
 bricklaun.ch,,launch board,https://bricklaun.ch,free,dofollow,yes,,200,linkdr,todo
 buildinpublic.com,,launch board,https://buildinpublic.com,free,unknown,,,200,linkdr,todo
-business-software.com,Business Software,launch board,https://business-software.com/add-your-product,free,dofollow,,,200,linkdr+oiov+corey,todo
+business-software.com,Business Software,launch board,https://business-software.com/add-your-product,free,dofollow,,,200,linkdr+oiov+corey+krsna,todo
 comparasoftware.com,,launch board,https://comparasoftware.com/login,free,unknown,,,200,linkdr,todo
-confettisaas.com,,launch board,https://confettisaas.com/submit,free,unknown,,,200,linkdr+corey,todo
-ctrlalt.cc,Ctrlalt,launch board,https://ctrlalt.cc,free,dofollow,,,200,linkdr+oiov,todo
-dang.ai,Dang!,launch board,https://dang.ai/pricing,free,dofollow,yes,,200,linkdr+oiov,todo
-dealroom.co,,launch board,https://dealroom.co/for-builders,free,dofollow,,,200,linkdr,todo
+confettisaas.com,,launch board,https://confettisaas.com/submit,free,unknown,,,200,linkdr+corey+krsna,todo
+ctrlalt.cc,Ctrlalt,launch board,https://ctrlalt.cc,free,dofollow,,,200,linkdr+oiov+krsna,todo
+dang.ai,Dang!,launch board,https://dang.ai/pricing,free,dofollow,yes,,200,linkdr+oiov+krsna,todo
+dealroom.co,,launch board,https://dealroom.co/for-builders,free,dofollow,,,200,linkdr+cmo,todo
 directorii.com,,launch board,https://directorii.com/submit,free,unknown,,,403,linkdr,todo
 directoryhunt.com,,launch board,https://directoryhunt.com,free,unknown,,,200,linkdr,todo
 directorylib.com,,launch board,https://directorylib.com/submit,free,unknown,,,403,linkdr,todo
 directree.io,Directree 外链实测（合集）,launch board,https://directree.io/submit,free,nofollow,,,200,linkdr+oiov,todo
-dododirectory.com,,launch board,https://dododirectory.com/submit,free,dofollow,yes,,200,linkdr,todo
+dododirectory.com,,launch board,https://dododirectory.com/submit,free,dofollow,yes,,200,linkdr+krsna,todo
 dofollow.tools,,launch board,https://dofollow.tools/submit,free,dofollow,yes,,200,linkdr,todo
 easylaunch.dev,,launch board,https://easylaunch.dev/marketing/launchy,free,unknown,yes,,200,linkdr,todo
-eu-startups.com,EU Startups,startup database,https://eu-startups.com/directory,free,nofollow,,,403,linkdr+oiov,todo
+eu-startups.com,EU Startups,startup database,https://eu-startups.com/directory,free,nofollow,,,403,linkdr+oiov+krsna,todo
+failory.com,Failory,PR / expert quotes,https://www.failory.com/,free,,,,200,cmo,todo
+featured.com,Featured,PR / expert quotes,https://featured.com/,free,,,,200,cmo,todo
 feedspot.com,Feedspot,blog directory,,free,,,,403,ours,todo
-findyoursaas.com,,launch board,https://findyoursaas.com,free,unknown,,,200,linkdr,todo
+findyoursaas.com,,launch board,https://findyoursaas.com,free,unknown,,,200,linkdr+krsna,todo
 firsto.co,,launch board,https://firsto.co/submit,free,mixed,yes,,200,linkdr+corey,todo
-fivetaco.com,FiveTaco,launch board,https://fivetaco.com/submit,free,dofollow,,,200,linkdr+oiov+corey,todo
+fivetaco.com,FiveTaco,launch board,https://fivetaco.com/submit,free,dofollow,,,200,linkdr+oiov+corey+krsna,todo
 fridayhunt.com,,launch board,https://fridayhunt.com/sign-in,free,unknown,,,200,linkdr,todo
 golden.com,,startup database,https://golden.com,free,nofollow,,,200,linkdr,todo
-gust.com,,startup database,https://gust.com/startups,free,nofollow,,,403,linkdr+corey,todo
-hot100.ai,,launch board,https://hot100.ai/submit,free,dofollow,,,200,linkdr,todo
-huzzler.so,,launch board,https://huzzler.so/submit-product,free,dofollow,,,200,linkdr,todo
+gust.com,,startup database,https://gust.com/startups,free,nofollow,,,403,linkdr+corey+krsna,todo
+helpab2bwriter.com,Help a B2B Writer,PR / expert quotes,https://helpab2bwriter.com/,free,,,,200,cmo,todo
+hot100.ai,,launch board,https://hot100.ai/submit,free,dofollow,,,200,linkdr+krsna,todo
+huzzler.so,,launch board,https://huzzler.so/submit-product,free,dofollow,,,200,linkdr+krsna,todo
 indieboosting.com,,launch board,https://indieboosting.com/login,free,unknown,,,200,linkdr,todo
-indietool.io,,launch board,https://indietool.io/pricing,free,dofollow,,,200,linkdr+corey,todo
+indiehunt.io,Indie Hunt,launch board,https://indiehunt.io/,free,,,,200,cmo,todo
+indietool.io,,launch board,https://indietool.io/pricing,free,dofollow,,,200,linkdr+corey+krsna,todo
 justhunt.co,,launch board,https://justhunt.co/submit,free,unknown,,,200,linkdr,todo
 kittylaunch.com,,launch board,https://kittylaunch.com/new/product,free,dofollow,,,200,linkdr,todo
-launch-list.org,,launch board,https://launch-list.org,free,unknown,,,200,linkdr,todo
+launch-list.org,,launch board,https://launch-list.org,free,unknown,,,200,linkdr+krsna,todo
 launchboard.dev,,launch board,https://launchboard.dev/dashboard/submit,free,mixed,yes,,200,linkdr,todo
+launched.lol,Launched!,startup directory,https://launched.lol,free,nofollow,,0,429,krsna,todo
 launches.app,,launch board,https://launches.app,free,dofollow,,,200,linkdr,todo
-launchigniter.com,,launch board,https://launchigniter.com/submit,free,mixed,yes,,200,linkdr,todo
+launchigniter.com,,launch board,https://launchigniter.com/submit,free,mixed,yes,,200,linkdr+krsna,todo
 launchit.fast,,launch board,https://launchit.fast/submit,free,dofollow,yes,,200,linkdr,todo
 launchpanda.dev,,launch board,https://launchpanda.dev,free,unknown,,,200,linkdr+corey,todo
 launchstreak.dev,,launch board,https://launchstreak.dev/submit,free,dofollow,yes,,200,linkdr+corey,todo
-launchvibe.app,,launch board,https://launchvibe.app/signup,free,unknown,,,200,linkdr,todo
+launchvibe.app,,launch board,https://launchvibe.app/signup,free,unknown,,,200,linkdr+krsna,todo
+launchvibe.com,LaunchVibe,startup directory,https://launchvibe.com,free,dofollow,,0,403,krsna,todo
 lemonlaunch.dev,,launch board,https://lemonlaunch.dev,free,dofollow,yes,,200,linkdr,todo
+linkedin.com,LinkedIn Articles,publishing,https://www.linkedin.com/,free,,,,200,cmo+krsna+krsna+krsna+krsna+krsna,todo
 listmysaas.xyz,,launch board,https://listmysaas.xyz/pricing,free,mixed,yes,,200,linkdr,todo
-llmrelevance.com,,launch board,https://llmrelevance.com/submit,free,nofollow,,,200,linkdr+corey,todo
-magicbox.tools,,launch board,https://magicbox.tools/submit,free,dofollow,yes,,200,linkdr,todo
+llmrelevance.com,,launch board,https://llmrelevance.com/submit,free,nofollow,,,200,linkdr+corey+krsna,todo
+magicbox.tools,,launch board,https://magicbox.tools/submit,free,dofollow,yes,,200,linkdr+krsna,todo
 maqtoob.com,,launch board,https://maqtoob.com/login,free,nofollow,,,200,linkdr,todo
-mylaunchstash.com,,launch board,https://mylaunchstash.com/submit,free,mixed,,,200,linkdr,todo
-news.ycombinator.com,,launch board,https://news.ycombinator.com/submit,free,mixed,,,200,linkdr,todo
-nocode.tech,,launch board,https://nocode.tech,free,unknown,,,429,linkdr,todo
+marketingdb.com,MarketingDB,startup directory,https://marketingdb.com,free,dofollow,,0,200,krsna,todo
+mylaunchstash.com,,launch board,https://mylaunchstash.com/submit,free,mixed,,,200,linkdr+krsna,todo
+news.ycombinator.com,,launch board,https://news.ycombinator.com/submit,free,mixed,,,200,linkdr+cmo+krsna+krsna,todo
+nocode.tech,,launch board,https://nocode.tech,free,unknown,,,429,linkdr+krsna+krsna,todo
 nocodefinder.com,,launch board,https://nocodefinder.com/submit-no-code-tool,free,mixed,,,200,linkdr+corey,todo
 nocodelib.com,,launch board,https://nocodelib.com/submit,free,dofollow,,,200,linkdr,todo
 nocodesupply.co,,launch board,https://nocodesupply.co/feedback,free,nofollow,,,200,linkdr,todo
-open-launch.com,,launch board,https://open-launch.com/sign-in,free,mixed,,,200,linkdr,todo
+open-launch.com,,launch board,https://open-launch.com/sign-in,free,mixed,,,200,linkdr+krsna,todo
 openlaunch.ai,,launch board,https://openlaunch.ai/sign-in,free,mixed,,,200,linkdr+corey,todo
-peerlist.io,Peerlist Launchpad,launch board,https://peerlist.io/projects/new,free,mixed,,,403,linkdr+oiov,todo
-productwing.com,,launch board,https://productwing.com/submit,free,mixed,,,200,linkdr,todo
-saasbison.com,,launch board,https://saasbison.com/submit,free,unknown,yes,,200,linkdr,todo
-saasfame.com,SaaSFame,launch board,https://saasfame.com/auth/login,free,mixed,yes,,200,linkdr+oiov,todo
-saaswheel.com,,launch board,https://saaswheel.com/submit,free,unknown,,,200,linkdr,todo
-shipyardhq.dev,,launch board,https://shipyardhq.dev/tools,free,unknown,,,200,linkdr,todo
-sideprojects.net,,launch board,https://sideprojects.net/login,free,unknown,,,200,linkdr,todo
+openlunch.com,OpenLunch,startup database,https://openlunch.com,free,dofollow,,0,200,krsna,todo
+peerlist.io,Peerlist Launchpad,launch board,https://peerlist.io/projects/new,free,mixed,,,403,linkdr+oiov+cmo+krsna,todo
+productwing.com,,launch board,https://productwing.com/submit,free,mixed,,,200,linkdr+krsna,todo
+qwoted.com,Qwoted,PR / expert quotes,https://www.qwoted.com/,free,,,,200,cmo,todo
+saasbison.com,,launch board,https://saasbison.com/submit,free,unknown,yes,,200,linkdr+krsna,todo
+saasfame.com,SaaSFame,launch board,https://saasfame.com/auth/login,free,mixed,yes,,200,linkdr+oiov+krsna,todo
+saaswheel.com,,launch board,https://saaswheel.com/submit,free,unknown,,,200,linkdr+krsna,todo
+shipyardhq.dev,,launch board,https://shipyardhq.dev/tools,free,unknown,,,200,linkdr+krsna,todo
+sideprojects.net,,launch board,https://sideprojects.net/login,free,unknown,,,200,linkdr+krsna,todo
 similarlabs.com,,launch board,https://similarlabs.com/submit,free,unknown,yes,,200,linkdr,todo
-sitejabber.com,,launch board,https://smartcustomer.com/business,free,unknown,,,200,linkdr,todo
+sitejabber.com,,launch board,https://smartcustomer.com/business,free,unknown,,,200,linkdr+krsna,todo
 softwarefinder.com,,launch board,https://vendors.softwarefinder.com,free,unknown,,,200,linkdr,todo
 softwarera.com,,launch board,https://softwarera.com/sign-in,free,dofollow,,,200,linkdr,todo
 softwarereviews.com,,launch board,https://provider.softwarereviews.com/vendors/profile,free,nofollow,,,200,linkdr,todo
-solvertools.com,,launch board,https://solvertools.com/submit,free,mixed,,,200,linkdr,todo
-startupbenchmarks.com,,launch board,https://startupbenchmarks.com/submit,free,unknown,,,200,linkdr,todo
+solvertools.com,,launch board,https://solvertools.com/submit,free,mixed,,,200,linkdr+krsna,todo
+startupbenchmarks.com,,launch board,https://startupbenchmarks.com/submit,free,unknown,,,200,linkdr+krsna,todo
 startupslab.site,,launch board,https://startupslab.site/submit-product,free,mixed,,,200,linkdr,todo
-startuptracker.io,StartupTracker,launch board,https://startuptracker.io/submit,free,unknown,,,200,linkdr+oiov+corey,todo
+startuptracker.io,StartupTracker,launch board,https://startuptracker.io/submit,free,unknown,,,200,linkdr+oiov+corey+krsna,todo
 submitproduct.com,,launch board,https://submitproduct.com/submit,free,unknown,,,403,linkdr,todo
-sumodir.com,,launch board,https://sumodir.com/submit,free,unknown,yes,,200,linkdr,todo
+sumodir.com,,launch board,https://sumodir.com/submit,free,unknown,yes,,200,linkdr+krsna,todo
 superlaun.ch,,launch board,https://accounts.superlaun.ch/sign-in,free,unknown,,,200,linkdr,todo
 superpublic.org,,launch board,https://superpublic.org/login,free,dofollow,,,200,linkdr,todo
 theaisoftwarereport.com,,launch board,https://theaisoftwarereport.com/nominate,free,dofollow,,,200,linkdr,todo
 thelaunchdirectory.com,,launch board,https://thelaunchdirectory.com/submit,free,dofollow,,,200,linkdr,todo
 theorg.com,,startup database,https://theorg.com/signup,free,dofollow,,,403,linkdr,todo
-tinylaunchpad.com,,launch board,https://tinylaunchpad.com/launch-pass,free,unknown,,,200,linkdr,todo
-tinystartups.com,Tiny Startups,launch board,https://tinystartups.com/submit,free,dofollow,,,200,linkdr+oiov,todo
+tinylaunchpad.com,,launch board,https://tinylaunchpad.com/launch-pass,free,unknown,,,200,linkdr+krsna,todo
+tinystartups.com,Tiny Startups,launch board,https://tinystartups.com/submit,free,dofollow,,,200,linkdr+oiov+krsna,todo
 toolcurio.com,,launch board,https://toolcurio.com/submit,free,unknown,yes,,200,linkdr,todo
 tooldisk.com,,launch board,https://tooldisk.com/submit,free,dofollow,yes,,200,linkdr,todo
-toolfame.com,ToolFame,launch board,https://toolfame.com/auth/login,free,unknown,yes,,200,linkdr+oiov,todo
-toolfio.com,,launch board,https://toolfio.com/submit,free,dofollow,yes,,200,linkdr,todo
+toolfame.com,ToolFame,launch board,https://toolfame.com/auth/login,free,unknown,yes,,200,linkdr+oiov+cmo+krsna,todo
+toolfio.com,,launch board,https://toolfio.com/submit,free,dofollow,yes,,200,linkdr+krsna,todo
 toolradar.com,Toolradar,launch board,https://toolradar.com/login,free,nofollow,yes,,200,linkdr+oiov,todo
-tools.launchllama.co,,launch board,https://tools.launchllama.co/submit,free,nofollow,,,200,linkdr,todo
-tracxn.com,,launch board,https://tracxn.com/listyourstartup,free,nofollow,,,200,linkdr,todo
+tools.launchllama.co,,launch board,https://tools.launchllama.co/submit,free,nofollow,,,200,linkdr+krsna,todo
+tracxn.com,,launch board,https://tracxn.com/listyourstartup,free,nofollow,,,200,linkdr+krsna,todo
 tryrocket.ai,,launch board,https://tryrocket.ai/submit,free,dofollow,,,200,linkdr,todo
 ufind.best,,launch board,https://ufind.best/register,free,unknown,,,200,linkdr,todo
-unitelist.com,,launch board,https://unitelist.com/submit,free,mixed,yes,,200,linkdr,todo
-ventureradar.com,,launch board,https://ventureradar.com/submitcompany,free,unknown,,,200,linkdr,todo
+unitelist.com,,launch board,https://unitelist.com/submit,free,mixed,yes,,200,linkdr+krsna,todo
+ventureradar.com,,launch board,https://ventureradar.com/submitcompany,free,unknown,,,200,linkdr+krsna,todo
 verifiedtools.info,,launch board,https://verifiedtools.info/submit,free,nofollow,,,200,linkdr,todo
+viralbucket.com,Viral Bucket,startup directory,https://viralbucket.com,free,dofollow,,0,200,krsna,todo
 web-review.com,,launch board,https://web-review.com/submit,free,unknown,yes,,200,linkdr,todo
 weblist.dev,,launch board,https://weblist.dev/submit,free,unknown,,,200,linkdr,todo
 webwiki.com,Webwiki,launch board,https://webwiki.com/submit,free,unknown,,,403,linkdr+oiov+corey,todo
-weliketools.com,,launch board,https://weliketools.com/get-started,free,mixed,yes,,200,linkdr,todo
+weliketools.com,,launch board,https://weliketools.com/get-started,free,mixed,yes,,200,linkdr+krsna,todo
 wikidata.org,,startup database,https://wikidata.org/wiki/Special:NewItem,free,nofollow,,,200,linkdr,todo
 business.google.com,Google Business Profile,本地商家,https://business.google.com/,free,,,99,200,oiov,todo
-behance.net,Behance,design gallery,https://www.behance.net/,free,,,94,403,oiov+corey,todo
-blogger.com,Blogger,blog,https://www.blogger.com/,free,,,94,200,oiov+corey,todo
-medium.com,Medium,content platform,https://medium.com/new-story,free,,,94,200,oiov,todo
-wordpress.com,WordPress.com（免费子域博客）,blog,https://wordpress.com/start,free,,,94,200,oiov+corey,todo
-dribbble.com,Dribbble,design gallery,https://dribbble.com/shots,free,,,93,202,oiov,todo
-issuu.com,Issuu,文档出版,https://issuu.com/,free,,,93,200,oiov+corey,todo
-substack.com,Substack,邮件订阅/博客,https://substack.com/,free,,,93,200,oiov+corey,todo
+discord.com,Furlough,community,https://discord.com/invite/UrFqwSwxvN,free,nofollow,,95,200,krsna+krsna+krsna+krsna,todo
+discord.gg,Loqol Startup Community,community,https://discord.gg/79X3j8NHGE,free,nofollow,,95,200,krsna+krsna+krsna+krsna+krsna+krsna,todo
+stripe.com,Stripe,community,https://stripe.com/en-in/partner-proqram,free,nofollow,,95,200,krsna,todo
+behance.net,Behance,design gallery,https://www.behance.net/,free,,,94,403,oiov+corey+cmo+krsna,todo
+blogger.com,Blogger,blog,https://www.blogger.com/,free,,,94,200,oiov+corey+cmo,todo
+forbes.com,Forbes Cloud 100,SaaS directory,https://www.forbes.com/cloud100,free,nofollow,,94,403,krsna+krsna,todo
+medium.com,Medium,content platform,https://medium.com/new-story,free,,,94,200,oiov+cmo+krsna,todo
+witchat.github.io,Women in Technology,community,http://witchat.github.io,free,nofollow,,94,200,krsna,todo
+wordpress.com,WordPress.com（免费子域博客）,blog,https://wordpress.com/start,free,,,94,200,oiov+corey+cmo,todo
+dribbble.com,Dribbble,design gallery,https://dribbble.com/shots,free,,,93,202,oiov+cmo+krsna,todo
+issuu.com,Issuu,文档出版,https://issuu.com/,free,,,93,200,oiov+corey+cmo,todo
+substack.com,Substack,邮件订阅/博客,https://substack.com/,free,,,93,200,oiov+corey+cmo,todo
+atlassian.com,Atlassian,community,https://www.atlassian.com/blog/trello/trello-collection-atlassian-community,free,nofollow,,92,200,krsna,todo
 cal.com,Cal.com,预约工具,https://cal.com/,free,,,92,200,oiov,todo
 disqus.com,Disqus,评论系统/profile,https://disqus.com/,free,,,92,200,oiov+corey,todo
 fandom.com,Fandom,Wiki 平台,https://www.fandom.com/,free,,,92,403,oiov,todo
-gumroad.com,Gumroad,数字商品,https://gumroad.com/,free,,,92,200,oiov,todo
-clutch.co,Clutch,B2B 服务商目录,https://clutch.co/get-listed,free,,,91,403,oiov,todo
+gumroad.com,Gumroad,数字商品,https://gumroad.com/,free,,,92,200,oiov+cmo,todo
+notion.so,Notion Marketplace,directory,https://www.notion.so/templates,free,nofollow,,92,200,krsna,todo
+clutch.co,Clutch,B2B 服务商目录,https://clutch.co/get-listed,free,,,91,403,oiov+cmo+krsna,todo
 download.cnet.com,CNET Download.com,software download,https://download.cnet.com/add-your-software/,free,,,91,412,oiov,todo
-hackernoon.com,Hacker Noon,tech blog,https://app.hackernoon.com/,free,,,90,200,oiov,todo
+glassdoor.com,Glassdoor,community,https://glassdoor.com,free,nofollow,,91,403,krsna,todo
+zapier.com,Zapier App Directory,SaaS directory,https://zapier.com/apps,free,nofollow,,91,200,krsna,todo
+hackernoon.com,Hacker Noon,tech blog,https://app.hackernoon.com/,free,,,90,200,oiov+cmo+krsna,todo
+make.com,Make App Directory,SaaS directory,https://www.make.com/en/integrations,free,nofollow,,90,200,krsna,todo
 carrd.co,Carrd,单页建站,https://carrd.co/,free,,,89,200,oiov,todo
-hashnode.com,Hashnode,tech blog,https://hashnode.com/dashboard,free,,,83,200,oiov+corey,todo
-index.dodopayments.com,Index by Dodo Payments,directory,https://index.dodopayments.com/submit,free,,,79,200,oiov,todo
+forum.freecodecamp.org,FreeCodeCamp,community,https://forum.freecodecamp.org,free,nofollow,,89,200,krsna,todo
+techrepublic.com,TechRepublic,community,https://www.techrepublic.com,free,nofollow,,89,403,krsna,todo
+sitepoint.com,SitePoint Forums,community,https://www.sitepoint.com/community,free,nofollow,,86,200,krsna,todo
+slack.cncf.io,Cloud Native Computing Foundation,community,https://slack.cncf.io,free,nofollow,,86,200,krsna,todo
+slack.babeljs.io,Babel Slack,community,https://slack.babeljs.io,free,nofollow,,85,403,krsna,todo
+hashnode.com,Hashnode,tech blog,https://hashnode.com/dashboard,free,,,83,200,oiov+corey+cmo+krsna,todo
+marketingprofs.com,MarketingProfs,community,https://www.marketingprofs.com,free,nofollow,,83,200,krsna,todo
+techstars.com,Startup Digest: More Than Just a Newsletter | Techstars,community,https://www.techstars.com/communities/startup-digest,free,nofollow,,83,200,krsna,todo
+biggerpockets.com,Biggerpockets.com,community,https://biggerpockets.com,free,nofollow,,80,403,krsna,todo
+index.dodopayments.com,Index by Dodo Payments,directory,https://index.dodopayments.com/submit,free,,,79,200,oiov+krsna,todo
+lattice.com,People Ops & HR Community,community,https://lattice.com/community/rfh,free,nofollow,,79,200,krsna,todo
+designspiration.com,Designspiration,design gallery,https://www.designspiration.com,free,nofollow,,77,200,krsna,todo
+growthhackers.com,Growth Hackers,community,https://growthhackers.com,free,nofollow,,77,200,krsna,todo
+startupgrind.com,Startup Grind,community,https://www.startupgrind.com,free,nofollow,,77,200,krsna,todo
 grokipedia.com,Grokipedia,Wiki,https://grokipedia.com/,free,,,76,200,oiov,todo
-land-book.com,Landbook,design gallery,https://land-book.com/submission-guidelines,free,dofollow,,73,403,linkdr+oiov+corey,todo
-postmake.io,PostMake,directory,https://postmake.io/submit,free,,,55,200,oiov,todo
-ebool.com,eBool,software directory,https://www.ebool.com/submit,free,,,51,403,oiov,todo
-appagg.com,AppAgg,应用目录,https://appagg.com/add/,free,,,50,200,oiov,todo
+lobste.rs,Lobsters,community,https://lobste.rs,free,dofollow,,76,200,krsna,todo
+productschool.com,Product School,community,https://www.productschool.com/slack-community,free,nofollow,,75,200,krsna,todo
+slack.cloudfoundry.org,Cloud Foundry,community,https://slack.cloudfoundry.org,free,nofollow,,75,403,krsna,todo
+dataquest.io,Data Quest,community,https://www.dataquest.io/chat,free,nofollow,,74,200,krsna,todo
+devdojo.com,DevDojo,community,https://devdojo.com,free,nofollow,,74,200,krsna,todo
+hotscripts.com,Hot Scripts,software directory,https://hotscripts.com,free,nofollow,,74,200,krsna,todo
+plerdy.com,Plerdy Tools,SaaS directory,https://www.plerdy.com/best-saas-tools,free,dofollow,,74,200,krsna,todo
+detailed.com,Detailed.com,SaaS directory,https://detailed.com,free,nofollow,,73,200,krsna,todo
+ecommercefuel.com,eCommerceFuel,community,https://www.ecommercefuel.com,free,nofollow,,73,200,krsna,todo
+fark.com,Fark,community,https://www.fark.com,free,dofollow,,73,403,krsna,todo
+land-book.com,Landbook,design gallery,https://land-book.com/submission-guidelines,free,dofollow,,73,403,linkdr+oiov+corey+krsna,todo
+freebiesupply.com,Freebie Supply,design gallery,https://freebiesupply.com,free,dofollow,,72,200,krsna,todo
+peerpush.net,PeerPush,software directory,https://peerpush.net,free,dofollow,,72,200,krsna,todo
+saasbrowser.com,SaaS Browser,SaaS directory,https://saasbrowser.com,free,nofollow,,72,200,krsna,todo
+layers.to,Layers.to,design gallery,https://layers.to,free,dofollow,,71,200,krsna,todo
+productledalliance.com,Product-Led Alliance,community,https://www.productledalliance.com,free,nofollow,,70,200,krsna,todo
+craftwork.design,Craftwork.design,design gallery,https://craftwork.design,free,dofollow,,69,200,krsna,todo
+designernews.co,Designer News,community,https://www.designernews.co,free,nofollow,,69,200,krsna,todo
+godly.website,Godly,design gallery,https://godly.website/info,free,dofollow,,64,200,krsna,todo
+webguruawards.com,Webguru Awards,design gallery,https://www.webguruawards.com/site-submit,free,dofollow,,63,200,krsna,todo
+unmatchedstyle.com,Unmatched Style,design gallery,http://unmatchedstyle.com/submit,free,dofollow,,62,200,krsna,todo
+cofounderslab.com,CoFoundersLab,community,https://cofounderslab.com,free,nofollow,,61,200,krsna,todo
+shinylaunch.com,ShinyLaunch,software directory,https://shinylaunch.com,free,dofollow,,59,200,krsna,todo
+webdesignernews.com,Web Designer News,design gallery,https://webdesignernews.com,free,dofollow,,59,200,krsna,todo
+builtatlightspeed.com,Built At Lightspeed,design gallery,https://www.builtatlightspeed.com,free,dofollow,,57,200,krsna,todo
+devrant.com,devRant,community,https://devrant.com,free,nofollow,,57,200,krsna,todo
+remote.tools,Remote Tools,community,https://www.remote.tools,free,nofollow,,56,200,krsna,todo
+postmake.io,PostMake,directory,https://postmake.io/submit,free,,,55,200,oiov+krsna+krsna,todo
+saaslandingpage.com,SaaS Landing Page,design gallery,https://saaslandingpage.com,free,dofollow,,54,200,krsna,todo
+milliondothomepage.com,Million Dot Homepage (2026),software directory,https://milliondothomepage.com,free,dofollow,,52,200,krsna,todo
+thefastlaneforum.com,Fastlane Forum,community,https://www.thefastlaneforum.com/community,free,nofollow,,52,403,krsna,todo
+besttoolvault.com,Best Tool Vault,software directory,https://besttoolvault.com,free,dofollow,,51,200,krsna,todo
+ebool.com,eBool,software directory,https://www.ebool.com/submit,free,,,51,403,oiov+krsna,todo
+trustiner.com,Trustiner,software directory,https://trustiner.com,free,dofollow,,51,200,krsna,todo
+appagg.com,AppAgg,应用目录,https://appagg.com/add/,free,,,50,200,oiov+krsna,todo
+thatappshow.com,That App Show,software directory,https://thatappshow.com,free,dofollow,,50,200,krsna,todo
+appsytools.com,Appsy Tools,software directory,https://appsytools.com,free,dofollow,,49,200,krsna,todo
+curlship.com,CurlShip,SaaS directory,https://curlship.com,free,dofollow,,49,200,krsna,todo
+productmanagerhq.com,Product HQ,community,https://www.productmanagerhq.com/join-the-community,free,nofollow,,49,403,krsna,todo
+frameplate.co,Frameplate,design gallery,https://frameplate.co,free,dofollow,,48,200,krsna,todo
+huntfortools.com,Hunt for Tools,software directory,https://huntfortools.com,free,dofollow,,48,200,krsna,todo
+launchscroll.com,Launch Scroll,software directory,https://launchscroll.com,free,dofollow,,48,200,krsna,todo
+outreachdesk.com,Outreach Desk,community,https://outreachdesk.com,free,nofollow,,48,200,krsna,todo
+beamtools.com,Beam Tools,software directory,https://beamtools.com,free,dofollow,,47,200,krsna,todo
+toshilist.com,Toshi List,software directory,https://toshilist.com,free,dofollow,,47,200,krsna,todo
+creativetribes.co,Creative Tribes,community,http://creativetribes.co,free,nofollow,,46,200,krsna,todo
+deadsimplesites.com,Dead Simple Sites,design gallery,https://deadsimplesites.com,free,dofollow,,46,200,krsna,todo
+designspells.com,Design spells,design gallery,https://www.designspells.com,free,dofollow,,46,200,krsna,todo
+fuse.kiwi,Fuse.kiwi,design gallery,https://www.fuse.kiwi,free,dofollow,,46,200,krsna,todo
+mystarttools.com,My Start Tools,software directory,https://mystarttools.com,free,dofollow,,46,200,krsna,todo
+productlistdir.com,Product List Dir,software directory,https://productlistdir.com,free,dofollow,,46,200,krsna,todo
+softwarebolt.com,Software Bolt,software directory,https://softwarebolt.com,free,dofollow,,46,200,krsna,todo
+stackdirectory.com,Stack Directory,software directory,https://stackdirectory.com,free,dofollow,,46,200,krsna,todo
+unita.co,Unita,community,https://unita.co,free,nofollow,,46,200,krsna,todo
+ashlist.com,Ash List,software directory,https://ashlist.com,free,dofollow,,45,200,krsna,todo
+curateclick.com,CurateClick,software directory,https://curateclick.com,free,nofollow,,45,200,krsna,todo
+dark.design,Dark,design gallery,https://www.dark.design,free,dofollow,,45,200,krsna,todo
+neeed.com,Neeed Directory,software directory,https://neeed.com,free,dofollow,,45,200,krsna,todo
+saasroots.com,SaaS Roots,SaaS directory,https://saasroots.com,free,dofollow,,45,200,krsna,todo
+toolcosmos.com,Tool Cosmos,software directory,https://toolcosmos.com,free,dofollow,,44,200,krsna,todo
+toptrendtools.com,Top Trend Tools,software directory,https://toptrendtools.com,free,dofollow,,44,200,krsna,todo
+saastoolsdir.com,SaaS Tools Dir,software directory,https://saastoolsdir.com,free,dofollow,,43,200,krsna,todo
+tooljourney.com,Tool Journey,software directory,https://tooljourney.com,free,dofollow,,43,200,krsna,todo
+toolsignal.com,Tool Signal,software directory,https://toolsignal.com,free,dofollow,,43,200,krsna,todo
+sourcedir.com,Source Dir,software directory,https://sourcedir.com,free,dofollow,,42,200,krsna,todo
+tailkits.com,Tailkits.com,design gallery,https://tailkits.com,free,dofollow,,42,200,krsna,todo
+toolslisthq.com,Tools List HQ,software directory,https://toolslisthq.com,free,dofollow,,42,200,krsna,todo
+humanornot.so,Human or Not,software directory,https://humanornot.so,free,nofollow,,41,200,krsna,todo
+smartkithub.com,Smart Kit Hub,software directory,https://smartkithub.com,free,dofollow,,41,200,krsna,todo
+tinytoolhub.com,Tiny Tool Hub,software directory,https://tinytoolhub.com,free,dofollow,,41,200,krsna,todo
+darkmodedesign.com,Dark Mode Design,design gallery,https://www.darkmodedesign.com,free,dofollow,,40,200,krsna,todo
+make.rs,Make.rs,community,https://make.rs,free,nofollow,,40,200,krsna,todo
+pfolios.net,PFolios,design gallery,https://pfolios.net,free,dofollow,,40,200,krsna,todo
+themegatools.com,The Mega Tools,software directory,https://themegatools.com,free,dofollow,,40,200,krsna,todo
+frontenddevelopers.org,Front-end Developers,community,http://frontenddevelopers.org,free,nofollow,,39,200,krsna,todo
+ios-developers.io,iOS Developers,community,https://ios-developers.io,free,nofollow,,38,200,krsna,todo
+remotelyone.com,Remotely One,community,https://www.remotelyone.com,free,nofollow,,38,200,krsna,todo
+toolsunderradar.com,Tools Under Radar,software directory,https://toolsunderradar.com,free,dofollow,,38,200,krsna,todo
+audienti.com,Growmance,community,https://audienti.com/growmance,free,nofollow,,36,200,krsna,todo
+founderio.com,founderio,community,https://www.founderio.com,free,nofollow,,36,200,krsna,todo
+flatui.com,Flat Ui,design gallery,https://flatui.com/submit-flat-ui-designs,free,dofollow,,35,200,krsna,todo
+madewithlovable.com,Made with Lovable,software directory,https://madewithlovable.com,free,nofollow,,35,200,krsna,todo
+adsly.io,Adsly,software directory,https://adsly.io,free,nofollow,,34,200,krsna,todo
+deck.gallery,Deck Gallery,design gallery,https://www.deck.gallery,free,dofollow,,34,403,krsna,todo
+landscape.vc,Landscape,community,https://www.landscape.vc/community,free,nofollow,,34,525,krsna,todo
 ogimage.gallery,OGimage.gallery,design gallery,https://ogimage.gallery/submit,free,unknown,,33,200,linkdr+oiov,todo
-businesshunt.co,BusinessHunt,directory,https://businesshunt.co/submit,free,,,30,200,oiov+corey,todo
+genzvcs.com,GenZ VCs,community,https://www.genzvcs.com/join-us,free,nofollow,,32,200,krsna,todo
+cartcraze.com,Cartcraze,design gallery,https://cartcraze.com/submit,free,dofollow,,31,200,krsna,todo
+businesshunt.co,BusinessHunt,directory,https://businesshunt.co/submit,free,,,30,200,oiov+corey+krsna,todo
 publishyoursaas.com,PublishYourSaaS,directory,https://publishyoursaas.com/submit,free,,,30,200,oiov,todo
-owwly.com,Owwly,directory,https://owwly.com,free,,,21,200,oiov,todo
+grambots.com,GramBots,software directory,https://grambots.com,free,dofollow,,29,200,krsna,todo
+founderslist.com,FoundersList,community,https://founderslist.com,free,nofollow,,28,200,krsna,todo
+wearenocode.com,WeAreNoCode,community,https://www.wearenocode.com,free,nofollow,,28,200,krsna,todo
+bufferapps.com,BufferApps,software directory,https://bufferapps.com,free,nofollow,,26,200,krsna,todo
+storefront.design,Storefront Design,design gallery,https://www.storefront.design,free,dofollow,,26,200,krsna,todo
+templatefame.com,TemplateFame,design gallery,https://templatefame.com,free,dofollow,,26,200,krsna,todo
+indiemaker.co,IndieMaker,community,https://indiemaker.co,free,nofollow,,23,200,krsna,todo
+allhrsoftware.com,All HR Software,software directory,https://allhrsoftware.com,free,nofollow,,21,200,krsna,todo
+owwly.com,Owwly,directory,https://owwly.com,free,,,21,200,oiov+cmo+krsna,todo
+seoulstartups.com,SEOUL Startups,community,https://www.seoulstartups.com,free,nofollow,,20,200,krsna,todo
+azn8.com,AZN8,SaaS directory,https://azn8.com/,free,dofollow,,19,200,krsna,todo
+justgotfound.com,JustGotFound,software directory,https://justgotfound.com,free,nofollow,,19,200,krsna,todo
+urabin.com,Urabin,software directory,https://urabin.com,free,nofollow,,19,200,krsna,todo
+apprater.com,AppRater,software directory,https://apprater.com,free,nofollow,,18,200,krsna,todo
+founderkit.com,Founderkit,software directory,https://founderkit.com,free,nofollow,,18,200,krsna,todo
+funneldirectory.com,Funnel Directory,directory,https://funneldirectory.com,free,dofollow,,18,200,krsna,todo
+internetisbeautiful.com,Internet Is Beautiful,software directory,https://internetisbeautiful.com,free,nofollow,,18,200,krsna,todo
+topsimilarsites.com,Top Similar Sites,software directory,https://topsimilarsites.com,free,nofollow,,18,200,krsna,todo
+techmasters.chat,#TechMasters,community,https://techmasters.chat,free,nofollow,,17,200,krsna,todo
+growthjunkie.com,Growth Junkie,software directory,https://growthjunkie.com,free,nofollow,,15,200,krsna,todo
 websurl.com,WebsURL,directory,https://www.websurl.com/submit,free,,,15,200,oiov,todo
-indiehustles.com,IndieHustles,directory,https://indiehustles.com/submit,free,,,13,200,oiov+corey,todo
+broadwise.org,Broadwise.org,community,https://broadwise.org,free,nofollow,,14,200,krsna,todo
+dujoor.com,Dujoor,software directory,https://dujoor.com,free,nofollow,,14,200,krsna,todo
+neede.co,Neede,design gallery,https://neede.co,free,dofollow,,14,200,krsna,todo
+indiehustles.com,IndieHustles,directory,https://indiehustles.com/submit,free,,,13,200,oiov+corey+krsna,todo
+once.tools,once.tools,software directory,https://once.tools,free,nofollow,,12,200,krsna,todo
+twelvetools.com,Twelve Tools,software directory,https://twelvetools.com,free,dofollow,,12,200,krsna,todo
+blkns.co,Belkins B2B Sales,community,https://blkns.co,free,nofollow,,11,200,krsna,todo
+saascss.com,Saas Css,design gallery,https://saascss.com/submit,free,dofollow,,11,200,krsna,todo
+indielondon.co,Indie London,community,https://www.indielondon.co,free,nofollow,,10,200,krsna,todo
+siliconprairietech.com,Silicon Prairie Tech,community,http://siliconprairietech.com/invite,free,nofollow,,10,200,krsna,todo
+indiehacker.tools,indiehacker.tools,community,https://indiehacker.tools,free,nofollow,,9,200,krsna,todo
+listd.in,Listd,software directory,https://listd.in,free,dofollow,,9,200,krsna,todo
+snowballclub.com,Snowball club,community,https://snowballclub.com,free,nofollow,,9,200,krsna,todo
+businesstoolvault.com,Business Tool Vault,software directory,https://businesstoolvault.com,free,nofollow,,8,200,krsna,todo
+hackerspad.net,Hackers Pad,community,https://hackerspad.net,free,nofollow,,8,200,krsna,todo
+landin.page,Awesome Landing Page Tools (landin.page),software directory,https://landin.page,free,nofollow,,8,200,krsna,todo
+donkey.directory,Donkey Directories,software directory,https://donkey.directory,free,nofollow,,7,200,krsna,todo
+toplistly.com,Toplistly,software directory,https://toplistly.com,free,nofollow,,7,200,krsna,todo
+awesometools.com,Awesome Tools,software directory,https://awesometools.com,free,dofollow,,5,200,krsna,todo
+founderopedia.com,Founderopedia,community,https://founderopedia.com,free,nofollow,,3,200,krsna,todo
+indiehackerprojects.com,Indie Hacker Projects,software directory,https://indiehackerprojects.com,free,dofollow,,3,200,krsna,todo
 10015.io,10015.io Product Finder,product directory,https://10015.io/product-finder/submit,free,,,,200,oiov,todo
 404s.design,,design gallery,https://404s.design/submit,free,unknown,,,200,linkdr,todo
-9sites.net,9sites.net,老式目录（DMOZ 式）,https://www.9sites.net/addurl.php,free,,,,200,oiov,todo
+9sites.net,9sites.net,老式目录（DMOZ 式）,https://www.9sites.net/addurl.php,free,,,,200,oiov+krsna+krsna,todo
 a1.gallery,,design gallery,https://a1.gallery/submit,free,dofollow,,,200,linkdr,todo
-activesearchresults.com,Active Search Results,搜索引擎提交,https://www.activesearchresults.com/addwebsite.php,free,,,,200,oiov+corey,todo
+activesearchresults.com,Active Search Results,搜索引擎提交,https://www.activesearchresults.com/addwebsite.php,free,,,,200,oiov+corey+krsna,todo
 appsgit.com,appsgit,开源应用目录,https://appsgit.com/submit,free,,,,200,oiov,todo
 awesome.tools,,directory,https://awesome.tools/submit,free,dofollow,yes,,200,linkdr,todo
 bbs.ss,出海栈 bbs.ss,中文开发者社区,https://bbs.ss/works/new,free,,,,200,oiov,todo
 bearblog.dev,Bear Blog,博客平台,https://bearblog.dev/accounts/signup/,free,,,,200,oiov,todo
+bestsaastools.com,Best SaaS Tools,SaaS directory,https://www.bestsaastools.com,free,dofollow,,0,200,krsna,todo
 csslight.com,,design gallery,https://csslight.com/user/submit,free,unknown,,,200,linkdr,todo
 cta.gallery,,design gallery,https://cta.gallery/submit,free,dofollow,,,200,linkdr,todo
 designnominees.com,,design gallery,https://designnominees.com/submit,free,unknown,,,200,linkdr,todo
 designtools.fyi,,design gallery,https://designtools.fyi/submit,free,dofollow,,,200,linkdr,todo
-ecomm.design,,design gallery,https://ecomm.design/submit,free,unknown,,,200,linkdr,todo
+ecomm.design,,design gallery,https://ecomm.design/submit,free,unknown,,,200,linkdr+krsna,todo
 filehorse.com,FileHorse,software download,https://www.filehorse.com/contact/,free,,,,200,oiov,todo
 fontsinuse.com,,design gallery,https://fontsinuse.com,free,dofollow,,,200,linkdr,todo
 footer.design,,design gallery,https://footer.design/submit,free,dofollow,,,200,linkdr,todo
 fosshub.com,FossHub,开源下载站,https://www.fosshub.com/contact.html,free,,,,200,oiov,todo
 freenosignup.com,FreeNoSignup,tool directory,https://freenosignup.com/submit/,free,,,,200,oiov,todo
 freewarefiles.com,FreewareFiles,software directory,https://www.freewarefiles.com/submit-software.html,free,,,,200,oiov,todo
-github.com,GitHub（阮一峰周刊 issues 等）,开源社区/周刊投稿,https://github.com/ruanyf/weekly/issues,free,,,,200,oiov,todo
+github.com,GitHub（阮一峰周刊 issues 等）,开源社区/周刊投稿,https://github.com/ruanyf/weekly/issues,free,,,,200,oiov+cmo,todo
 hoverstat.es,,design gallery,https://hoverstat.es/about,free,dofollow,,,200,linkdr,todo
-inc42.com,Inc42,media,,free,,,,200,ours,todo
+inc42.com,Inc42,media,,free,,,,200,ours+krsna,todo
 linuxlinks.com,LinuxLinks,software directory,https://www.linuxlinks.com/,free,,,,200,oiov,todo
 majorgeeks.com,MajorGeeks,software download,mailto:mgnews@majorgeeks.com,free,,,,200,oiov,todo
 meta.appinn.net,小众软件 发现频道,中文社区（Discourse）,https://meta.appinn.net/c/faxian/10,free,,,,200,oiov,todo
 minimal.gallery,,design gallery,https://minimal.gallery/submit,free,dofollow,,,200,linkdr,todo
 navbar.gallery,,design gallery,https://navbar.gallery,free,unknown,,,200,linkdr,todo
 nosignuptools.com,NoSignupTools,tool directory,https://nosignuptools.com/submit,free,,,,200,oiov,todo
-onepagelove.com,,design gallery,https://onepagelove.com/submit,free,dofollow,,,200,linkdr,todo
+onepagelove.com,,design gallery,https://onepagelove.com/submit,free,dofollow,,,200,linkdr+krsna,todo
 openhub.net,Open Hub,开源档案,https://www.openhub.net/,free,,,,403,oiov,todo
 pageflows.com,,design gallery,https://pageflows.com,free,unknown,,,200,linkdr,todo
 portal.10words.io,10 Words,directory,https://portal.10words.io/auth/register,free,,,,200,oiov+corey,todo
 pricingpages.design,,design gallery,https://pricingpages.design/submit,free,unknown,,,200,linkdr,todo
+quora.com,Quora,community,https://www.quora.com/,free,,,,403,cmo+krsna,todo
 recent.design,,design gallery,https://godly.website/submit,free,dofollow,,,200,linkdr,todo
+saashunt.io,SaasHunt,SaaS directory,https://saashunt.io,free,dofollow,,0,403,krsna,todo
 saasinterface.com,,design gallery,https://saasinterface.com/submit,free,unknown,,,200,linkdr,todo
-saaspo.com,SaaSPo,design gallery,https://saaspo.com/submit,free,unknown,,,429,linkdr+oiov,todo
+saaspo.com,SaaSPo,design gallery,https://saaspo.com/submit,free,unknown,,,429,linkdr+oiov+krsna,todo
 seesaw.website,,design gallery,https://tally.so/r/wd90Pd,free,unknown,,,200,linkdr,todo
 siiimple.com,,design gallery,https://siiimple.com/submit,free,unknown,,,200,linkdr,todo
-siteinspire.com,,design gallery,https://siteinspire.com/about,free,unknown,,,429,linkdr,todo
+siteinspire.com,,design gallery,https://siteinspire.com/about,free,unknown,,,429,linkdr+krsna,todo
 snapfiles.com,SnapFiles,software download,https://www.snapfiles.com/dev/,free,,,,200,oiov,todo
-softpedia.com,Softpedia,software download,https://www.softpedia.com/user/submit.shtml,free,,,,403,oiov,todo
+softpedia.com,Softpedia,software download,https://www.softpedia.com/user/submit.shtml,free,,,,403,oiov+krsna,todo
 software.informer.com,Software Informer,software directory,https://software.informer.com/,free,,,,403,oiov,todo
-somuch.com,SoMuch,web directory,https://www.somuch.com/submit-links/,free,,,,200,oiov,todo
+stacker.news,Stacker News,community,https://stacker.news/,free,,,,200,cmo+krsna,todo
 toolhunting.com,Tool Hunting,directory,https://www.toolhunting.com/submit-a-tools,free,,,,200,oiov,todo
-toools.design,,design gallery,https://toools.design/submission,free,dofollow,,,200,linkdr,todo
+toools.design,,design gallery,https://toools.design/submission,free,dofollow,,,200,linkdr+krsna,todo
 uiverse.io,,design gallery,https://uiverse.io/create,free,unknown,,,403,linkdr,todo
 updatestar.com,UpdateStar,software directory,https://www.updatestar.com/en/software/submit,free,,,,200,oiov,todo
 uptodown.dev,Uptodown,应用商店,https://www.uptodown.dev,free,,,,200,oiov,todo
 v2ex.com,V2EX 分享创造,社区论坛,https://www.v2ex.com/signup,free,,,,200,oiov,todo
 videohelp.com,VideoHelp,软件库,https://www.videohelp.com/softwareedit?newtool=1,free,,,,200,oiov,todo
-webdesign-inspiration.com,,design gallery,https://webdesign-inspiration.com/web-design-site/submit,free,unknown,,,200,linkdr+corey,todo
+webdesign-inspiration.com,,design gallery,https://webdesign-inspiration.com/web-design-site/submit,free,unknown,,,200,linkdr+corey+krsna,todo
 write.as,Write.as,内容博客,https://write.as/new,free,,,,200,oiov,todo
-marsx.dev,MarsX,AI tools,https://marsx.dev/ai-startups,free,unknown,,45,200,linkdr+oiov,todo
-bestofai.com,bestofai.com,AI tools,https://bestofai.com,free,dofollow,,43,200,linkdr+oiov,todo
-lachief.io,Lachief.io,AI tools,https://tally.so/r/w4Jb4b,free,dofollow,,21,200,linkdr+oiov,todo
+neilpatel.com,Neil Patel AI Tools Directory,AI tools,https://neilpatel.com/ai-tools/,free,nofollow,,91,200,krsna,todo
+aisite.medsci.cn,MedSci AI,AI tools,https://aisite.medsci.cn,free,dofollow,,74,202,krsna,todo
+magai.co,Magai's AI Library,AI tools,https://magai.co/ai-tools,free,nofollow,,73,200,krsna,todo
+bensbites.com,Ben's Bites,AI tools,https://bensbites.com,free,nofollow,,67,200,krsna,todo
+dailybot.com,DailyBot AI,AI tools,https://dailybot.com/ai-tools,free,dofollow,,60,200,krsna,todo
+aithor.com,Aithor AI Directory,AI tools,https://aithor.com/directory,free,dofollow,,58,200,krsna,todo
+lbbai.com,lbbai,AI tools,https://lbbai.com,free,dofollow,,58,200,krsna,todo
+aitoolhunt.com,AIToolHunt,AI tools,https://aitoolhunt.com,free,dofollow,,55,200,krsna,todo
+poweruptools.com,Power Up Tools,AI tools,https://poweruptools.com,free,dofollow,,50,200,krsna,todo
+108ai.com,108AI,AI tools,https://www.108ai.com,free,nofollow,,48,200,krsna,todo
+aigc160.com,AIGC 160,AI tools,https://aigc160.com,free,dofollow,,48,200,krsna,todo
+phygital.plus,Phygital+ AI Library,AI tools,https://phygital.plus,free,nofollow,,47,200,krsna,todo
+saasfield.com,SaaS Field,AI tools,https://saasfield.com,free,dofollow,,47,200,krsna,todo
+toolfinddir.com,Tool Find Dir,AI tools,https://toolfinddir.com,free,dofollow,,47,200,krsna,todo
+marsx.dev,MarsX,AI tools,https://marsx.dev/ai-startups,free,unknown,,45,200,linkdr+oiov+krsna,todo
+bestofai.com,bestofai.com,AI tools,https://bestofai.com,free,dofollow,,43,200,linkdr+oiov+krsna,todo
+superaiboom.com,Super AI Boom,AI tools,https://superaiboom.com,free,dofollow,,43,200,krsna,todo
+ailaunch.space,AI Launch Space,AI tools,https://ailaunch.space,free,dofollow,,42,200,krsna,todo
+thekeytools.com,The Key Tools,AI tools,https://thekeytools.com,free,dofollow,,42,200,krsna,todo
+toolprism.com,Tool Prism,AI tools,https://toolprism.com,free,dofollow,,42,200,krsna,todo
+latestaiupdates.com,Latest AI Updates,AI tools,https://latestaiupdates.com,free,dofollow,,41,200,krsna,todo
+theapptools.com,The App Tools,AI tools,https://theapptools.com,free,dofollow,,41,200,krsna,todo
+textify.ai,TEXTIFY,AI tools,https://textify.ai/directory,free,dofollow,,40,200,krsna,todo
+toptools.ai,TopTools.ai,AI tools,https://toptools.ai,free,nofollow,,33,200,krsna,todo
+toolsclaw.com,ToolsClaw,AI tools,https://toolsclaw.com,free,dofollow,,32,200,krsna,todo
+nanai.tools,NaNAI.tools,AI tools,https://nanai.tools,free,dofollow,,29,200,krsna,todo
+saasbaba.com,SaaSBaba,AI tools,https://saasbaba.com,free,nofollow,,26,200,krsna,todo
+lachief.io,Lachief.io,AI tools,https://tally.so/r/w4Jb4b,free,dofollow,,21,200,linkdr+oiov+krsna,todo
+madewithbolt.com,Made with Bolt,AI tools,https://madewithbolt.com,free,nofollow,,21,200,krsna,todo
+aiart.tools,AIArt.Tools,AI tools,https://aiart.tools,free,dofollow,,18,200,krsna,todo
+aidemos.com,AI Demos,AI tools,https://aidemos.com,free,nofollow,,18,200,krsna,todo
+igniter.ai,Igniter AI,AI tools,https://www.igniter.ai,free,dofollow,,16,200,krsna,todo
+aifeed.dev,aifeed.dev,AI tools,https://aifeed.dev,free,nofollow,,13,200,krsna,todo
+ainavbar.ai,AI Navbar,AI tools,https://ainavbar.ai,free,dofollow,,13,200,krsna,todo
+aiawesome.com,AI Awesome,AI tools,https://www.aiawesome.com,free,dofollow,,12,200,krsna,todo
+aitoolz.com,AI Toolz,AI tools,https://aitoolz.com,free,dofollow,,8,200,krsna,todo
+vercelapp.com,VercelAPP,AI tools,https://vercelapp.com,free,dofollow,,5,200,krsna,todo
+aimarketingdirectory.com,AI Marketing Directory,AI tools,https://aimarketingdirectory.com,free,nofollow,,2,200,krsna,todo
 advanced-innovation.io,Advanced Innovation GmbH,AI tools,https://advanced-innovation.io/ki-tool-einreichen,free,unknown,,,200,linkdr+oiov,todo
-aibest.tools,,AI tools,https://aibest.tools/submit,free,unknown,,,200,linkdr,todo
+aiagentstore.ai,AI Agent Store,AI tools,https://aiagentstore.ai/,free,,,,200,cmo+krsna,todo
+aibest.tools,,AI tools,https://aibest.tools/submit,free,unknown,,,200,linkdr+krsna,todo
 aichief.com,,AI tools,https://aichief.com/submit-ai-tool,free,dofollow,,,403,linkdr+corey,todo
-aidirectori.es,,AI tools,https://aidirectori.es/submit-ai-tool,free,dofollow,,,200,linkdr,todo
-aidirectory.com,,AI tools,https://aidirectory.com/submit,free,unknown,,,200,linkdr,todo
+aidirectori.es,,AI tools,https://aidirectori.es/submit-ai-tool,free,dofollow,,,200,linkdr+krsna,todo
+aidirectory.com,,AI tools,https://aidirectory.com/submit,free,unknown,,,200,linkdr+krsna,todo
 aidirectory.org,Ai Directory,AI tools,https://aidirectory.org/user-submit,free,dofollow,,,200,linkdr+oiov,todo
 aidirectory.website,,AI tools,https://aidirectory.website/submit,free,unknown,,,200,linkdr,todo
 aidreamhub.com,,AI tools,https://aidreamhub.com/submit,free,unknown,yes,,200,linkdr,todo
-aidude.info,,AI tools,https://aidude.info/submit-your-tool,free,unknown,,,200,linkdr,todo
+aidude.info,,AI tools,https://aidude.info/submit-your-tool,free,unknown,,,200,linkdr+krsna,todo
 aifordevelopers.org,,AI tools,https://aifordevelopers.org/submit,free,unknown,,,200,linkdr,todo
 aiforme.wiki,,AI tools,https://aiforme.wiki/submit,free,unknown,,,200,linkdr,todo
 aigearbase.com,,AI tools,https://aigearbase.com/submit,free,nofollow,,,200,linkdr,todo
+aigeneration.com,AI Generation,AI tools,https://aigeneration.com,free,dofollow,,0,200,krsna,todo
 aihubs.ai,,AI tools,https://aihubs.ai/submit,free,dofollow,yes,,200,linkdr,todo
 aihuntlist.com,,AI tools,https://aihuntlist.com/submission/new,free,unknown,yes,,200,linkdr,todo
 aijet.cc,,AI tools,https://aijet.cc/submit,free,dofollow,yes,,200,linkdr,todo
@@ -276,11 +580,11 @@ aiprofind.com,,AI tools,https://aiprofind.com,free,unknown,,,403,linkdr,todo
 aipulse.fyi,,AI tools,https://aipulse.fyi/submit,free,dofollow,,,200,linkdr,todo
 airespo.com,,AI tools,https://airespo.com/submit-tool,free,dofollow,,,200,linkdr,todo
 aisotools.com,,AI tools,https://aisotools.com/submit,free,unknown,,,200,linkdr,todo
-aisuperhub.io,,AI tools,https://aisuperhub.io/submit,free,unknown,,,200,linkdr,todo
+aisuperhub.io,,AI tools,https://aisuperhub.io/submit,free,unknown,,,200,linkdr+krsna,todo
 aisupersmart.com,aisupersmart,AI tools,https://aisupersmart.com/submit-tool,free,unknown,,,200,linkdr+oiov,todo
-aitogrow.com,AI to Grow,AI tools,https://aitogrow.com,free,unknown,,,200,linkdr+oiov,todo
-aitoolboard.com,,AI tools,https://aitoolboard.com/submit,free,dofollow,,,200,linkdr,todo
-aitoolex.com,,AI tools,https://aitoolex.com/submit-ai-tool,free,unknown,,,200,linkdr,todo
+aitogrow.com,AI to Grow,AI tools,https://aitogrow.com,free,unknown,,,200,linkdr+oiov+krsna,todo
+aitoolboard.com,,AI tools,https://aitoolboard.com/submit,free,dofollow,,,200,linkdr+krsna,todo
+aitoolex.com,,AI tools,https://aitoolex.com/submit-ai-tool,free,unknown,,,200,linkdr+krsna,todo
 aitoollist.org,,AI tools,https://aitoollist.org/submit-a-tool,free,unknown,,,200,linkdr,todo
 aitools.xyz,,AI tools,https://aitools.xyz/submit-tool,free,nofollow,,,200,linkdr,todo
 aitoolsaver.com,,AI tools,https://aitoolsaver.com/submit-ai-tool,free,dofollow,yes,,200,linkdr,todo
@@ -289,425 +593,657 @@ aitoolslist.io,,AI tools,https://aitoolslist.io/submit-ai-tool,free,unknown,,,20
 aitoolsmarketer.com,AI Tools Marketer,AI tools,https://aitoolsmarketer.com/submit,free,dofollow,yes,,200,linkdr+oiov,todo
 aitoolswiki.com,,AI tools,https://aitoolswiki.com/submit-tool,free,unknown,,,200,linkdr,todo
 aitooltracker.com,,AI tools,https://aitooltracker.com/dashboard,free,unknown,,,200,linkdr,todo
-aitooltrek.com,,AI tools,https://aitooltrek.com/submit,free,unknown,yes,,200,linkdr,todo
+aitooltrek.com,,AI tools,https://aitooltrek.com/submit,free,unknown,yes,,200,linkdr+krsna,todo
 aitop10.tools,,AI tools,https://aitop10.tools/submit,free,unknown,yes,,200,linkdr,todo
 aitoprank.com,AI Top Rank,AI tools,https://aitoprank.com,free,unknown,,,200,linkdr+oiov,todo
 aitrendytools.com,,AI tools,https://aitrendytools.com/submit,free,dofollow,,,200,linkdr+corey,todo
-aixcollection.com,,AI tools,https://aixcollection.com/submit,free,unknown,,,200,linkdr,todo
+aixcollection.com,,AI tools,https://aixcollection.com/submit,free,unknown,,,200,linkdr+krsna,todo
 artificin.com,,AI tools,https://artificin.com/submit-ai-tool,free,mixed,,,200,linkdr,todo
-basedtools.ai,Based Tools,AI tools,https://www.basedtools.ai/submit,free,,,,200,oiov,todo
+basedtools.ai,Based Tools,AI tools,https://www.basedtools.ai/submit,free,,,,200,oiov+krsna,todo
 best-ai.org,,AI tools,https://best-ai.org/submit-tool,free,unknown,,,200,linkdr,todo
 bestofai.io,,AI tools,https://bestofai.io/submit,free,unknown,,,200,linkdr,todo
 beyondaitools.com,,AI tools,https://beyondaitools.com/product/submit,free,unknown,,,200,linkdr,todo
 brofindai.com,,AI tools,https://brofindai.com/submit,free,unknown,,,200,linkdr,todo
 chatdevelopers.com,,AI tools,https://chatdevelopers.com,free,unknown,,,200,linkdr,todo
-chatgptdemo.com,chatgptdemo (ex AI Tools Details),AI tools,https://chatgptdemo.com/submit-a-product,free,unknown,,,200,linkdr+oiov,todo
+chatgptdemo.com,chatgptdemo (ex AI Tools Details),AI tools,https://chatgptdemo.com/submit-a-product,free,unknown,,,200,linkdr+oiov+krsna,todo
 citedindex.com,,AI tools,https://citedindex.com/submit,free,unknown,,,200,linkdr,todo
 codehype.ai,,AI tools,https://codehype.ai/submit,free,unknown,,,200,linkdr,todo
 collectai.tools,,AI tools,https://collectai.tools/submit,free,unknown,,,200,linkdr,todo
 detectortools.ai,,AI tools,https://detectortools.ai/submit-tool,free,unknown,,,200,linkdr,todo
 docs.google.com,Ai Infinity,AI tools,https://docs.google.com/forms/d/e/1FAIpQLSeuaZvj-s7KkI5Zp41q9LX0i9suH61c7JR2qe6sBdDtP9r9Sg/viewform?usp=send_form,free,,,,200,oiov,todo
 doforai.tools,,AI tools,https://doforai.tools/submit,free,unknown,yes,,200,linkdr,todo
-dokeyai.com,DokeyAI,AI tools,https://dokeyai.com/submit,free,dofollow,yes,,200,linkdr+oiov,todo
+dokeyai.com,DokeyAI,AI tools,https://dokeyai.com/submit,free,dofollow,yes,,200,linkdr+oiov+krsna,todo
 every-ai.com,Every AI,AI tools,https://every-ai.com/submit-tool,free,dofollow,,,200,linkdr+oiov+corey,todo
 findanaitools.com,,AI tools,https://findanaitools.com/s/submit,free,unknown,,,200,linkdr,todo
 findtools.ai,,AI tools,https://findtools.ai/submit,free,dofollow,,,200,linkdr,todo
 flowtools.co,,AI tools,https://flowtools.co/submit,free,unknown,,,200,linkdr,todo
 forms.gle,Gpt Forge,AI tools,https://forms.gle/8h1SokDHfcPwkbaZ8,free,,,,200,oiov,todo
-foundr.ai,foundr.ai,AI tools,https://foundr.ai/submit,free,dofollow,,,200,linkdr+oiov,todo
+foundr.ai,foundr.ai,AI tools,https://foundr.ai/submit,free,dofollow,,,200,linkdr+oiov+krsna,todo
 free-ai-tools-directory.com,,AI tools,https://free-ai-tools-directory.com/submit-request,free,unknown,,,200,linkdr,todo
-godofprompt.ai,,AI tools,https://godofprompt.ai/contact,free,unknown,,,200,linkdr,todo
+godofprompt.ai,,AI tools,https://godofprompt.ai/contact,free,unknown,,,200,linkdr+krsna,todo
+gptacademy.com,GPTAcademy,AI tools,https://gptacademy.com,free,nofollow,,0,200,krsna,todo
 havnai.com,,AI tools,https://havnai.com/submit,free,unknown,,,200,linkdr,todo
 humanornot.co,Human Or Not,AI tools,https://humanornot.co/submit-tool,free,unknown,,,403,linkdr+oiov,todo
 ilib.com,,AI tools,https://ilib.com/dashboard/submissions/new,free,unknown,,,200,linkdr,todo
 indieai.directory,,AI tools,https://indieai.directory/submit,free,unknown,,,200,linkdr,todo
+indiehunt.com,IndieHunt,AI tools,https://indiehunt.com,free,dofollow,,0,200,krsna,todo
 infrabase.ai,Infrabase.ai,AI tools,https://infrabase.ai/submit,free,,,,200,oiov,todo
-ki-suche.io,,AI tools,https://ki-suche.io,free,dofollow,,,429,linkdr,todo
+ki-suche.io,,AI tools,https://ki-suche.io,free,dofollow,,,429,linkdr+krsna,todo
 landing.mycloudmedia.co.uk,Apps and Websites,AI tools,https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html,free,,,,200,oiov,todo
-library.phygital.plus,AI library,AI tools,https://library.phygital.plus/tool-submission,free,dofollow,,,200,linkdr+oiov,todo
-listyourtool.com,,AI tools,https://listyourtool.com/submit-tool,free,unknown,,,429,linkdr,todo
+library.phygital.plus,AI library,AI tools,https://library.phygital.plus/tool-submission,free,dofollow,,,200,linkdr+oiov+krsna,todo
+listyourtool.com,,AI tools,https://listyourtool.com/submit-tool,free,unknown,,,429,linkdr+krsna,todo
 llmstxt.site,,AI tools,https://llmstxt.site/submit,free,unknown,,,200,linkdr,todo
 mossai.org,,AI tools,https://mossai.org/submit,free,unknown,,,200,linkdr,todo
-navs.site,,AI tools,https://navs.site/submit,free,dofollow,,,200,linkdr,todo
+navs.site,,AI tools,https://navs.site/submit,free,dofollow,,,200,linkdr+krsna,todo
 navtools.ai,,AI tools,https://navtools.ai/submit,free,nofollow,,,200,linkdr,todo
+netlifyapp.com,NetlifyAPP,AI tools,https://netlifyapp.com,free,dofollow,,0,200,krsna,todo
 newaiforyou.com,,AI tools,https://newaiforyou.com/submit,free,dofollow,,,200,linkdr,todo
 newtools.site,,AI tools,https://newtools.site/submit,free,dofollow,,,200,linkdr,todo
-nextgentools.me,Next Gen Tools,AI tools,https://nextgentools.me/submit-your-tool,free,unknown,,,200,linkdr+oiov,todo
-nextpedia.io,Nextpedia,AI tools,https://nextpedia.io/submit-tool,free,unknown,,,200,linkdr+oiov,todo
-openfuture.ai,nginx,AI tools,https://openfuture.ai/submit-tool,free,nofollow,,,403,linkdr+oiov,todo
-productivity.directory,Productivity Directory,AI tools,https://productivity.directory/s/submit,free,unknown,,,200,linkdr+oiov,todo
+nextgentools.io,NextGen Tools,AI tools,https://nextgentools.io,free,dofollow,,0,200,krsna,todo
+nextgentools.me,Next Gen Tools,AI tools,https://nextgentools.me/submit-your-tool,free,unknown,,,200,linkdr+oiov+krsna,todo
+nextpedia.io,Nextpedia,AI tools,https://nextpedia.io/submit-tool,free,unknown,,,200,linkdr+oiov+krsna,todo
+openfuture.ai,nginx,AI tools,https://openfuture.ai/submit-tool,free,nofollow,,,403,linkdr+oiov+krsna,todo
+productivity.directory,Productivity Directory,AI tools,https://productivity.directory/s/submit,free,unknown,,,200,linkdr+oiov+krsna,todo
 rankmyai.com,,AI tools,https://rankmyai.com/tool-addition,free,nofollow,,,200,linkdr,todo
-saasaitools.com,SaaS AI Tools,AI tools,https://saasaitools.com/submit,free,dofollow,,,200,linkdr+oiov+corey,todo
+saasaitools.com,SaaS AI Tools,AI tools,https://saasaitools.com/submit,free,dofollow,,,200,linkdr+oiov+corey+cmo+krsna,todo
 seeaifirst.com,,AI tools,https://seeaifirst.com,free,unknown,,,200,linkdr,todo
-showmebest.ai,,AI tools,https://showmebest.ai/submit,free,dofollow,yes,,200,linkdr,todo
+showmebest.ai,,AI tools,https://showmebest.ai/submit,free,dofollow,yes,,200,linkdr+krsna,todo
 spiff.store,,AI tools,https://spiff.store/submit-tool,free,dofollow,,,200,linkdr,todo
-startupaideas.com,,AI tools,https://startupaideas.com/submit,free,unknown,,,200,linkdr,todo
+startupaideas.com,,AI tools,https://startupaideas.com/submit,free,unknown,,,200,linkdr+krsna,todo
 superaitools.io,SuperAITools,AI tools,https://superaitools.io/submit-a-tool,free,unknown,,,200,linkdr+oiov,todo
 thankjohn.com,,AI tools,https://thankjohn.com/get-started,free,unknown,yes,,200,linkdr,todo
 thatsmy.ai,,AI tools,https://thatsmy.ai/submit-tool,free,nofollow,,,200,linkdr,todo
 theailibrary.co,The AI Library,AI tools,https://theailibrary.co/login,free,dofollow,,,200,linkdr+oiov,todo
-thehackstack.com,The Hack Stack,AI tools,https://thehackstack.com/register,free,unknown,,,200,linkdr+oiov,todo
-thetoolbus.ai,TheToolBus,AI tools,https://www.thetoolbus.ai/ai-tools/submit,free,,,,200,oiov,todo
-tipseason.com,TipSeason,AI tools,https://tipseason.com/ai-tools/submit-free,free,dofollow,,,200,linkdr+oiov,todo
+thehackstack.com,The Hack Stack,AI tools,https://thehackstack.com/register,free,unknown,,,200,linkdr+oiov+krsna,todo
+thetoolbus.ai,TheToolBus,AI tools,https://www.thetoolbus.ai/ai-tools/submit,free,,,,200,oiov+krsna,todo
+tipseason.com,TipSeason,AI tools,https://tipseason.com/ai-tools/submit-free,free,dofollow,,,200,linkdr+oiov+krsna,todo
 toolassistant.com,,AI tools,https://toolassistant.com/add-tool,free,nofollow,,,200,linkdr,todo
-tools-ai.online,Tools AI Online,AI tools,https://tools-ai.online/submit-tool,free,unknown,,,200,linkdr+oiov,todo
+tools-ai.online,Tools AI Online,AI tools,https://tools-ai.online/submit-tool,free,unknown,,,200,linkdr+oiov+krsna,todo
 topaitools4u.site,,AI tools,https://topaitools4u.site/submit,free,unknown,yes,,200,linkdr,todo
 unloc.tools,,AI tools,https://unloc.tools/submit-tool,free,unknown,,,200,linkdr,todo
 vantaige.io,,AI tools,https://vantaige.io/list-your-ai-tool,free,unknown,yes,,200,linkdr,todo
-waildworld.com,Waild World,AI tools,https://waildworld.com,free,dofollow,,,200,linkdr+oiov,todo
-whattheai.tech,What the AI,AI tools,https://whattheai.tech/submit,free,dofollow,,,200,linkdr+oiov+corey,todo
-woy.ai,,AI tools,https://woy.ai/submit,free,unknown,,,200,linkdr,todo
-yaatd.com,,AI tools,https://yaatd.com/submit,free,unknown,,,200,linkdr,todo
+waildworld.com,Waild World,AI tools,https://waildworld.com,free,dofollow,,,200,linkdr+oiov+krsna,todo
+whattheai.tech,What the AI,AI tools,https://whattheai.tech/submit,free,dofollow,,,200,linkdr+oiov+corey+krsna,todo
+woy.ai,,AI tools,https://woy.ai/submit,free,unknown,,,200,linkdr+krsna,todo
+yaatd.com,,AI tools,https://yaatd.com/submit,free,unknown,,,200,linkdr+krsna,todo
+google.com,Google Business Profile,web directory,https://google.com/business,free,dofollow,,100,200,krsna,todo
+wikipedia.org,Wikipedia,web directory,https://wikipedia.org,free,nofollow,,97,200,krsna,todo
+unsplash.com,Unsplash,web directory,https://unsplash.com,free,dofollow,,94,401,krsna,todo
+yelp.com,Yelp,web directory,https://yelp.com,free,nofollow,,94,403,krsna,todo
+bbb.org,Better Business BureaU,web directory,https://www.bbb.org/get-listed,free,dofollow,,93,200,krsna,todo
+fmhy.pages.dev,FMHY,web directory,https://fmhy.pages.dev/other/contributing,free,dofollow,,93,200,krsna,todo
+tripadvisor.com,TripAdvisor,web directory,https://tripadvisor.com,free,dofollow,,93,403,krsna,todo
+nextdoor.com,Nextdoor,web directory,https://nextdoor.com,free,dofollow,,91,200,krsna,todo
+angieslist.com,Angie's List,web directory,https://angieslist.com,free,dofollow,,89,403,krsna,todo
+yellowpages.com,YellowPages,web directory,https://yellowpages.com,free,dofollow,,89,403,krsna,todo
+buzzfeednews.com,BuzzFeed News,web directory,https://www.buzzfeednews.com,free,nofollow,,88,200,krsna,todo
+manta.com,Manta,web directory,https://www.manta.com,free,dofollow,,86,403,krsna,todo
+pitchbook.com,Pitchbook,web directory,https://pitchbook.com,free,dofollow,,84,403,krsna,todo
+codeproject.com,CodeProject,web directory,https://www.codeproject.com,free,dofollow,,83,200,krsna,todo
+oecd.ai,OECD AI,web directory,https://oecd.ai/en/catalogue/tools/submit,free,dofollow,,83,200,krsna,todo
+techinasia.com,Tech in Asia,web directory,https://www.techinasia.com/companies/create,free,dofollow,,83,200,krsna,todo
+bingplaces.com,Bing Places,web directory,https://www.bingplaces.com,free,nofollow,,80,200,krsna,todo
+ezlocal.com,EZLocal,web directory,https://ezlocal.com,free,dofollow,,80,403,krsna,todo
+pocket-lint.com,Pocket-lint,web directory,https://www.pocket-lint.com,free,nofollow,,80,200,krsna,todo
+showmelocal.com,Show Me Local,web directory,https://showmelocal.com,free,dofollow,,78,200,krsna,todo
+findstack.com,findstack,web directory,https://findstack.com,free,dofollow,,77,200,krsna,todo
+vccircle.com,Vccircle,web directory,https://www.vccircle.com/company/directory,free,dofollow,,77,200,krsna,todo
+app.marsdd.com,MaRS DD,web directory,https://app.marsdd.com/companies,free,dofollow,,75,403,krsna,todo
+cybo.com,Cybo,web directory,https://cybo.com,free,dofollow,,75,200,krsna,todo
+addictivetips.com,Addictive Tips,web directory,https://www.addictivetips.com/tip-us,free,nofollow,,74,200,krsna,todo
+selecthub.com,SelectHub,web directory,https://selecthub.com,free,dofollow,,74,200,krsna,todo
+secure.linkcentre.com,Link Centre,web directory,https://secure.linkcentre.com,free,dofollow,,72,200,krsna,todo
+verifieddr.com,VerifiedDR,web directory,https://verifieddr.com,free,dofollow,,71,200,krsna,todo
+startupxplore.com,Startupxplore,web directory,https://startupxplore.com/en/startups,free,dofollow,,69,200,krsna,todo
+thingtesting.com,Thing Testing,web directory,https://thingtesting.com/submit-brand,free,dofollow,,69,200,krsna,todo
+makerpad.co,MakerPad,web directory,https://www.makerpad.co,free,dofollow,,68,200,krsna,todo
+web3canvas.com,Web3Canvas,web directory,https://web3canvas.com/submit,free,nofollow,,68,403,krsna,todo
+sage.buildspace.so,buildspace,web directory,https://sage.buildspace.so,free,dofollow,,65,200,krsna,todo
+saaswarrior.brick.do,SaaS Warrior,web directory,https://saaswarrior.brick.do,free,dofollow,,63,200,krsna,todo
+seewhatnewai.com,See What New AI,web directory,https://www.seewhatnewai.com,free,dofollow,,63,200,krsna,todo
+aibesttop.com,AI Best Top,web directory,https://www.aibesttop.com,free,dofollow,,62,200,krsna,todo
+madewithvuejs.com,Made With Vuejs,web directory,https://madewithvuejs.com/submit,free,dofollow,,61,200,krsna,todo
+webwiki.co.uk,Webwiki UK,web directory,https://www.webwiki.co.uk,free,nofollow,,61,403,krsna,todo
+b2bstack.com.br,B2B Stack,web directory,https://b2bstack.com.br,free,dofollow,,60,200,krsna,todo
+submit.nextbigwhat.com,Next Big What,web directory,https://submit.nextbigwhat.com/submit-your-startup,free,dofollow,,60,200,krsna,todo
+wavel.ai,Wavel,web directory,https://wavel.ai/ai-apps,free,dofollow,,59,200,krsna,todo
+smash.vc,SmashVC,web directory,https://smash.vc/startup-newsletter,free,nofollow,,57,200,krsna,todo
+ff2050.com,FF2050.AI,web directory,https://ff2050.com,free,dofollow,,55,200,krsna,todo
+affiliate.watch,Affiliate Watch,web directory,https://affiliate.watch,free,dofollow,,54,200,krsna,todo
+bizmaker.org,BizMaker,web directory,https://www.bizmaker.org,free,dofollow,,54,403,krsna,todo
+dirjournal.com,DirJournal,web directory,https://dirjournal.com,free,dofollow,,54,403,krsna,todo
+gptstore.ai,GPTStore,web directory,https://gptstore.ai,free,dofollow,,54,200,krsna,todo
+devhub.best,DevHub,web directory,https://devhub.best,free,dofollow,,53,200,krsna,todo
+viberank.dev,Viberank,web directory,https://viberank.dev,free,dofollow,,53,200,krsna,todo
+uxdesignweekly.com,UX Design Weekly,web directory,https://uxdesignweekly.com,free,nofollow,,52,200,krsna,todo
+iuu.ai,Iuu,web directory,https://iuu.ai/submit,free,dofollow,,51,200,krsna,todo
+similarsitesearch.com,Similar Site Search,web directory,http://similarsitesearch.com/webmaster,free,dofollow,,51,403,krsna,todo
+botsfloor.com,BotsFloor,web directory,https://botsfloor.com,free,dofollow,,49,200,krsna,todo
+scoutforge.net,Scout Forge,web directory,https://scoutforge.net,free,dofollow,,49,200,krsna,todo
+thehiveindex.com,Hive Index,web directory,https://thehiveindex.com/submit,free,dofollow,,49,200,krsna+krsna,todo
+weboworld.com,Weboworld,web directory,https://weboworld.com,free,dofollow,,48,200,krsna,todo
+indietools.app,IndieTools,web directory,https://www.indietools.app,free,dofollow,,47,200,krsna,todo
+trustedrevie.ws,Trusted Reviews,web directory,https://trustedrevie.ws,free,nofollow,,47,200,krsna,todo
+ramen.tools,Ramen.Tools,web directory,https://ramen.tools,free,dofollow,,46,200,krsna,todo
+webtoolsweekly.com,Web Tools Weekly,web directory,http://webtoolsweekly.com/submit,free,dofollow,,46,200,krsna,todo
+aiai.tools,AIAI.Tools,web directory,https://aiai.tools/submit-ai-tool,free,dofollow,,45,200,krsna,todo
+familyfriendlysites.com,Family Friendly Sites,web directory,https://familyfriendlysites.com,free,dofollow,,44,200,krsna,todo
+toolsforhumans.ai,ToolsForHumans.ai,web directory,https://toolsforhumans.ai,free,dofollow,,44,200,krsna,todo
+sitepromotiondirectory.com,Site Promotion Directory,web directory,https://sitepromotiondirectory.com,free,dofollow,,43,200,krsna,todo
+globalbusinesslisting.org,Global Business Directory,web directory,https://www.globalbusinesslisting.org,free,dofollow,,42,403,krsna,todo
+toolsaiapp.com,Tools Ai,web directory,https://toolsaiapp.com,free,dofollow,,42,200,krsna,todo
+letterlist.com,Letter List,web directory,https://letterlist.com/submit,free,dofollow,,41,403,krsna,todo
+startups-list.com,Startups List,web directory,https://www.startups-list.com,free,dofollow,,41,200,krsna,todo
+thecoretools.com,The Core Tools,web directory,https://thecoretools.com,free,dofollow,,40,200,krsna,todo
+onethingwell.org,One Thing Well,web directory,https://onethingwell.org,free,nofollow,,37,200,krsna,todo
+sharefast.co,Share Fast,web directory,https://sharefast.co,free,dofollow,,37,200,krsna,todo
+boilerplatehub.com,Boilerplate Hub,web directory,https://boilerplatehub.com,free,dofollow,,36,200,krsna,todo
+pavelaunch.com,PaveLaunch,web directory,https://www.pavelaunch.com,free,dofollow,,33,200,krsna,todo
+liaiseplatform.com,Liaise Platform,web directory,https://liaiseplatform.com,free,dofollow,,32,403,krsna,todo
+techboard.com.au,Techboard,web directory,https://techboard.com.au,free,dofollow,,32,200,krsna,todo
+directory-free.com,Directory-Free,web directory,https://www.directory-free.com,free,dofollow,,31,200,krsna,todo
+go-publicly.com,Go Publicly,web directory,https://www.go-publicly.com,free,dofollow,,31,200,krsna,todo
+vibeapps.dev,Vibe Apps,web directory,https://vibeapps.dev,free,dofollow,,31,200,krsna,todo
+webworldindex.com,Web World Index,web directory,https://webworldindex.com,free,dofollow,,31,200,krsna,todo
+drchecker.org,DR Checker,web directory,https://drchecker.org,free,dofollow,,30,200,krsna,todo
+microsaas.directory,MicroSaaS Directory,web directory,https://microsaas.directory,free,dofollow,,30,200,krsna,todo
+spectacle.is,Spectacle,web directory,https://spectacle.is/submit,free,dofollow,,30,200,krsna,todo
+submitmatic.com,SubmitMatic,web directory,https://submitmatic.com/tools,free,dofollow,,30,200,krsna,todo
+mrfreetools.com,Mr. Free Tools,web directory,https://mrfreetools.com,free,dofollow,,29,403,krsna,todo
+startupdope.com,Startup Dope,web directory,https://startupdope.com/submit-news,free,dofollow,,29,200,krsna,todo
+thefastestweb.site,TheFastestWeb,web directory,https://thefastestweb.site,free,dofollow,,28,200,krsna,todo
+desifounder.com,DesiFounder,web directory,https://desifounder.com,free,dofollow,,26,200,krsna,todo
+saasdirectory.com,SaaS Directory,web directory,http://saasdirectory.com,free,dofollow,,26,200,krsna,todo
+startupproject.org,The Startup Project,web directory,https://www.startupproject.org,free,dofollow,,26,200,krsna,todo
+danrecommends.com,Dan Recommends,web directory,https://www.danrecommends.com,free,dofollow,,25,200,krsna,todo
+insanelycooltools.com,Insanely cool tools,web directory,https://www.insanelycooltools.com,free,dofollow,,25,200,krsna,todo
+producthubx.com,ProductHubX,web directory,https://producthubx.com,free,dofollow,,24,200,krsna,todo
+selected.site,Selected Site,web directory,https://selected.site,free,nofollow,,23,200,krsna,todo
+foundigy.com,Foundigy,web directory,https://foundigy.com,free,dofollow,,20,200,krsna,todo
+launchlog.fun,LaunchLog,web directory,https://launchlog.fun,free,dofollow,,20,200,krsna,todo
+aitoolhub.co,AiToolHub,web directory,https://aitoolhub.co,free,dofollow,,19,200,krsna,todo
+instantlaun.ch,InstantLaun.ch,web directory,https://instantlaun.ch,free,dofollow,,19,200,krsna,todo
+promotehour.com,Promotehour,web directory,https://promotehour.com,free,dofollow,,18,200,krsna,todo
+unboxingstartups.com,Unboxing Startups,web directory,https://unboxingstartups.com/contact,free,nofollow,,18,200,krsna,todo
+apislist.com,API List,web directory,https://apislist.com/api/add,free,dofollow,,17,200,krsna,todo
+indielaunchers.com,Indie Launchers,web directory,https://www.indielaunchers.com,free,dofollow,,17,200,krsna,todo
+startuptabs.com,Startuptabs,web directory,http://startuptabs.com,free,dofollow,,16,403,krsna,todo
+ltdhunt.com,LTD Hunt,web directory,https://www.ltdhunt.com,free,dofollow,,15,200,krsna,todo
+navgood.com,NavGood,web directory,https://www.navgood.com,free,dofollow,,15,200,krsna,todo
+bro.directory,BRO Directory,web directory,https://bro.directory,free,dofollow,,14,200,krsna,todo
+aitoolbuzz.com,AI Tools Buzz,web directory,https://aitoolbuzz.com,free,dofollow,,13,403,krsna,todo
+rankanything.online,Rank Anything,web directory,https://www.rankanything.online,free,dofollow,,12,200,krsna,todo
+sustainabilitysoftwares.com,Sustainability Softwares,web directory,https://www.sustainabilitysoftwares.com,free,dofollow,,12,200,krsna,todo
+webthat.io,Webthat,web directory,https://webthat.io,free,nofollow,,11,200,krsna,todo
+canopydirectory.com,Canopy Directory,web directory,https://www.canopydirectory.com/suggest-tool,free,dofollow,,10,200,krsna,todo
+gadgetnutz.com,Gadget Nutz,web directory,https://gadgetnutz.com/contact-us,free,dofollow,,10,200,krsna,todo
+indieproducts.io,Indie Products,web directory,https://www.indieproducts.io,free,dofollow,,10,200,krsna,todo
+aioftheday.com,AI of The Day,web directory,https://aioftheday.com/submit-a-tool,free,dofollow,,9,200,krsna,todo
+ai-saas.org,AI SaaS,web directory,https://ai-saas.org,free,dofollow,,6,200,krsna,todo
+aifinderguru.com,AI Finder Guru,web directory,https://aifinderguru.com,free,dofollow,,6,200,krsna,todo
+growthboosters.com,GrowthBoosters,web directory,https://www.growthboosters.com,free,dofollow,,6,403,krsna,todo
+openupvote.com,OpenUpvote,web directory,https://openupvote.com,free,dofollow,,6,200,krsna,todo
+toolslash.com,tool/,web directory,https://toolslash.com,free,dofollow,,6,200,krsna,todo
+slocco.com,Slocco,web directory,https://slocco.com,free,dofollow,,5,200,krsna,todo
+betalists.xyz,Betalists,web directory,https://www.betalists.xyz,free,dofollow,,4,200,krsna,todo
+launch.community,Launch.community,web directory,https://launch.community,free,dofollow,,3,200,krsna,todo
+oksaas.co,Oksaas,web directory,https://www.oksaas.co,free,dofollow,,3,200,krsna,todo
+upvotespot.com,Upvote Spot,web directory,https://upvotespot.com,free,dofollow,,3,200,krsna,todo
+allmacapps.com,All Mac Apps,web directory,https://allmacapps.com,free,dofollow,,1,200,krsna,todo
+dailytools.cc,Daily Tools,web directory,https://dailytools.cc,free,dofollow,,1,200,krsna,todo
+bizzbo.com,Bizzbo,web directory,https://bizzbo.com,free,dofollow,,0,200,krsna,todo
+free-directory.com,Free Directory,web directory,https://free-directory.com,free,dofollow,,0,200,krsna,todo
+fristo.com,Fristo,web directory,https://fristo.com,free,dofollow,,0,200,krsna,todo
+somuch.com,SoMuch,web directory,https://www.somuch.com/submit-links/,free,,,,200,oiov+krsna,todo
 f-droid.org,F-Droid,open source / dev,,free,,,,000,ours,skip: dead
 opensourcesoftwaredirectory.com,Open Source Software Directory,open source / dev,https://www.opensourcesoftwaredirectory.com/,paid,,,,200,oiov,skip: paid only
-sourceforge.net,SourceForge,software reviews,https://sourceforge.net/software/vendors/new,free,nofollow,,92,403,linkdr+oiov+corey,listed
-alternativeto.net,AlternativeTo,software reviews,https://alternativeto.net/manage-item,free,dofollow,,79,403,linkdr+oiov+corey,listed
-saashub.com,SaaSHub,software reviews,https://saashub.com/submit,free,dofollow,,79,200,linkdr+oiov+corey,listed
-slant.co,Slant,software reviews,,free,,,,526,ours,skip: dead
-tekpon.com,Tekpon,software reviews,https://tekpon.com/get-listed,paid,dofollow,,,200,linkdr+oiov,skip: paid only
-producthunt.com,Product Hunt,launch board,https://producthunt.com/posts/new,free,nofollow,,90,403,linkdr+oiov+corey,listed
-startupfa.me,Startup Fame,launch board,https://startupfa.me/submit,paid,dofollow,yes,83,429,linkdr+oiov+corey,skip: paid only
-turbo0.com,Turbo0,launch board,https://turbo0.com/auth/login,paid,dofollow,yes,79,200,linkdr+oiov+corey,listed
-findly.tools,Findly.tools,launch board,https://findly.tools/sign-in,free,dofollow,yes,78,200,linkdr+oiov+corey,listed
-theresanaiforthat.com,there's an AI for that (TAAFT),launch board,https://theresanaiforthat.com,paid,dofollow,,77,403,linkdr+oiov+corey,skip: paid only
-peerpush.com,PeerPush,launch board,https://peerpush.com/submit,free,dofollow,,73,200,linkdr+oiov+corey,listed
-tinylaunch.com,TinyLaunch,launch board,https://tinylaunch.com/submit,free,mixed,yes,71,200,linkdr+oiov+corey,listed
-openhunts.com,OpenHunts,launch board,https://openhunts.com/sign-in,free,mixed,yes,70,200,linkdr+oiov+corey,listed
-pitchwall.co,PitchWall（原 BetaPage）,launch board,https://pitchwall.co/submit,free,dofollow,,70,200,linkdr+oiov+corey,listed
-aitools.inc,AI Tools (aitools.inc),launch board,https://aitools.inc/submit,free,nofollow,,69,200,linkdr+oiov,listed
-futuretools.io,Future Tools,launch board,https://futuretools.io/submit-a-tool,free,nofollow,,69,200,linkdr+oiov+corey,listed
-startupfa.st,Startup Fast,launch board,https://startupfa.st/submit,free,mixed,yes,69,200,linkdr+oiov,listed
-foundrlist.com,FoundrList,launch board,https://foundrlist.com/agent,free,mixed,yes,64,200,linkdr+oiov,listed
+sourceforge.net,SourceForge,software reviews,https://sourceforge.net/software/vendors/new,free,nofollow,,92,403,linkdr+oiov+corey+cmo+krsna,listed
+pcmag.com,PCMag,software reviews,https://pcmag.com,paid,nofollow,,91,403,krsna,skip: paid only
+techradar.com,TechRadar Pro,software reviews,https://www.techradar.com/pro,paid,nofollow,,91,200,krsna,skip: paid only
+geekflare.com,Geekflare Tools,software reviews,https://geekflare.com,paid,nofollow,,80,200,krsna,skip: paid only
+alternativeto.net,AlternativeTo,software reviews,https://alternativeto.net/manage-item,free,dofollow,,79,403,linkdr+oiov+corey+cmo+krsna,listed
+saashub.com,SaaSHub,software reviews,https://saashub.com/submit,free,dofollow,,79,200,linkdr+oiov+corey+cmo+krsna,listed
+slant.co,Slant,software reviews,,free,,,,526,ours+krsna,skip: dead
+tekpon.com,Tekpon,software reviews,https://tekpon.com/get-listed,paid,dofollow,,,200,linkdr+oiov+cmo+krsna,skip: paid only
+x.com,X,profile / portfolio,https://x.com/,free,,,,200,cmo,listed
+wired.com,Wired,startup directory,http://www.wired.com,free,nofollow,,92,000,krsna,skip: dead
+mashable.com,Mashable,startup directory,https://mashable.com,paid,nofollow,,91,200,krsna,skip: paid only
+producthunt.com,Product Hunt,launch board,https://producthunt.com/posts/new,free,nofollow,,90,403,linkdr+oiov+corey+cmo+krsna,listed
+builtin.com,Built In,startup directory,https://builtin.com,paid,nofollow,,86,200,krsna,skip: paid only
+yourstory.com,Yourstory,startup directory,https://yourstory.com,paid,nofollow,,85,200,krsna,skip: paid only
+businessinsider.in,Business Insider India,startup directory,https://www.businessinsider.in,free,nofollow,,83,000,krsna,skip: dead
+startupfa.me,Startup Fame,launch board,https://startupfa.me/submit,paid,dofollow,yes,83,429,linkdr+oiov+corey+krsna,skip: paid only
+tech.co,Tech.co,startup directory,https://tech.co,paid,nofollow,,82,200,krsna,skip: paid only
+turbo0.com,Turbo0,launch board,https://turbo0.com/auth/login,paid,dofollow,yes,79,200,linkdr+oiov+corey+krsna,listed
+betakit.com,Betakit,startup directory,https://betakit.com,paid,dofollow,,78,200,krsna,skip: paid only
+findly.tools,Findly.tools,launch board,https://findly.tools/sign-in,free,dofollow,yes,78,200,linkdr+oiov+corey+krsna,listed
+technologyadvice.com,Technology Advice,startup directory,https://technologyadvice.com,paid,dofollow,,78,200,krsna,skip: paid only
+theresanaiforthat.com,there's an AI for that (TAAFT),launch board,https://theresanaiforthat.com,paid,dofollow,,77,403,linkdr+oiov+corey+cmo+krsna,skip: paid only
+auraplusplus.com,Aura++,launch board,https://auraplusplus.com,free,dofollow,,73,200,krsna,listed
+peerpush.com,PeerPush,launch board,https://peerpush.com/submit,free,dofollow,,73,200,linkdr+oiov+corey+cmo,listed
+tinylaunch.com,TinyLaunch,launch board,https://tinylaunch.com/submit,free,mixed,yes,71,200,linkdr+oiov+corey+cmo+krsna,listed
+openhunts.com,OpenHunts,launch board,https://openhunts.com/sign-in,free,mixed,yes,70,200,linkdr+oiov+corey+krsna,listed
+pitchwall.co,PitchWall（原 BetaPage）,launch board,https://pitchwall.co/submit,free,dofollow,,70,200,linkdr+oiov+corey+krsna,listed
+aitools.inc,AI Tools (aitools.inc),launch board,https://aitools.inc/submit,free,nofollow,,69,200,linkdr+oiov+krsna,listed
+futuretools.io,Future Tools,launch board,https://futuretools.io/submit-a-tool,free,nofollow,,69,200,linkdr+oiov+corey+cmo+krsna,listed
+startupfa.st,Startup Fast,launch board,https://startupfa.st/submit,free,mixed,yes,69,200,linkdr+oiov+krsna,listed
+foundrlist.com,FoundrList,launch board,https://foundrlist.com/agent,free,mixed,yes,64,200,linkdr+oiov+krsna,listed
 newtool.site,NewTool.site,launch board,https://newtool.site/auth/login,free,unknown,yes,61,200,linkdr+oiov,listed
+itqlick.com,ITQlick,startup directory,https://itqlick.com,paid,dofollow,,60,403,krsna,skip: paid only
 deeplaunch.io,DeepLaunch,launch board,https://deeplaunch.io/submit,free,unknown,yes,59,200,linkdr+oiov,listed
-appvizer.com,Appvizer,launch board,https://help.appvizer.com/en/articles/how-do-i-reference-software-on-appvizer,free,unknown,,51,000,linkdr+oiov,skip: dead
-startupbase.io,startupbase.io,launch board,https://startupbase.io/launch,free,mixed,yes,45,200,linkdr+oiov,listed
-startupbuffer.com,Startup Buffer,launch board,https://startupbuffer.com/submit,free,unknown,,42,200,linkdr+oiov+corey,listed
-saasgenius.com,SaaSGenius,launch board,https://saasgenius.com/get-listed,paid,unknown,,41,200,linkdr+oiov,skip: paid only
-thestartuppitch.com,The Startup Pitch,launch board,https://thestartuppitch.com/submit/,free,,,36,000,oiov,skip: dead
-resource.fyi,Resource.fyi,launch board,https://resource.fyi,free,unknown,,32,200,linkdr+oiov+corey,listed
-awesomeindie.com,Awesome Indie,launch board,https://awesomeindie.com/submit,free,mixed,,28,200,linkdr+oiov,listed
-indielaunch.com,Indie Launch,launch board,https://indielaunch.com/submit,free,,,3,000,oiov,skip: dead
-1000.tools,,launch board,https://1000.tools/signup,paid,unknown,,,200,linkdr,skip: paid only
+futurestartup.com,Future Startup,startup directory,https://futurestartup.com,paid,nofollow,,55,200,krsna,skip: paid only
+shipboost.io,ShipBoost,launch board,https://shipboost.io,free,dofollow,,52,200,krsna,listed
+appvizer.com,Appvizer,launch board,https://help.appvizer.com/en/articles/how-do-i-reference-software-on-appvizer,free,unknown,,51,000,linkdr+oiov+krsna,skip: dead
+howbrandsarebuilt.com,How Brands Are Built,startup directory,https://howbrandsarebuilt.com/submit,free,dofollow,,48,000,krsna,skip: dead
+productfame.com,ProductFame,launch board,https://productfame.com,free,dofollow,,47,200,krsna,listed
+startupguys.net,StartupGuys.net,startup directory,https://startupguys.net,paid,nofollow,,47,200,krsna,skip: paid only
+techlomedia.in,Techlo Media,startup directory,https://techlomedia.in,paid,dofollow,,46,200,krsna,skip: paid only
+startupbase.io,startupbase.io,launch board,https://startupbase.io/launch,free,mixed,yes,45,200,linkdr+oiov+krsna,listed
+weekhack.com,WeekHack,launch board,https://www.weekhack.com,free,nofollow,,43,200,krsna,listed
+startupbuffer.com,Startup Buffer,launch board,https://startupbuffer.com/submit,free,unknown,,42,200,linkdr+oiov+corey+cmo+krsna,listed
+saasgenius.com,SaaSGenius,launch board,https://saasgenius.com/get-listed,paid,unknown,,41,200,linkdr+oiov+krsna+krsna,skip: paid only
+startupworld.com,Startupworld,startup directory,https://startupworld.com,paid,nofollow,,37,200,krsna,skip: paid only
+thestartuppitch.com,The Startup Pitch,launch board,https://thestartuppitch.com/submit/,free,,,36,000,oiov+krsna,skip: dead
+thestartupinc.com,The Startup INC,startup directory,https://thestartupinc.com,paid,nofollow,,33,403,krsna,skip: paid only
+classicalfinance.com,Classical Finance,startup directory,https://www.classicalfinance.com/your-story,free,nofollow,,32,000,krsna,skip: dead
+makerlist.io,Makerlist.io,startup database,https://makerlist.io,free,dofollow,,32,200,krsna,listed
+resource.fyi,Resource.fyi,launch board,https://resource.fyi,free,unknown,,32,200,linkdr+oiov+corey+krsna,listed
+techfaster.com,Tech Faster,startup directory,http://techfaster.com/submit-your-company,paid,dofollow,,32,000,krsna,skip: dead
+new-startups.com,New Startups,startup directory,http://new-startups.com,free,nofollow,,31,523,krsna,skip: dead
+awesomeindie.com,Awesome Indie,launch board,https://awesomeindie.com/submit,free,mixed,,28,200,linkdr+oiov+krsna,listed
+listyouridea.com,List Your Idea,launch board,https://listyouridea.com,free,dofollow,,28,200,krsna,listed
+productlaunchpad.app,ProductLaunchpad,launch board,https://productlaunchpad.app,free,dofollow,,24,503,krsna,skip: dead
+huntstartup.com,Hunt Startup,startup database,https://huntstartup.com,free,nofollow,,21,200,krsna,listed
+top10.now,Top10,launch board,https://top10.now,free,dofollow,,18,000,krsna,skip: dead
+bulletin.so,Bulletin,startup directory,https://bulletin.so,free,nofollow,,16,000,krsna,skip: dead
+applauncher.io,App Launcher,launch board,https://www.applauncher.io,free,nofollow,,13,000,krsna,skip: dead
+productlaunch.com.br,Product Launch,launch board,https://productlaunch.com.br,free,dofollow,,8,000,krsna,skip: dead
+indielaunch.com,Indie Launch,launch board,https://indielaunch.com/submit,free,,,3,000,oiov+krsna,skip: dead
+launchday.com,LaunchDay,startup directory,https://launchday.com,paid,nofollow,,3,200,krsna,skip: paid only
+1000.tools,,launch board,https://1000.tools/signup,paid,unknown,,,200,linkdr+krsna,skip: paid only
 addonbiz.com,Addonbiz,launch board,https://www.addonbiz.com/add-your-listing/,paid,,,,200,oiov,skip: paid only
 addyp.com,Addyp,launch board,https://addyp.com/user/register,paid,,,,200,oiov,skip: paid only
-aitools.fyi,,launch board,https://tally.so/r/2EkV4g,paid,dofollow,,,200,linkdr,skip: paid only
-aiwith.me,,launch board,https://aiwith.me/submit,paid,dofollow,,,200,linkdr,skip: paid only
-allmyfaves.com,AllMyFaves,launch board,https://allmyfaves.com/user/login,paid,,,,200,oiov,skip: paid only
-appsthunder.com,,launch board,https://appsthunder.com/submit-your-app,paid,unknown,,,200,linkdr,skip: paid only
+aitools.fyi,,launch board,https://tally.so/r/2EkV4g,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+aiwith.me,,launch board,https://aiwith.me/submit,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+allmyfaves.com,AllMyFaves,launch board,https://allmyfaves.com/user/login,paid,,,,200,oiov+krsna,skip: paid only
+appsthunder.com,,launch board,https://appsthunder.com/submit-your-app,paid,unknown,,,200,linkdr+krsna,skip: paid only
 appsumo.com,appSumo,launch board,https://appsumo.com/accounts/signup/?next=/partners/products/,paid,,,,200,oiov+corey,skip: paid only
+awesome-indie.com,Awesome Indie,startup directory,https://awesome-indie.com,free,nofollow,,0,000,krsna,skip: dead
 betafy.co,Betafy,launch board,https://www.betafy.co/signin,paid,,,,000,oiov,skip: dead
 betterlaunch.co,Better Launch,launch board,https://betterlaunch.co/sign-in,free,unknown,,,200,linkdr+oiov+corey,listed
 bharathlisting.com,BharathListing,launch board,https://bharathlisting.com/user/register,paid,,,,200,oiov,skip: paid only
 blogarama.com,Blogarama,blog directory,,free,,,,000,ours,skip: dead
-brownbook.net,Brownbook,launch board,https://www.brownbook.net/add-business/,paid,,,,200,oiov+corey,skip: paid only
-buildvoyage.com,,launch board,https://buildvoyage.com/submit,free,unknown,,,200,linkdr+corey,listed
-bunity.com,Bunity,launch board,https://www.bunity.com/add-your-business,paid,,,,200,oiov,skip: paid only
-callupcontact.com,Callupcontact,launch board,https://www.callupcontact.com/active/register/register.php,paid,,,,200,oiov,skip: paid only
+brownbook.net,Brownbook,launch board,https://www.brownbook.net/add-business/,paid,,,,200,oiov+corey+krsna,skip: paid only
+buildvoyage.com,,launch board,https://buildvoyage.com/submit,free,unknown,,,200,linkdr+corey+krsna,listed
+bunity.com,Bunity,launch board,https://www.bunity.com/add-your-business,paid,,,,200,oiov+krsna,skip: paid only
+callupcontact.com,Callupcontact,launch board,https://www.callupcontact.com/active/register/register.php,paid,,,,200,oiov+krsna,skip: paid only
 citypages.pro,City Pages Pro,launch board,https://citypages.pro/local-business,paid,,,,200,oiov,skip: paid only
-crazyaboutstartups.com,Crazy About Startups,launch board,https://crazyaboutstartups.com/share-your-startup-2,paid,,,,000,oiov,skip: dead
-dailypings.com,,launch board,https://dailypings.com/submit,free,unknown,yes,,403,linkdr,listed
+crazyaboutstartups.com,Crazy About Startups,launch board,https://crazyaboutstartups.com/share-your-startup-2,paid,,,,000,oiov+krsna,skip: dead
+dailypings.com,,launch board,https://dailypings.com/submit,free,unknown,yes,,403,linkdr+krsna,listed
 daniellaunches.com,,launch board,https://daniellaunches.com/submit,free,unknown,yes,,200,linkdr+corey,listed
 dayslaunch.com,,launch board,https://dayslaunch.com/auth/login,free,nofollow,,,200,linkdr,listed
 everfeatured.com,,launch board,https://everfeatured.com/get-featured,paid,nofollow,,,200,linkdr,skip: paid only
-feedmystartup.com,FeedMyStartup,launch board,https://feedmystartup.com/submit-your-startup/,paid,,,,403,oiov,skip: paid only
+feedmystartup.com,FeedMyStartup,launch board,https://feedmystartup.com/submit-your-startup/,paid,,,,403,oiov+krsna,skip: paid only
 form.typeform.com,Startupxplore,launch board,https://form.typeform.com/to/oMPTrv,paid,,,,200,oiov,skip: paid only
-geekwire.com,GeekWire,launch board,https://www.geekwire.com/submit-startup/,paid,,,,200,oiov,skip: paid only
-getworm.com,Getworm,launch board,https://getworm.com/submit-startup,paid,,,,200,oiov,skip: paid only
-hotfrog.com,Hotfrog,launch board,https://www.hotfrog.com/add,paid,,,,200,oiov+corey,skip: paid only
-hunt0.com,,launch board,https://hunt0.com/submit,free,unknown,yes,,200,linkdr,listed
-indiehub.best,,launch board,https://indiehub.best/auth/login,paid,unknown,,,200,linkdr,skip: paid only
+geekwire.com,GeekWire,launch board,https://www.geekwire.com/submit-startup/,paid,,,,200,oiov+krsna,skip: paid only
+getworm.com,Getworm,launch board,https://getworm.com/submit-startup,paid,,,,200,oiov+krsna,skip: paid only
+hotfrog.com,Hotfrog,launch board,https://www.hotfrog.com/add,paid,,,,200,oiov+corey+krsna,skip: paid only
+hunt0.com,,launch board,https://hunt0.com/submit,free,unknown,yes,,200,linkdr+krsna,listed
+indiehub.best,,launch board,https://indiehub.best/auth/login,paid,unknown,,,200,linkdr+krsna,skip: paid only
+indiehub.com,IndieHub,startup directory,https://indiehub.com,paid,dofollow,,0,200,krsna,skip: paid only
+indiepa.com,IndiePA,launch board,https://indiepa.com,free,dofollow,,0,000,krsna,skip: dead
 intelligency.org,Intelligency,launch board,https://intelligency.org/ai-company-directory/?wpbdp_view=submit_listing,paid,,,,200,oiov,skip: paid only
-killerstartups.com,KillerStartups,launch board,https://killerstartups.com/submit-startup,paid,dofollow,,,200,linkdr+oiov,skip: paid only
-landingpage.fyi,Landing page,launch board,https://landingpage.fyi/submit,paid,,,,200,oiov,skip: paid only
+killerstartups.com,KillerStartups,launch board,https://killerstartups.com/submit-startup,paid,dofollow,,,200,linkdr+oiov+krsna,skip: paid only
+landingpage.fyi,Landing page,launch board,https://landingpage.fyi/submit,paid,,,,200,oiov+krsna,skip: paid only
 launch01.com,,launch board,https://launch01.com/sign-in,paid,mixed,,,200,linkdr,skip: paid only
 launchboosts.com,,launch board,https://launchboosts.com/submit,free,nofollow,,,200,linkdr,listed
-launched.io,Launched,launch board,https://launched.io/SubmitStartup,paid,,,,000,oiov+corey,skip: dead
+launched.io,Launched,launch board,https://launched.io/SubmitStartup,paid,,,,000,oiov+corey+krsna,skip: dead
 launchit.site,,launch board,https://launchit.site/register,free,dofollow,,,200,linkdr,listed
 launchon.it,,launch board,https://launchon.it/submit,free,mixed,yes,,200,linkdr,listed
 launchpadly.co,,launch board,https://launchpadly.co/login,free,unknown,,,200,linkdr,listed
-launchy.tools,,launch board,https://launchy.tools/sign-in,free,unknown,,,200,linkdr,listed
-makerthrive.com,,launch board,https://makerthrive.com/submit,paid,unknown,,,200,linkdr+corey,skip: paid only
+launchy.tools,,launch board,https://launchy.tools/sign-in,free,unknown,,,200,linkdr+krsna,listed
+makerthrive.com,,launch board,https://makerthrive.com/submit,paid,unknown,,,200,linkdr+corey+krsna,skip: paid only
 marketingdb.live,,launch board,https://marketingdb.live/submit,paid,unknown,,,200,linkdr,skip: paid only
 matchr.com,,launch board,https://matchr.com/advertise,paid,unknown,,,200,linkdr,skip: paid only
-microsaasexamples.com,,launch board,https://microsaasexamples.com/submit,paid,unknown,,,200,linkdr,skip: paid only
-microstartups.co,MicroStartups,launch board,https://www.microstartups.co/list-your-startup,paid,,,,403,oiov,skip: paid only
+microsaasexamples.com,,launch board,https://microsaasexamples.com/submit,paid,unknown,,,200,linkdr+krsna,skip: paid only
+microstartups.co,MicroStartups,launch board,https://www.microstartups.co/list-your-startup,paid,,,,403,oiov+krsna,skip: paid only
 mystartuptool.com,myStartupTool,launch board,https://mystartuptool.com/users/register_login.php,paid,,,,200,oiov,skip: paid only
 nachonacho.com,,launch board,https://nachonacho.com/seller,paid,nofollow,,,200,linkdr,skip: paid only
-neeed.directory,,launch board,https://neeed.directory/submit,paid,unknown,yes,,200,linkdr,listed
-nicklaunches.com,,launch board,https://nicklaunches.com/submit,free,dofollow,yes,,200,linkdr,listed
-nocodefounders.com,NoCode Founders,launch board,https://nocodefounders.com/list-your-tool,paid,dofollow,,,404,linkdr+oiov+corey,skip: dead
+neeed.directory,,launch board,https://neeed.directory/submit,paid,unknown,yes,,200,linkdr+krsna,listed
+nicklaunches.com,,launch board,https://nicklaunches.com/submit,free,dofollow,yes,,200,linkdr+krsna,listed
+nocodefounders.com,NoCode Founders,launch board,https://nocodefounders.com/list-your-tool,paid,dofollow,,,404,linkdr+oiov+corey+krsna,skip: dead
 noonlaunch.com,Noonlaunch,launch board,,free,,,,200,ours,listed
 nxgntools.com,,launch board,https://nxgntools.com/pricing,free,mixed,,,200,linkdr,listed
 onboarding.startupdope.com,Startup Dope,launch board,https://onboarding.startupdope.com/product-submission-form/,paid,,,,000,oiov,skip: dead
 paggu.com,Paggu,launch board,https://www.paggu.com/submit-your-startup/,paid,,,,403,oiov,skip: paid only
-postioo.com,,launch board,https://postioo.com/submit,paid,unknown,,,200,linkdr,skip: paid only
-proofstories.io,,launch board,https://proofstories.io/submit,free,unknown,,,402,linkdr+corey,skip: dead
+postioo.com,,launch board,https://postioo.com/submit,paid,unknown,,,200,linkdr+krsna,skip: paid only
+profithunt.io,Profit Hunt,startup directory,https://profithunt.io,free,nofollow,,0,503,krsna,skip: dead
+proofstories.io,,launch board,https://proofstories.io/submit,free,unknown,,,402,linkdr+corey+krsna,skip: dead
 pulse.welodge.co.zw,Pulse,launch board,https://pulse.welodge.co.zw/app/startups/new,paid,,,,200,oiov,skip: paid only
-rankyourai.com,,launch board,https://rankyourai.com,paid,dofollow,,,200,linkdr,skip: paid only
-saascity.io,,launch board,https://saascity.io/saascity,free,mixed,yes,,200,linkdr,listed
-saasgrow.app,,launch board,https://saasgrow.app/pricing,free,unknown,yes,,200,linkdr,listed
+rankyourai.com,,launch board,https://rankyourai.com,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+saascity.io,,launch board,https://saascity.io/saascity,free,mixed,yes,,200,linkdr+krsna,listed
+saasgrow.app,,launch board,https://saasgrow.app/pricing,free,unknown,yes,,200,linkdr+krsna,listed
 saashunt.best,,launch board,https://saashunt.best/sign-in,paid,mixed,yes,,200,linkdr,skip: paid only
-saaspa.ge,,launch board,https://saaspa.ge/auth/signin,free,unknown,,,200,linkdr,listed
+saaspa.ge,,launch board,https://saaspa.ge/auth/signin,free,unknown,,,200,linkdr+krsna,listed
 saassy-board.com,,launch board,https://saassy-board.com,paid,unknown,,,200,linkdr,skip: paid only
-scrolllaunch.com,ScrollLaunch 目录榜（合集）,launch board,https://scrolllaunch.com/auth/signin,free,dofollow,,,200,linkdr+oiov+corey,listed
+scrolllaunch.com,ScrollLaunch 目录榜（合集）,launch board,https://scrolllaunch.com/auth/signin,free,dofollow,,,200,linkdr+oiov+corey+krsna,listed
 selectsoftwarereviews.com,,launch board,https://selectsoftwarereviews.com/advertise-with-us,paid,nofollow,,,200,linkdr,skip: paid only
 shipycorn.com,,launch board,https://shipycorn.com/sign-in,free,unknown,,,200,linkdr,listed
-showmysites.com,,launch board,https://showmysites.com/submit,free,unknown,,,200,linkdr,listed
+showmysites.com,,launch board,https://showmysites.com/submit,free,unknown,,,200,linkdr+krsna,listed
 smollaunch.com,,launch board,https://smollaunch.com/submit,free,dofollow,yes,,200,linkdr,listed
 softguide.de,,launch board,https://softguide.de/anbieter,paid,unknown,,,200,linkdr,skip: paid only
 softwareconnect.com,,launch board,https://softwareconnect.com/partnership,paid,dofollow,,,200,linkdr,skip: paid only
-solopush.com,,launch board,https://solopush.com/submit,paid,unknown,,,200,linkdr,skip: paid only
-starterstory.com,Starter Story,launch board,https://www.starterstory.com/share,paid,,,,200,oiov,skip: paid only
+solo-launches.com,Solo Launches,startup directory,https://solo-launches.com,free,dofollow,,0,000,krsna,skip: dead
+solopush.com,,launch board,https://solopush.com/submit,paid,unknown,,,200,linkdr+krsna,skip: paid only
+starterstory.com,Starter Story,launch board,https://www.starterstory.com/share,paid,,,,200,oiov+cmo+krsna,skip: paid only
 startupanz.com,Startupanz,launch board,https://startupanz.com/submit-my-startup-profile/,paid,,,,200,oiov,skip: paid only
-startupeurope.net,Startup Europe,launch board,https://startupeurope.net/users/join.php,paid,,,,200,oiov,skip: paid only
-startuplist.ing,,launch board,https://startuplist.ing,paid,dofollow,,,200,linkdr,skip: paid only
-startuplister.com,Startup Lister,launch board,https://startuplister.com/,paid,,,,404,oiov,skip: dead
-startupresources.io,Startup Resources,launch board,https://startupresources.io/add-resource/,paid,,,,520,oiov,skip: dead
-startuproulette.com,Startup Roulette,launch board,https://startuproulette.com/promote-my-startup,paid,,,,000,oiov,skip: dead
-startups.fyi,Startups.fyi,launch board,https://tally.so/r/3lOGLk,paid,dofollow,yes,,200,linkdr+oiov,skip: paid only
-startups.snapmunk.com,SnapMunk,launch board,https://startups.snapmunk.com/join,paid,,,,403,oiov+corey,skip: paid only
+startupeurope.net,Startup Europe,launch board,https://startupeurope.net/users/join.php,paid,,,,200,oiov+krsna,skip: paid only
+startuplist.ing,,launch board,https://startuplist.ing,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+startuplister.com,Startup Lister,launch board,https://startuplister.com/,paid,,,,404,oiov+krsna,skip: dead
+startupresources.io,Startup Resources,launch board,https://startupresources.io/add-resource/,paid,,,,520,oiov+krsna,skip: dead
+startuproulette.com,Startup Roulette,launch board,https://startuproulette.com/promote-my-startup,paid,,,,000,oiov+krsna,skip: dead
+startups.fyi,Startups.fyi,launch board,https://tally.so/r/3lOGLk,paid,dofollow,yes,,200,linkdr+oiov+krsna,skip: paid only
+startups.snapmunk.com,SnapMunk,launch board,https://startups.snapmunk.com/join,paid,,,,403,oiov+corey+krsna,skip: paid only
 startupsavant.com,,launch board,https://startupsavant.com/submit,paid,unknown,,,403,linkdr,skip: paid only
-startupspotlight.co,,launch board,https://startupspotlight.co/submit,paid,dofollow,,,200,linkdr,skip: paid only
+startupslab.io,Startups Lab,startup directory,https://startupslab.io,free,dofollow,,0,000,krsna,skip: dead
+startupspotlight.co,,launch board,https://startupspotlight.co/submit,paid,dofollow,,,200,linkdr+krsna,skip: paid only
 startupstage.app,Startup Stage,launch board,https://startupstage.app/startups/new,paid,,,,000,oiov,skip: dead
-startuptrusted.com,,launch board,https://startuptrusted.com/login,free,unknown,yes,,200,linkdr,listed
+startuptrusted.com,,launch board,https://startuptrusted.com/login,free,unknown,yes,,200,linkdr+krsna,listed
+stellarlaunch.io,Stellar Launch,startup directory,https://stellarlaunch.io,free,dofollow,,0,000,krsna,skip: dead
 stellarlaunch.org,,launch board,https://stellarlaunch.org/sign-in,free,mixed,,,200,linkdr,listed
-submitaitools.org,,launch board,https://submitaitools.org/verify/submit,paid,mixed,,,200,linkdr,skip: paid only
-submithunt.com,,launch board,https://submithunt.com/submit,paid,unknown,yes,,200,linkdr,skip: paid only
+submitaitools.org,,launch board,https://submitaitools.org/verify/submit,paid,mixed,,,200,linkdr+krsna,skip: paid only
+submithunt.com,,launch board,https://submithunt.com/submit,paid,unknown,yes,,200,linkdr+krsna,skip: paid only
 tally.so,TinyStartups,launch board,https://tally.so/r/wMzP8X,paid,,,,200,oiov,skip: paid only
-tech.eu,Tech EU,launch board,https://tech.eu/startup-form/,paid,,,,200,oiov,skip: paid only
-techbehemoths.com,TechBehemoths,launch board,https://techbehemoths.com/project-submission,paid,,,,403,oiov,skip: paid only
-techdirectory.io,TechDirectory,launch board,https://www.techdirectory.io/get-listed,paid,,,,403,oiov,skip: paid only
-techpluto.com,TechPluto,launch board,https://www.techpluto.com/submit-startup,paid,,,,200,oiov+corey,skip: paid only
-techtrendin.com,,launch board,https://techtrendin.com,free,unknown,,,200,linkdr,listed
+tech.eu,Tech EU,launch board,https://tech.eu/startup-form/,paid,,,,200,oiov+krsna,skip: paid only
+techbehemoths.com,TechBehemoths,launch board,https://techbehemoths.com/project-submission,paid,,,,403,oiov+krsna,skip: paid only
+techdirectory.io,TechDirectory,launch board,https://www.techdirectory.io/get-listed,paid,,,,403,oiov+krsna+krsna,skip: paid only
+techpluto.com,TechPluto,launch board,https://www.techpluto.com/submit-startup,paid,,,,200,oiov+corey+krsna+krsna,skip: paid only
+techtrendin.com,,launch board,https://techtrendin.com,free,unknown,,,200,linkdr+krsna,listed
 th.enrollbusiness.com,EnrollBusiness,launch board,https://th.enrollbusiness.com/Browse-Profiles/1783/Chiang%20Mai,paid,,,,403,oiov,skip: paid only
 todaylaunches.com,Today Launches,launch board,,free,,,,200,ours,listed
-toolfolio.io,,launch board,https://toolfolio.com/submit,paid,unknown,,,200,linkdr,skip: paid only
+toolfolio.io,,launch board,https://toolfolio.com/submit,paid,unknown,,,200,linkdr+krsna,skip: paid only
 toolhub.me,,launch board,https://toolhub.me/pages/submit,paid,unknown,,,200,linkdr,skip: paid only
 tooljunction.io,,launch board,https://tooljunction.io/list-your-product,paid,dofollow,,,200,linkdr,skip: paid only
-toollist.ai,,launch board,https://toollist.ai,paid,dofollow,,,200,linkdr,skip: paid only
-toolpilot.ai,ToolPilot,launch board,https://toolpilot.ai/pages/submit-your-ai-tool,paid,dofollow,yes,,200,linkdr+oiov,listed
-toolsfine.com,,launch board,https://toolsfine.com/submit-ai-tools-or-product,paid,mixed,,,200,linkdr+corey,skip: paid only
+toollist.ai,,launch board,https://toollist.ai,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+toolpilot.ai,ToolPilot,launch board,https://toolpilot.ai/pages/submit-your-ai-tool,paid,dofollow,yes,,200,linkdr+oiov+krsna,listed
+toolsfine.com,,launch board,https://toolsfine.com/submit-ai-tools-or-product,paid,mixed,,,200,linkdr+corey+krsna,skip: paid only
 topstartups.io,,launch board,https://airtable.com/apps46sMt7wLRI4ga/shrxE33nk4Qfzx2K9,paid,dofollow,,,200,linkdr,skip: paid only
-trylaunch.ai,,launch board,https://trylaunch.ai/auth,free,unknown,,,200,linkdr,listed
+trylaunch.ai,,launch board,https://trylaunch.ai/auth,free,unknown,,,200,linkdr+krsna,listed
 twelve.tools,twelve.tools,launch board,https://twelve.tools/submit,free,dofollow,yes,,200,linkdr+oiov+corey,listed
-versily.com,,launch board,https://versily.com/products/submit-by-hand,free,unknown,,,200,linkdr,listed
-wip.co,,launch board,https://wip.co/join,paid,nofollow,,,200,linkdr,skip: paid only
-wired.business,,launch board,https://wired.business/submit-your-website,paid,unknown,,,200,linkdr,skip: paid only
+versily.com,,launch board,https://versily.com/products/submit-by-hand,free,unknown,,,200,linkdr+krsna,listed
+whatlaunchedtoday.com,What Launched Today,startup directory,https://whatlaunchedtoday.com,free,dofollow,,0,000,krsna,skip: dead
+wip.co,,launch board,https://wip.co/join,paid,nofollow,,,200,linkdr+cmo+krsna,skip: paid only
+wired.business,,launch board,https://wired.business/submit-your-website,paid,unknown,,,200,linkdr+krsna,skip: paid only
 chrome.google.com,Chrome Web Store,浏览器应用商店,https://chrome.google.com/webstore/devconsole,paid,,,99,200,oiov,skip: paid only
-ycombinator.com,YC Startup Directory,创业公司目录,https://www.ycombinator.com/companies,paid,,,95,200,oiov,skip: paid only
+ycombinator.com,YC Startup Directory,创业公司目录,https://www.ycombinator.com/companies,paid,,,95,200,oiov+krsna,skip: paid only
 climate.stripe.com,Stripe Climate,公益项目,https://climate.stripe.com/,paid,,,94,404,oiov,skip: dead
 digitalmarkets.gartner.com,Gartner Digital Markets,B2B 评论集团,https://digitalmarkets.gartner.com/,free,,,92,000,oiov,skip: dead
-techcrunch.com,TechCrunch,media,https://techcrunch.com/,paid,,,92,200,oiov,skip: paid only
+techcrunch.com,TechCrunch,media,https://techcrunch.com/,paid,,,92,200,oiov+krsna,skip: paid only
 aitools.neilpatel.com,Neil Patel AI Tools,AI 目录,https://aitools.neilpatel.com/,paid,,,91,200,oiov,skip: paid only
-dev.to,DEV Community,技术内容社区,https://dev.to/new,free,,,90,200,oiov,listed
-smashingmagazine.com,Smashing Magazine,媒体（前端）,https://smashingmagazine.com/,paid,,,90,200,oiov,skip: paid only
-venturebeat.com,VentureBeat,media,https://venturebeat.com/,paid,,,90,200,oiov,skip: paid only
+dev.to,DEV Community,技术内容社区,https://dev.to/new,free,,,90,200,oiov+cmo+krsna,listed
+firebase-community.appspot.com,Firebase,community,https://firebase-community.appspot.com,free,nofollow,,90,404,krsna,skip: dead
+smashingmagazine.com,Smashing Magazine,媒体（前端）,https://smashingmagazine.com/,paid,,,90,200,oiov+krsna,skip: paid only
+venturebeat.com,VentureBeat,media,https://venturebeat.com/,paid,,,90,200,oiov+krsna,skip: paid only
 telegra.ph,Telegra.ph,轻博客（匿名）,https://telegra.ph/,free,,,88,000,oiov,skip: dead
 dzone.com,DZone,技术社区,https://dzone.com/,paid,,,84,403,oiov,skip: paid only
-vocal.media,Vocal,content platform,https://vocal.media/,paid,,,82,403,oiov,skip: paid only
-indiehackers.com,Indie Hackers,产品库/社区,https://www.indiehackers.com/products/new,free,,,81,200,oiov+corey,listed
+vocal.media,Vocal,content platform,https://vocal.media/,paid,,,82,403,oiov+cmo,skip: paid only
+indiehackers.com,Indie Hackers,产品库/社区,https://www.indiehackers.com/products/new,free,,,81,200,oiov+corey+cmo+cmo+krsna,listed
 review.firstround.com,First Round Review,media,https://review.firstround.com/,paid,,,81,200,oiov,skip: paid only
+cssdesignawards.com,Css Design Awards,design gallery,https://www.cssdesignawards.com/submit,paid,dofollow,,80,502,krsna,skip: dead
 saastr.com,SaaStr,社区/媒体,https://saastr.com/,paid,,,77,200,oiov,skip: paid only
 foundr.com,Foundr,media,https://foundr.com/,paid,,,76,200,oiov,skip: paid only
+slack.mindtheproduct.com,Mind the product,community,http://slack.mindtheproduct.com,free,nofollow,,76,000,krsna,skip: dead
 mixergy.com,Mixergy,访谈媒体,https://mixergy.com/,paid,,,75,200,oiov,skip: paid only
-alltopstartups.com,AllTopStartups,创业目录,https://alltopstartups.com/directory/submit-startup/,paid,,,72,200,oiov,skip: paid only
+alltopstartups.com,AllTopStartups,创业目录,https://alltopstartups.com/directory/submit-startup/,paid,,,72,200,oiov+krsna+krsna,skip: paid only
 frogdr.com,FrogDR,directory,https://frogdr.com,paid,,,72,200,oiov,skip: paid only
-sideprojectors.com,SideProjectors,买卖 side project 市场,https://www.sideprojectors.com/,paid,,,70,200,oiov+corey,listed
+tidyrepo.com,Tidy Repo,software directory,https://tidyrepo.com,paid,dofollow,,71,200,krsna,skip: paid only
+uno.directory,Uno Directory,software directory,https://uno.directory,paid,dofollow,,71,200,krsna,listed
+sideprojectors.com,SideProjectors,买卖 side project 市场,https://www.sideprojectors.com/,paid,,,70,200,oiov+corey+cmo+krsna,listed
 indiepa.ge,IndiePage,directory,https://indiepa.ge,paid,,,67,200,oiov,skip: paid only
-landingfolio.com,Landingfolio,design gallery,https://landingfolio.com/submit,paid,nofollow,,64,200,linkdr+oiov,skip: paid only
+landingfolio.com,Landingfolio,design gallery,https://landingfolio.com/submit,paid,nofollow,,64,200,linkdr+oiov+krsna,skip: paid only
+onlinegeniuses.com,Online Geniuses,community,https://onlinegeniuses.com/marketplace,free,nofollow,,63,000,krsna,skip: dead
+launchtory.com,Launchtory,software directory,https://launchtory.com,free,nofollow,,62,200,krsna,listed
+cssnectar.com,CSS Nectar,design gallery,https://cssnectar.com/suggest-site,paid,dofollow,,60,200,krsna,skip: paid only
 tooldirs.com,ToolDirs,directory,https://tooldirs.com,paid,,,60,200,oiov,skip: paid only
-indie.deals,Indie.deals,directory,https://indie.deals,paid,,,59,200,oiov,skip: paid only
+indie.deals,Indie.deals,directory,https://indie.deals,paid,,,59,200,oiov+krsna,skip: paid only
+pinkary.com,Pinkary,community,https://pinkary.com,free,dofollow,,58,000,krsna,skip: dead
+elpha.com,Elpha,community,https://elpha.com,free,nofollow,,57,000,krsna,skip: dead
 firstlook.tools,FirstLook.tools,directory,https://firstlook.tools,paid,,,54,200,oiov,listed
+shipybara.com,Shipybara,software directory,https://shipybara.com,free,dofollow,,53,200,krsna,listed
 freeai.run,FreeAI.run,directory,https://freeai.run,paid,,,52,200,oiov,skip: paid only
-launchdirectories.com,launchdirectories.com,directory,https://launchdirectories.com,paid,,,43,200,oiov,skip: paid only
+commercecream.com,Commerce Cream,design gallery,https://commercecream.com,free,dofollow,,48,000,krsna,skip: dead
+builders.to,Builders.to,community,https://builders.to,free,dofollow,,43,000,krsna,skip: dead
+launchdirectories.com,launchdirectories.com,directory,https://launchdirectories.com,paid,,,43,200,oiov+krsna,skip: paid only
+uigoodies.com,UI Goodies,design gallery,https://uigoodies.com,paid,dofollow,,43,200,krsna,skip: paid only
 shipgrowth.dev,ShipGrowth,directory,https://shipgrowth.dev,paid,,,42,200,oiov,skip: paid only
-altern.ai,altern.ai,directory,https://altern.ai,paid,,,41,200,oiov,listed
+altern.ai,altern.ai,directory,https://altern.ai,paid,,,41,200,oiov+krsna,listed
+submitsaas.com,SubmitSaaS,software directory,https://submitsaas.com,paid,nofollow,,41,200,krsna,skip: paid only
 ai.tools,AI Tools,directory,https://ai.tools,paid,,,40,200,oiov,skip: paid only
 aiboom.tools,AI Boom.tools,directory,https://aiboom.tools,paid,,,40,200,oiov,skip: paid only
 openclawdir.com,OpenClawDir,directory,https://openclawdir.com,paid,,,40,200,oiov+corey,skip: paid only
-allgpts.co,AllGPTs,directory,https://allgpts.co,paid,,,37,200,oiov,skip: paid only
+saashubdirectory.com,SaaS Hub Directory,software directory,https://saashubdirectory.com,free,dofollow,,39,000,krsna,skip: dead
+allgpts.co,AllGPTs,directory,https://allgpts.co,paid,,,37,200,oiov+krsna,skip: paid only
 gets.tools,Gets.tools,directory,https://gets.tools,paid,,,37,200,oiov,skip: paid only
-indiegoodies.com,Indie Goodies,,https://indiegoodies.com/,paid,,,36,200,oiov,skip: paid only
-findmyaitool.com,FindMyAITool,directory,https://findmyaitool.com,paid,,,35,200,oiov,skip: paid only
-aivalley.ai,AI Valley,directory,https://aivalley.ai,paid,,,33,403,oiov,skip: paid only
+indiegoodies.com,Indie Goodies,,https://indiegoodies.com/,paid,,,36,200,oiov+krsna,skip: paid only
+findmyaitool.com,FindMyAITool,directory,https://findmyaitool.com,paid,,,35,200,oiov+krsna,skip: paid only
+aivalley.ai,AI Valley,directory,https://aivalley.ai,paid,,,33,403,oiov+krsna,skip: paid only
 topaihubs.com,TopAIHubs,directory,https://topaihubs.com,paid,,,33,200,oiov,skip: paid only
 vendor.revleads.com,Vendor (Crozdesk),directory,https://vendor.revleads.com,paid,,,33,200,oiov,skip: paid only
+welovewp.com,We &lt;3 Wordpress,design gallery,https://welovewp.com/submit,paid,dofollow,,33,200,krsna,skip: paid only
 agentwise.org,AgentWise,directory,https://agentwise.org,paid,,,31,200,oiov,skip: paid only
 allstartups.info,All Startups Info,directory,https://allstartups.info,paid,,,31,000,oiov,skip: dead
+kern.al,Kernal,community,https://kern.al,free,nofollow,,31,000,krsna,skip: dead
 aiindex.tools,aiindex.tools,directory,https://aiindex.tools,paid,,,30,200,oiov,skip: paid only
 devsuite.co,DevSuite,directory,https://devsuite.co,paid,,,30,200,oiov,skip: paid only
 leanvibe.co,LeanVibe,directory,https://leanvibe.co,free,,,29,000,oiov,skip: dead
-tinyhunt.dev,TinyHunt,directory,https://tinyhunt.dev,paid,,,27,200,oiov,skip: paid only
-startup88.com,Startup88,directory,https://startup88.com,paid,,,20,200,oiov,skip: paid only
-websitehunt.co,WebsiteHunt,directory,https://websitehunt.co,paid,,,20,200,oiov,listed
+tinyhunt.dev,TinyHunt,directory,https://tinyhunt.dev,paid,,,27,200,oiov+krsna,skip: paid only
+toolhub.com,ToolHub,software directory,https://toolhub.com,paid,dofollow,,26,200,krsna,skip: paid only
+buzzlaunches.com,BuzzLaunches,SaaS directory,https://buzzlaunches.com/,free,conditional,,22,404,krsna,skip: dead
+bestwebdesigntools.com,Best Web Design Tools,design gallery,https://bestwebdesigntools.com,paid,dofollow,,20,200,krsna,skip: paid only
+flattrendz.com,Flat Trendz,design gallery,https://flattrendz.com/submit-a-site,paid,dofollow,,20,200,krsna,skip: paid only
+startup88.com,Startup88,directory,https://startup88.com,paid,,,20,200,oiov+krsna,skip: paid only
+websitehunt.co,WebsiteHunt,directory,https://websitehunt.co,paid,,,20,200,oiov+krsna,listed
 apprater.net,AppRater,directory,https://apprater.net,paid,,,18,200,oiov,listed
 elfdirectory.com,The Elf Directory,directory,https://www.elfdirectory.com/submit,free,,,18,000,oiov,skip: dead
+android-united.community,Android United,community,http://android-united.community,free,nofollow,,17,000,krsna,skip: dead
+trustviews.io,TrustViews,software directory,https://trustviews.io,free,dofollow,,17,000,krsna,skip: dead
+community.startup.foundation,Startup Chat,community,https://community.startup.foundation/c/latest,free,nofollow,,16,000,krsna,skip: dead
+techlondon.io,TechLondon,community,https://techlondon.io,free,nofollow,,14,000,krsna,skip: dead
 ai41.org,AI41,directory,https://ai41.org,paid,,,13,200,oiov,skip: paid only
+findcool.tools,Find Cool Tools,software directory,https://findcool.tools,paid,dofollow,,13,000,krsna,skip: dead
 nextlaunch.io,Next Launch,directory,https://nextlaunch.io,paid,,,12,200,oiov,skip: paid only
 startupsea.com,Startup Sea,directory,https://startupsea.com/submit,free,,,11,000,oiov,skip: dead
 browse-ai.tools,Browse AI Tools,directory,https://browse-ai.tools,paid,,,10,200,oiov,skip: paid only
+saasradius.com,SaaS Radius,SaaS directory,https://saasradius.com,free,nofollow,,10,000,krsna,skip: dead
+thetechmap.com,The TechMap,community,https://thetechmap.com,free,nofollow,,10,000,krsna,skip: dead
+msdev.chat,Microsoft Dev Chat,community,http://msdev.chat,free,nofollow,,9,000,krsna,skip: dead
+saasscout.org,SaaS Scout,software directory,https://saasscout.org,free,dofollow,,9,000,krsna,skip: dead
 interestingstartups.com,Interesting Startups,directory,https://interestingstartups.com,paid,,,7,000,oiov,skip: dead
 yizhan.club,Yizhan,directory,https://yizhan.club,paid,,,7,200,oiov,skip: paid only
-admiretheweb.com,,design gallery,https://admiretheweb.com/submit,paid,dofollow,,,200,linkdr,skip: paid only
-affordhunt.com,Afford Hunt,directory,https://www.affordhunt.com/submit,paid,,,,200,oiov,skip: paid only
+firsto.com,Firsto,software directory,https://firsto.com,free,dofollow,,3,000,krsna,skip: dead
+admiretheweb.com,,design gallery,https://admiretheweb.com/submit,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+affordhunt.com,Afford Hunt,directory,https://www.affordhunt.com/submit,paid,,,,200,oiov+krsna,skip: paid only
 aihabr.com,AI habr,directory,https://aihabr.com/en/submit,paid,,,,000,oiov,skip: dead
 aindexc.com,Aindexc,directory,https://aindexc.com,paid,,,0.3,200,oiov,skip: paid only
 airtable.com,Landin Page,directory,https://airtable.com/appM2182CtixVHiVD/shrlaKmB4qNK0y50o,paid,,,,200,oiov,skip: paid only
-alphadigits.com,AlphaDigits,directory,,free,,,,403,ours,listed
-alteropen.com,AlterOpen,directory,https://alteropen.com/submit/pack,paid,,,,000,oiov,skip: dead
-awwwards.com,,design gallery,https://awwwards.com/submit,paid,mixed,,,200,linkdr,skip: paid only
+alphadigits.com,AlphaDigits,directory,,free,,,,403,ours+krsna,listed
+alteropen.com,AlterOpen,directory,https://alteropen.com/submit/pack,paid,,,,000,oiov+krsna,skip: dead
+awwwards.com,,design gallery,https://awwwards.com/submit,paid,mixed,,,200,linkdr+krsna,skip: paid only
 bestwebsites.info,Bestwebsites,directory,https://bestwebsites.info/en/submit,paid,,,,200,oiov,skip: paid only
 blpdirectory.info,BLPDirectory.info,directory,https://blpdirectory.info/submit.php?LINK_TYPE=2,paid,,,,000,oiov,skip: dead
-cipinet.com,Cipinet,directory,https://www.cipinet.com/suggest.php?action=addlink,paid,,,,200,oiov,skip: paid only
-cloudfindr.co,CloudFindr,SaaS directory,https://www.cloudfindr.co/list-your-software-product/,paid,,,,200,oiov,skip: paid only
-csswinner.com,,design gallery,https://csswinner.com/submitsite,paid,nofollow,,,200,linkdr,skip: paid only
+cipinet.com,Cipinet,directory,https://www.cipinet.com/suggest.php?action=addlink,paid,,,,200,oiov+krsna,skip: paid only
+cloudfindr.co,CloudFindr,SaaS directory,https://www.cloudfindr.co/list-your-software-product/,paid,,,,200,oiov+krsna,skip: paid only
+csswinner.com,,design gallery,https://csswinner.com/submitsite,paid,nofollow,,,200,linkdr+krsna,skip: paid only
 curated.design,,design gallery,https://curated.design/submit,paid,dofollow,,,200,linkdr,skip: paid only
-devpages.io,Dev Pages,SaaS directory,https://www.devpages.io/submit-a-tool,paid,,,,200,oiov,skip: paid only
-devpost.com,Devpost,SaaS directory,https://devpost.com/software/new?flow%5Bname%5D=add_software,paid,,,,403,oiov,skip: paid only
+devpages.io,Dev Pages,SaaS directory,https://www.devpages.io/submit-a-tool,paid,,,,200,oiov+krsna,skip: paid only
+devpost.com,Devpost,SaaS directory,https://devpost.com/software/new?flow%5Bname%5D=add_software,paid,,,,403,oiov+krsna,skip: paid only
 digitalagencynetwork.com,Digital Agency Network,SaaS directory,https://digitalagencynetwork.com/join-free-listing-tools/,paid,,,,200,oiov,skip: paid only
 discovercloud.com,Discover Cloud,directory,https://www.discovercloud.com/get-featured,paid,,,,000,oiov,skip: dead
 early.tools,Early Tools,directory,https://www.early.tools/submit,paid,,,,200,oiov,skip: paid only
 ecomagenttools.com,EcomAgentTools,垂直（电商 AI）目录,https://ecomagenttools.com/submit,paid,,,,200,oiov,skip: paid only
 eu.frms.link,Your Story,directory,https://eu.frms.link/g4juley/,paid,,,,200,oiov,skip: paid only
+euroalternative.com,EuroAlternative,software directory,https://euroalternative.com,paid,dofollow,,0,000,krsna,skip: dead
 exactseek.com,Exact Seek,directory,https://www.exactseek.com/add.html,paid,,,,200,oiov,skip: paid only
-ezwebdirectory.com,EZWeb Directory,directory,http://ezwebdirectory.com/item/new,paid,,,,200,oiov,skip: paid only
+ezwebdirectory.com,EZWeb Directory,directory,http://ezwebdirectory.com/item/new,paid,,,,200,oiov+krsna,skip: paid only
 faceless.directory,Faceless Directory,directory,https://faceless.directory,paid,,,2.9,000,oiov,skip: dead
 favird.com,Favird,directory,https://favird.com/,paid,,,,000,oiov,skip: dead
 filecat.org,Filecat,software directory,https://www.filecat.org/submit.php,free,,,,000,oiov,skip: dead
 filehippo.com,FileHippo,software download,https://filehippo.com/mac/,paid,,,,412,oiov,skip: paid only
 findaidir.com,FindAIDir,directory,https://findaidir.com,paid,,,0.3,200,oiov,skip: paid only
-first100users.com,First 100 users,SaaS directory,https://www.first100users.com/submit,paid,,,,000,oiov,skip: dead
+first100users.com,First 100 users,SaaS directory,https://www.first100users.com/submit,paid,,,,000,oiov+krsna,skip: dead
 getbyte.tech,GetByte,SaaS directory,https://www.getbyte.tech/listing/email-check,paid,,,,200,oiov+corey,skip: paid only
-getlatka.com,Getlatka,SaaS directory,https://getlatka.com/saas-companies,paid,,,,200,oiov,skip: paid only
+getlatka.com,Getlatka,SaaS directory,https://getlatka.com/saas-companies,paid,,,,200,oiov+cmo,skip: paid only
 github.com/alvinunreal/awesome-submitlist,awesome-submitlist（合集）,collection,https://github.com/alvinunreal/awesome-submitlist,paid,,,,200,oiov,skip: paid only
 github.com/paulboguta/awesome-backlink-directories,Awesome Backlink Directories（合集）,collection,https://github.com/paulboguta/awesome-backlink-directories,paid,,,,200,oiov+corey,skip: paid only
 haroonchoudery499974.typeform.com,Igniter,directory,https://haroonchoudery499974.typeform.com/to/FpdvtLml,paid,,,,200,oiov,skip: paid only
 himingle.com,HiMingle,directory,https://himingle.com/app/tools/add-tool,paid,,,,200,oiov,skip: paid only
 inouts.com,Inouts,SaaS directory,https://www.inouts.com/add-service,paid,,,,200,oiov,skip: paid only
-inventlist.com,Invent List,directory,https://inventlist.com/sites/new,paid,,,,200,oiov,listed
+inventlist.com,Invent List,directory,https://inventlist.com/sites/new,paid,,,,200,oiov+krsna,listed
 lead.dev,Lead.dev,,https://lead.dev/,paid,,,,000,oiov,skip: dead
 linux-apps.com,linux-apps.com,software directory,https://www.linux-apps.com/,paid,,,,520,oiov,skip: dead
 mailto:hi@surges.co,Surges,directory,https://mailto:hi@surges.co?subject=app suggestion,paid,,,,200,oiov,skip: paid only
+manylinks.co,ManyLinks,directory,https://manylinks.co,free,nofollow,,0,000,krsna,skip: dead
 marketinginternetdirectory.com,Marketing Internet Directory,directory,https://www.marketinginternetdirectory.com/submit.php,paid,,,,200,oiov,skip: paid only
-maxibestof.one,,design gallery,https://maxibestof.one/submit,paid,unknown,,,403,linkdr,skip: paid only
+maxibestof.one,,design gallery,https://maxibestof.one/submit,paid,unknown,,,403,linkdr+krsna,skip: paid only
 mindsparklemag.com,,design gallery,https://mindsparklemag.com/submit,paid,dofollow,,,200,linkdr,skip: paid only
 mkdollar.com,MkDollar Backlinks,候选站索引,https://mkdollar.com/backlinks,paid,,,,200,oiov,skip: paid only
 news.bensbites.com,Ben's Bites,directory,https://news.bensbites.com/login,paid,,,,200,oiov,skip: paid only
 nextgentool.io,NextGenTool,directory,https://nextgentool.io/submit/,paid,,,,000,oiov,skip: dead
-nocodelist.co,NoCode List,SaaS directory,https://nocodelist.co/submit,paid,,,,200,oiov+corey,skip: paid only
+nocodelist.co,NoCode List,SaaS directory,https://nocodelist.co/submit,paid,,,,200,oiov+corey+cmo+krsna,skip: paid only
 paa.ge,Paage,link-in-bio,https://app.paa.ge/,paid,,,,200,oiov,skip: paid only
 payoncealternatives.com,Pay Once Alternatives,directory,https://payoncealternatives.com/submit,paid,,,,200,oiov,skip: paid only
 payonceapps.com,PayOnceApps,directory,https://payonceapps.com/add-your-app/,paid,,,,200,oiov,skip: paid only
 programsdb.com,ProgramsDB,software directory,https://www.programsdb.com/submit,free,,,,000,oiov,skip: dead
-reviano.com,Reviano,SaaS directory,https://www.reviano.com/submit-listing.html,paid,,,,000,oiov,skip: dead
+reddit.com,Reddit,community,https://www.reddit.com/,free,,,,200,cmo+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna+krsna,listed
+reviano.com,Reviano,SaaS directory,https://www.reviano.com/submit-listing.html,paid,,,,000,oiov+krsna,skip: dead
+robingoodtools.com,Robin Good's Tools,software directory,https://robingoodtools.com,free,nofollow,,0,000,krsna,skip: dead
 saaspirate.com,SaaSPirate,SaaS directory,https://saaspirate.com/submit-a-deal/,paid,,,,200,oiov,skip: paid only
-saassurf.com,SaaS Surf,SaaS directory,https://saassurf.com/submit-a-product#submit,paid,,,,200,oiov,skip: paid only
-simplelister.com,Simple Lister,directory,https://simplelister.com/submit,paid,,,,200,oiov,skip: paid only
-sitelike.org,SiteLike,相似站目录,https://www.sitelike.org/,paid,,,,200,oiov,skip: paid only
+saassurf.com,SaaS Surf,SaaS directory,https://saassurf.com/submit-a-product#submit,paid,,,,200,oiov+krsna,skip: paid only
+saassyboard.com,Saassy Board,SaaS directory,https://saassyboard.com,paid,nofollow,,0,000,krsna,skip: dead
+showmeyoursite.com,ShowMeYourSite,software directory,https://showmeyoursite.com,free,dofollow,,0,000,krsna,skip: dead
+simplelister.com,Simple Lister,directory,https://simplelister.com/submit,paid,,,,200,oiov+krsna,skip: paid only
+sitelike.org,SiteLike,相似站目录,https://www.sitelike.org/,paid,,,,200,oiov+krsna,skip: paid only
 sites-plus.com,Site-Plus,directory,https://www.sites-plus.com/submit?c=96&LINK_TYPE=9,paid,,,,200,oiov,skip: paid only
-slideshare.net,SlideShare,directory,https://www.slideshare.net/upload,paid,,,,200,oiov+corey,skip: paid only
-submissionwebdirectory.com,Submission Web Directory,directory,https://www.submissionwebdirectory.com/submit.php,paid,,,,200,oiov+corey,skip: paid only
+slideshare.net,SlideShare,directory,https://www.slideshare.net/upload,paid,,,,200,oiov+corey+cmo,skip: paid only
+spectacular.so,Spectacular Web,design gallery,https://spectacular.so,free,dofollow,,0,000,krsna,skip: dead
+startup-collections.com,Startup Collections,software directory,https://startup-collections.com,free,nofollow,,0,000,krsna,skip: dead
+startup-listing.com,Startup Listing,software directory,https://startup-listing.com,free,dofollow,,0,000,krsna,skip: dead
+submissionwebdirectory.com,Submission Web Directory,directory,https://www.submissionwebdirectory.com/submit.php,paid,,,,200,oiov+corey+krsna,skip: paid only
 submitator.com,Submitator,代投服务,https://submitator.com/,paid,,,,200,oiov,skip: paid only
 submitmap.com,SubmitMap（合集）,collection,https://submitmap.com/lists/free-startup-directories,paid,,,,200,oiov,skip: paid only
 techreviewer.co,Techreviewer,directory,https://techreviewer.co/users/sign_up,paid,,,,200,oiov,skip: paid only
 techspot.com,TechSpot,software download,https://www.techspot.com/downloads/,paid,,,,200,oiov,skip: paid only
 thefwa.com,,design gallery,https://thefwa.com/submit,paid,unknown,,,200,linkdr,skip: paid only
-toolbattles.com,Tool Battles,directory,https://toolbattles.com/submit-product/,paid,,,,200,oiov,skip: paid only
-toolfinder.co,Tool Finder,directory,https://toolfinder.co/submit-your-tool,paid,,,,200,oiov,skip: paid only
-tools.robingood.com,Robin Good,directory,https://tools.robingood.com/cp/181/how-to-submit,paid,,,,200,oiov,skip: paid only
-toolsalad.com,ToolSalad,directory,https://toolsalad.com/submit/,paid,,,,000,oiov,skip: dead
+toolbattles.com,Tool Battles,directory,https://toolbattles.com/submit-product/,paid,,,,200,oiov+krsna,skip: paid only
+toolfinder.co,Tool Finder,directory,https://toolfinder.co/submit-your-tool,paid,,,,200,oiov+krsna,skip: paid only
+tools.robingood.com,Robin Good,directory,https://tools.robingood.com/cp/181/how-to-submit,paid,,,,200,oiov+krsna,skip: paid only
+toolsalad.com,ToolSalad,directory,https://toolsalad.com/submit/,paid,,,,000,oiov+krsna,skip: dead
 topnocode.tools,topnocode.tools,directory,https://topnocode.tools/submit/,paid,,,,000,oiov,skip: dead
 trackbes.com,Trackbes,directory,https://trackbes.com/submit-tool,paid,,,,200,oiov,skip: paid only
 under1000mrr.tools,under1000mrr.tools,directory,https://under1000mrr.tools/login,paid,,,,000,oiov,skip: dead
-viesearch.com,Viesearch,web directory,https://viesearch.com/submit,paid,,,,200,oiov,skip: paid only
-futurepedia.io,futurepedia.io,AI tools,https://futurepedia.io/submit-tool,paid,nofollow,,80,200,linkdr+oiov+corey,skip: paid only
-toolify.ai,toolify.ai,AI tools,https://toolify.ai/submit,paid,dofollow,,80,403,linkdr+oiov+corey,skip: paid only
-domore.ai,DoMore.ai,AI tools,https://domore.ai/contact-us,paid,unknown,,32,200,linkdr+oiov,skip: paid only
-bai.tools,bai.tools,AI tools,https://bai.tools/submit-ai-tools,free,dofollow,yes,30,200,linkdr+oiov+corey,listed
-ai-finder.net,AI Finder,AI tools,https://ai-finder.net/add,paid,,,,403,oiov,skip: paid only
-ai-hunter.io,AI Tools Hunter,AI tools,https://ai-hunter.io/submit-ai-tool/,paid,,,,000,oiov,skip: dead
+futurepedia.io,futurepedia.io,AI tools,https://futurepedia.io/submit-tool,paid,nofollow,,80,200,linkdr+oiov+corey+cmo+krsna,skip: paid only
+toolify.ai,toolify.ai,AI tools,https://toolify.ai/submit,paid,dofollow,,80,403,linkdr+oiov+corey+cmo+krsna,skip: paid only
+aiscout.net,AI Scout,AI tools,https://aiscout.net,free,dofollow,,43,000,krsna,skip: dead
+domore.ai,DoMore.ai,AI tools,https://domore.ai/contact-us,paid,unknown,,32,200,linkdr+oiov+krsna,skip: paid only
+gpte.ai,GPTE,AI tools,https://gpte.ai,free,dofollow,,31,000,krsna,skip: dead
+bai.tools,bai.tools,AI tools,https://bai.tools/submit-ai-tools,free,dofollow,yes,30,200,linkdr+oiov+corey+krsna,listed
+ai-center.com,AI Center,AI tools,https://ai-center.com,paid,dofollow,,27,000,krsna,skip: dead
+thewarehouse.ai,The AI Warehouse,AI tools,https://www.thewarehouse.ai,free,dofollow,,14,000,krsna,skip: dead
+aier.im,aier.im,AI tools,https://aier.im,free,dofollow,,11,000,krsna,skip: dead
+toolsnocode.com,Discover the best artificial intelligence tools,AI tools,https://www.toolsnocode.com/ai,free,dofollow,,11,402,krsna,skip: dead
+chataiapps.com,The Ultimate ChatGPT Database,AI tools,https://www.chataiapps.com,free,dofollow,,10,404,krsna,skip: dead
+aitooly.com,AITooly,AI tools,https://aitooly.com,free,dofollow,,6,000,krsna,skip: dead
+easywith.ai,EasyWithAI,AI tools,https://easywith.ai,free,dofollow,,4,000,krsna,skip: dead
+toolpilot.com,ToolPilot AI,AI tools,https://toolpilot.com,free,nofollow,,4,000,krsna,skip: dead
+aicollection.io,AI Collection (That AI Collection),AI tools,https://aicollection.io,paid,dofollow,,3,200,krsna,skip: paid only
+ai-finder.net,AI Finder,AI tools,https://ai-finder.net/add,paid,,,,403,oiov+krsna,skip: paid only
+ai-hunter.io,AI Tools Hunter,AI tools,https://ai-hunter.io/submit-ai-tool/,paid,,,,000,oiov+krsna,skip: dead
 ai-list.de,AI List,AI tools,https://ai-list.de/add-listing/,paid,,,,402,oiov,skip: dead
 aiapps.com,,AI tools,https://aiapps.com/submit,paid,dofollow,,,200,linkdr,skip: paid only
-aibase.com,,AI tools,https://app.aibase.com/submission,paid,dofollow,,,200,linkdr,skip: paid only
+aibase.com,,AI tools,https://app.aibase.com/submission,paid,dofollow,,,200,linkdr+krsna,skip: paid only
 aicenter.ai,,AI tools,https://aicenter.ai/submit-tools,paid,dofollow,,,200,linkdr,skip: paid only
-aidepot.co,AI Depot,AI tools,https://aidepot.co/submit/start,paid,unknown,,,200,linkdr+oiov,skip: paid only
+aidepot.co,AI Depot,AI tools,https://aidepot.co/submit/start,paid,unknown,,,200,linkdr+oiov+krsna,skip: paid only
 aidirs.best,,AI tools,https://aidirs.best/submit,paid,dofollow,,,200,linkdr,skip: paid only
 aigems.net,AI Gems,AI tools,https://aigems.net/submit,paid,,,,200,oiov,skip: paid only
 aikaptan.com,,AI tools,https://aikaptan.com/submit,free,unknown,yes,,402,linkdr,skip: dead
 ailistingtool.com,,AI tools,https://ailistingtool.com/submit-a-tool,paid,nofollow,,,200,linkdr,skip: paid only
 aimatch.pro,,AI tools,https://aimatch.pro/list,paid,unknown,,,200,linkdr,skip: paid only
-aimojo.io,AI Mojo,AI tools,https://aimojo.io/submit,paid,nofollow,,,200,linkdr+oiov,skip: paid only
+aimojo.io,AI Mojo,AI tools,https://aimojo.io/submit,paid,nofollow,,,200,linkdr+oiov+krsna,skip: paid only
 ainavhub.com,,AI tools,https://ainavhub.com/submit,free,dofollow,,,200,linkdr+corey,listed
-aiparabellum.com,,AI tools,https://aiparabellum.com/submit-your-ai-tool,paid,dofollow,,,200,linkdr,skip: paid only
+aiparabellum.com,,AI tools,https://aiparabellum.com/submit-your-ai-tool,paid,dofollow,,,200,linkdr+krsna,skip: paid only
 aipediahub.com,AIpedia Hub,AI tools,https://aipediahub.com/submit/,paid,,,,200,oiov+corey,skip: paid only
 aipure.ai,,AI tools,https://aipure.ai/submit,paid,dofollow,,,200,linkdr,skip: paid only
 airadar.getinference.com,AI tools for Marketing,AI tools,https://airadar.getinference.com/,paid,,,,404,oiov,skip: dead
 airegisters.com,AIREGISTERS,AI tools,https://airegisters.com/account/login/?redirect=https%3A%2F%2Fairegisters.com%2Fsubmit-listing%2F,paid,,,,000,oiov,skip: dead
-aistage.net,,AI tools,https://aistage.net/submit,paid,dofollow,,,403,linkdr+corey,skip: paid only
-aistash.co,,AI tools,https://aistash.co/submit-tool,paid,unknown,,,200,linkdr,skip: paid only
-aitach.com,aitach,AI tools,https://aitach.com/submit-a-tool,paid,,,,200,oiov,skip: paid only
-aitechsuite.com,,AI tools,https://aitechsuite.com/submit,paid,dofollow,,,429,linkdr,skip: paid only
+aistage.net,,AI tools,https://aistage.net/submit,paid,dofollow,,,403,linkdr+corey+krsna,skip: paid only
+aistash.co,,AI tools,https://aistash.co/submit-tool,paid,unknown,,,200,linkdr+krsna,skip: paid only
+aitach.com,aitach,AI tools,https://aitach.com/submit-a-tool,paid,,,,200,oiov+krsna,skip: paid only
+aitechsuite.com,,AI tools,https://aitechsuite.com/submit,paid,dofollow,,,429,linkdr+krsna,skip: paid only
 aitool.uk,AITools UK,AI tools,https://aitool.uk/submit-ai-tool/,paid,,,,000,oiov,skip: dead
-aitoolguru.com,AI Tool Guru,AI tools,https://aitoolguru.com/submit-ai-tool,paid,,,,000,oiov,skip: dead
-aitoolly.com,,AI tools,https://aitoolly.com/submit,paid,dofollow,,,200,linkdr+corey,skip: paid only
-aitoolmall.com,AIToolMall,AI tools,https://aitoolmall.com/submit/,paid,,,,200,oiov,skip: paid only
-aitoolnet.com,AI Tool Net,AI tools,https://aitoolnet.com/submit,paid,dofollow,,,403,linkdr+oiov,skip: paid only
+aitoolguru.com,AI Tool Guru,AI tools,https://aitoolguru.com/submit-ai-tool,paid,,,,000,oiov+krsna,skip: dead
+aitoolly.com,,AI tools,https://aitoolly.com/submit,paid,dofollow,,,200,linkdr+corey+krsna,skip: paid only
+aitoolmall.com,AIToolMall,AI tools,https://aitoolmall.com/submit/,paid,,,,200,oiov+krsna,skip: paid only
+aitoolnet.com,AI Tool Net,AI tools,https://aitoolnet.com/submit,paid,dofollow,,,403,linkdr+oiov+krsna,skip: paid only
 aitoolsarena.com,AI Tools Arena,AI tools,https://aitoolsarena.com/,paid,,,,200,oiov,skip: paid only
 aitoolsclub.com,,AI tools,https://aitoolsclub.com,paid,dofollow,,,200,linkdr,listed
-aitoolsdirectory.com,AI Tools Directory,AI tools,https://aitoolsdirectory.com/submit-tool,free,dofollow,,,200,linkdr+oiov,listed
-aitoolsexplorer.com,,AI tools,https://aitoolsexplorer.com/submit-ai-tool,paid,nofollow,,,403,linkdr,skip: paid only
+aitoolsdirectory.com,AI Tools Directory,AI tools,https://aitoolsdirectory.com/submit-tool,free,dofollow,,,200,linkdr+oiov+krsna,listed
+aitoolsexplorer.com,,AI tools,https://aitoolsexplorer.com/submit-ai-tool,paid,nofollow,,,403,linkdr+krsna,skip: paid only
 aitoolsguide.com,AI Tools Guide,AI tools,https://aitoolsguide.com/contact/,paid,,,,503,oiov+corey,skip: dead
 aitoolslink.com,AI Tools Link,AI tools,https://www.aitoolslink.com/submit,paid,,,,200,oiov,skip: paid only
-aitoolsone.com,,AI tools,https://aitoolsone.com/submit,paid,unknown,,,200,linkdr,skip: paid only
+aitoolsmafia.com,AI Tools Mafia,AI tools,https://aitoolsmafia.com,free,dofollow,,0,000,krsna,skip: dead
+aitoolsone.com,,AI tools,https://aitoolsone.com/submit,paid,unknown,,,200,linkdr+krsna,skip: paid only
 aitoolssme.com,,AI tools,https://aitoolssme.com/submit-your-tool,paid,unknown,,,200,linkdr,skip: paid only
+aitoolstracker.com,AI Tools Tracker,AI tools,https://aitoolstracker.com,free,dofollow,,0,000,krsna,skip: dead
 aitoolsup.com,AI Tools Up,AI tools,https://aitoolsup.com/submit-tool/,paid,,,,200,oiov,listed
 aitooltips.com,AI Tooltips,AI tools,https://aitooltips.com/add-tool/,paid,,,,000,oiov,skip: dead
 aitoolzdir.com,,AI tools,https://aitoolzdir.com/submit,free,unknown,yes,,200,linkdr,listed
 aitoools.com,AI Toools,AI tools,https://www.aitoools.com/submit-tool,paid,,,,200,oiov,skip: paid only
 aitoppicks.com,,AI tools,https://aitoppicks.com,paid,unknown,,,200,linkdr,skip: paid only
-aitoptools.com,AITopTools,AI tools,https://aitoptools.com/claim-your-tool,paid,dofollow,,,200,linkdr+oiov,skip: paid only
-aitrendz.xyz,,AI tools,https://aitrendz.xyz/submit-ai-link,paid,unknown,,,200,linkdr,skip: paid only
+aitoptools.com,AITopTools,AI tools,https://aitoptools.com/claim-your-tool,paid,dofollow,,,200,linkdr+oiov+krsna,skip: paid only
+aitrendz.xyz,,AI tools,https://aitrendz.xyz/submit-ai-link,paid,unknown,,,200,linkdr+krsna,skip: paid only
 aiutor.com,aiutor,AI tools,https://www.aiutor.com/login-register/,paid,,,,000,oiov,skip: dead
 aiwget.com,,AI tools,https://aiwget.com/submit,paid,unknown,,,200,linkdr,skip: paid only
-aiwizard.ai,,AI tools,https://aiwizard.ai/submit,paid,unknown,,,200,linkdr,skip: paid only
-aixploria.com,Aixploria,AI tools,https://aixploria.com/en/submit-ai-tool-or-feature-company,paid,nofollow,,,200,linkdr+oiov,skip: paid only
+aiwizard.ai,,AI tools,https://aiwizard.ai/submit,paid,unknown,,,200,linkdr+krsna,skip: paid only
+aixploria.com,Aixploria,AI tools,https://aixploria.com/en/submit-ai-tool-or-feature-company,paid,nofollow,,,200,linkdr+oiov+cmo+krsna,skip: paid only
 aizones.io,,AI tools,https://aizones.io/submit,paid,unknown,,,000,linkdr,skip: dead
 allaiwebsite.com,,AI tools,https://allaiwebsite.com/pricing,paid,unknown,,,403,linkdr,skip: paid only
 allinai.tools,,AI tools,https://allinai.tools/ai-tool-submit,paid,unknown,,,200,linkdr,skip: paid only
 allthingsai.com,All Things AI,AI tools,https://allthingsai.com/member/sign-up,paid,,,,000,oiov,skip: dead
-anyfp.com,Anyfp,AI tools,https://anyfp.com/contact/,paid,,,,200,oiov,skip: paid only
+anyfp.com,Anyfp,AI tools,https://anyfp.com/contact/,paid,,,,200,oiov+krsna,skip: paid only
 aplicaciones.ai,aplicaciones.ai,AI tools,https://aplicaciones.ai/en/recent-tools/,paid,,,,200,oiov,skip: paid only
 appointanai.com,Appoint an AI,AI tools,https://www.appointanai.com/submit,paid,,,,000,oiov,skip: dead
-appscribed.com,,AI tools,https://appscribed.com/submit-ai-tool,paid,dofollow,,,403,linkdr,skip: paid only
+appscribed.com,,AI tools,https://appscribed.com/submit-ai-tool,paid,dofollow,,,403,linkdr+krsna,skip: paid only
 askaiforit.com,,AI tools,https://askaiforit.com/submit/continue,paid,unknown,,,200,linkdr,skip: paid only
 bestaito.com,,AI tools,https://bestaito.com/submit-a-ai-tool,paid,unknown,,,200,linkdr,skip: paid only
 brainik.com,Brainik,AI tools,https://brainik.com/directory/?wpbdp_view=submit_listing,paid,,,,000,oiov,skip: dead
-brouseai.com,BrouseAI,AI tools,https://brouseai.com/submission/ai,paid,dofollow,,,200,linkdr+oiov,skip: paid only
+brouseai.com,BrouseAI,AI tools,https://brouseai.com/submission/ai,paid,dofollow,,,200,linkdr+oiov+krsna,skip: paid only
 chatgate.ai,ChatGate AI,AI tools,https://chatgate.ai/submit-your-tool/,paid,,,,200,oiov,skip: paid only
 coglist.com,Cog List,AI tools,https://coglist.com/admin/submit,paid,,,,000,oiov,skip: dead
 critiqs.ai,Critiqs AI,AI tools,https://critiqs.ai/submit-new-ai-tool/,paid,,,,000,oiov,skip: dead
-dropyourai.com,Drop Your AI,AI tools,https://dropyourai.com/submit-tool,paid,unknown,,,200,linkdr+oiov,skip: paid only
+dropyourai.com,Drop Your AI,AI tools,https://dropyourai.com/submit-tool,paid,unknown,,,200,linkdr+oiov+krsna,skip: paid only
 dynamite-ai.com,,AI tools,https://dynamite-ai.com/submit,paid,unknown,,,200,linkdr,skip: paid only
 easysaveai.com,Easy Save AI,AI tools,https://easysaveai.com/product/submit,paid,unknown,,,200,linkdr+oiov,skip: paid only
-easywithai.com,,AI tools,https://easywithai.com/submit-tool,paid,dofollow,,,403,linkdr,skip: paid only
+easywithai.com,,AI tools,https://easywithai.com/submit-tool,paid,dofollow,,,403,linkdr+krsna,skip: paid only
 eliteai.tools,,AI tools,https://eliteai.tools/tool/submit-new-tool,paid,dofollow,,,200,linkdr,skip: paid only
+everyai.com,EveryAI,AI tools,https://everyai.com,free,dofollow,,0,000,krsna,skip: dead
 faind.ai,Faind AI,AI tools,https://faind.ai/submit-a-tool/,paid,,,,200,oiov,skip: paid only
 findaitools.co,FindAITools,AI tools,https://findaitools.co/advertise/,paid,,,,503,oiov,skip: dead
 flaex.ai,,AI tools,https://flaex.ai/login,paid,unknown,,,200,linkdr,skip: paid only
+freeaitools.directory,Free AI Tools Directory,AI tools,https://freeaitools.directory,free,nofollow,,0,000,krsna,skip: dead
 freeaitools.fyi,Free AI Tools Directory,AI tools,https://www.freeaitools.fyi/submit-tool,paid,,,,200,oiov,skip: paid only
 fullstackai.co,FullStackAI,AI tools,https://fullstackai.co/submit-a-tool/,paid,,,,200,oiov,skip: paid only
-futureagitools.com,Future AGI Tools,AI tools,https://www.futureagitools.com/submit-a-site,paid,,,,200,oiov,skip: paid only
+futureagitools.com,Future AGI Tools,AI tools,https://www.futureagitools.com/submit-a-site,paid,,,,200,oiov+krsna,skip: paid only
 gate2ai.com,Gate 2 AI,AI tools,https://www.gate2ai.com/submit-tool,paid,,,,000,oiov,skip: dead
-goodaitools.com,,AI tools,https://goodaitools.com/submit,free,dofollow,yes,,200,linkdr+corey,listed
+goodaitools.com,,AI tools,https://goodaitools.com/submit,free,dofollow,yes,,200,linkdr+corey+krsna,listed
 gptacademy.co,,AI tools,https://gptacademy.co/submit,paid,unknown,,,200,linkdr,skip: paid only
 gptdemo.net,GptDemo.net,AI tools,https://www.gptdemo.net/gpt/add-tool,paid,,,,200,oiov,skip: paid only
-gptshunter.com,GPTs Hunter,AI tools,https://www.gptshunter.com/submit-gpt,paid,,,,403,oiov,skip: paid only
+gptshunter.com,GPTs Hunter,AI tools,https://www.gptshunter.com/submit-gpt,paid,,,,403,oiov+krsna,skip: paid only
 groupify.ai,,AI tools,https://groupify.ai/new-tool-form,paid,unknown,,,200,linkdr,skip: paid only
+hackthe-prompt.com,Hack the Prompt,AI tools,https://hackthe-prompt.com,free,nofollow,,0,000,krsna,skip: dead
 huntifyai.com,,AI tools,https://huntifyai.com/submit,paid,mixed,,,200,linkdr,skip: paid only
 indieai.co,IndieAI,AI tools,https://www.indieai.co/add-tool,paid,,,,200,oiov,skip: paid only
 inside.thewarehouse.ai,The AI Warehouse,AI tools,https://inside.thewarehouse.ai/submissions,free,,,,000,oiov,skip: dead
-insidr.ai,Insidr AI,AI tools,https://insidr.ai/submit-tools,free,dofollow,,,200,linkdr+oiov,listed
+insidr.ai,Insidr AI,AI tools,https://insidr.ai/submit-tools,free,dofollow,,,200,linkdr+oiov+krsna+krsna,listed
 interestedinai.com,Wix,AI tools,https://www.interestedinai.com/submit-tool/basic,paid,,,,200,oiov,skip: paid only
 intersys.ai,Intersys,AI tools,https://intersys.ai/submit,paid,,,,200,oiov,skip: paid only
 ismailblogger.com,Ismailblogger,AI tools,https://ismailblogger.com/submit-tools/,paid,,,,403,oiov,skip: paid only
@@ -715,46 +1251,110 @@ iujeg098d00.typeform.com,AI Awesome,AI tools,https://iujeg098d00.typeform.com/su
 kitploit.com,KitPloit,AI tools,https://www.kitploit.com/p/submit-tool.html,paid,,,,200,oiov,skip: paid only
 launched.tools,,AI tools,https://launched.tools/submit,free,dofollow,yes,,200,linkdr,listed
 liveapps.ai,Live Apps,AI tools,https://liveapps.ai/become-a-partner/,paid,,,,000,oiov,skip: dead
-lookaitools.com,LookAITools,AI tools,https://lookaitools.com/account/login/?redirect=https%3A%2F%2Flookaitools.com%2Fsubmit-listing%2F,paid,,,,403,oiov,skip: paid only
-madgenius.co,,AI tools,https://madgenius.co/submit,paid,unknown,,,200,linkdr,skip: paid only
+lookaitools.com,LookAITools,AI tools,https://lookaitools.com/account/login/?redirect=https%3A%2F%2Flookaitools.com%2Fsubmit-listing%2F,paid,,,,403,oiov+krsna,skip: paid only
+madgenius.co,,AI tools,https://madgenius.co/submit,paid,unknown,,,200,linkdr+krsna+krsna,skip: paid only
 mailto:hey@aiartapps.com,Chat AI Apps,AI tools,https://mailto:hey@aiartapps.com?subject=Resource Or Tool Suggestion,paid,,,,404,oiov,skip: dead
 makerpeak.com,Makerpeak,AI tools,https://makerpeak.com/profile/products/submit,paid,,,,000,oiov,skip: dead
-nocodedevs.com,noCodeDevs,AI tools,https://www.nocodedevs.com/dashboard,paid,,,,200,oiov+corey,skip: paid only
+marsai.info,Mars AI Directory,AI tools,https://marsai.info,free,dofollow,,0,000,krsna,skip: dead
+nocodedevs.com,noCodeDevs,AI tools,https://www.nocodedevs.com/dashboard,paid,,,,200,oiov+corey+krsna,skip: paid only
 noteableai.com,NoteableAI,AI tools,https://noteableai.com/ai-login/?action=register,paid,,,,521,oiov,skip: dead
-opentools.ai,,AI tools,https://opentools.ai/friends/launch-tool,paid,dofollow,,,200,linkdr,skip: paid only
+opentools.ai,,AI tools,https://opentools.ai/friends/launch-tool,paid,dofollow,,,200,linkdr+cmo+krsna,skip: paid only
 orbic.ai,Orbic AI,AI tools,https://orbic.ai/api/auth/signin?callbackUrl=/submit/tools,paid,,,,200,oiov,skip: paid only
-poweredbyai.app,,AI tools,https://poweredbyai.app/zh/pricing,paid,dofollow,,,200,linkdr+corey,skip: paid only
-powerusers.ai,,AI tools,https://powerusers.ai/submit-ai-tool,paid,dofollow,,,200,linkdr,skip: paid only
-promptzone.com,Promptzone,AI tools,https://www.promptzone.com/new,paid,,,,200,oiov,skip: paid only
+poweredbyai.app,,AI tools,https://poweredbyai.app/zh/pricing,paid,dofollow,,,200,linkdr+corey+krsna,skip: paid only
+powerusers.ai,,AI tools,https://powerusers.ai/submit-ai-tool,paid,dofollow,,,200,linkdr+krsna,skip: paid only
+promptzone.com,Promptzone,AI tools,https://www.promptzone.com/new,paid,,,,200,oiov+krsna,skip: paid only
 purefuture.net,Pure Future AI,AI tools,https://purefuture.net/contact/,paid,,,,000,oiov,skip: dead
 raiday.ai,RayDay,AI tools,https://raiday.ai/submit-ai-tool/,paid,,,,000,oiov,skip: dead
 selljam.ai,,AI tools,https://selljam.ai/tools,paid,unknown,,,200,linkdr,skip: paid only
-seofai.com,SEOFAI,AI tools,https://seofai.com/submit-ai-tool,paid,unknown,,,200,linkdr+oiov,skip: paid only
+seofai.com,SEOFAI,AI tools,https://seofai.com/submit-ai-tool,paid,unknown,,,200,linkdr+oiov+krsna,skip: paid only
 seos.ai,seos.ai,AI tools,https://seos.ai/add-tool/,paid,,,,200,oiov,skip: paid only
-sidebar.io,Sidebar,AI tools,https://sidebar.io/submit,paid,,,,200,oiov,skip: paid only
+sidebar.io,Sidebar,AI tools,https://sidebar.io/submit,paid,,,,200,oiov+krsna,skip: paid only
 smart-tools.ai,Smart Tools AI,AI tools,https://www.smart-tools.ai/en/submit,paid,,,,404,oiov,skip: dead
 stackviv.ai,,AI tools,https://tally.so/r/waE1jE,paid,unknown,,,200,linkdr,skip: paid only
-startupaitools.com,Startup AI Tools,AI tools,https://www.startupaitools.com/submit-ai-tools/,paid,,,,403,oiov,skip: paid only
-stork.ai,Stork,AI tools,https://www.stork.ai/submit-ai-tool,paid,,,,200,oiov+corey,skip: paid only
-supertools.therundown.ai,Supertools,AI tools,https://supertools.therundown.ai/submit,paid,,,,200,oiov+corey,skip: paid only
-thataicollection.com,That AI collection,AI tools,https://thataicollection.com/submit,paid,dofollow,,,200,linkdr+oiov,skip: paid only
-theaigeneration.com,The AI Generation,AI tools,https://www.theaigeneration.com/add/,paid,,,,500,oiov,skip: dead
-theainavigator.com,The AI Navigator,AI tools,https://www.theainavigator.com/submit-an-ai-tool,paid,,,,200,oiov,skip: paid only
+startupaitools.com,Startup AI Tools,AI tools,https://www.startupaitools.com/submit-ai-tools/,paid,,,,403,oiov+krsna,skip: paid only
+stork.ai,Stork,AI tools,https://www.stork.ai/submit-ai-tool,paid,,,,200,oiov+corey+krsna,skip: paid only
+supertools.therundown.ai,Supertools,AI tools,https://supertools.therundown.ai/submit,paid,,,,200,oiov+corey+krsna,skip: paid only
+thataicollection.com,That AI collection,AI tools,https://thataicollection.com/submit,paid,dofollow,,,200,linkdr+oiov+cmo+krsna,skip: paid only
+theaigeneration.com,The AI Generation,AI tools,https://www.theaigeneration.com/add/,paid,,,,500,oiov+krsna,skip: dead
+theainavigator.com,The AI Navigator,AI tools,https://www.theainavigator.com/submit-an-ai-tool,paid,,,,200,oiov+krsna,skip: paid only
 theaisurf.com,,AI tools,https://theaisurf.com/pricing-plan,paid,dofollow,,,200,linkdr+corey,skip: paid only
 thenextaitool.com,The Next AI Tool,AI tools,https://thenextaitool.com/,paid,,,,200,oiov,skip: paid only
 toolai.io,ToolAI.io,AI tools,https://toolai.io/en/submit,paid,dofollow,,,200,linkdr+oiov+corey,skip: paid only
-tooldirectory.ai,AI Tool Directory,AI tools,https://tooldirectory.ai/submit-tool,paid,nofollow,,,200,linkdr+oiov,skip: paid only
+tooldirectory.ai,AI Tool Directory,AI tools,https://tooldirectory.ai/submit-tool,paid,nofollow,,,200,linkdr+oiov+krsna,skip: paid only
 toolhunter.ai,,AI tools,https://toolhunter.ai/submit-a-tool,free,dofollow,,,200,linkdr,listed
-toolio.ai,,AI tools,https://toolio.ai/select-a-plan,paid,unknown,,,200,linkdr,skip: paid only
-toolkitly.com,,AI tools,https://toolkitly.com/sign-up,paid,unknown,,,200,linkdr,skip: paid only
+toolio.ai,,AI tools,https://toolio.ai/select-a-plan,paid,unknown,,,200,linkdr+krsna,skip: paid only
+toolkitly.com,,AI tools,https://toolkitly.com/sign-up,paid,unknown,,,200,linkdr+krsna,skip: paid only
 tools.so,Tools.so,AI tools,https://tools.so/submit,paid,,,,000,oiov,skip: dead
 toolsai.net,ToolsAI.net,AI tools,https://toolsai.net/add-listing/,paid,,,,000,oiov,skip: dead
-toolscout.ai,ToolScout.ai,AI tools,https://toolscout.ai/submit,free,unknown,,,200,linkdr+oiov,listed
-toolsummary.com,Tool Summary,AI tools,https://toolsummary.com/submit-ai-tool/,paid,,,,403,oiov,skip: paid only
-topai.tools,,AI tools,https://topai.tools/submit,paid,dofollow,,,403,linkdr,skip: paid only
+toolsaionline.com,Tools AI Online,AI tools,https://toolsaionline.com,free,nofollow,,0,000,krsna,skip: dead
+toolscout.ai,ToolScout.ai,AI tools,https://toolscout.ai/submit,free,unknown,,,200,linkdr+oiov+krsna,listed
+toolscoutapi.com,ToolScoutAPI,AI tools,https://toolscoutapi.com,free,nofollow,,0,000,krsna,skip: dead
+toolsummary.com,Tool Summary,AI tools,https://toolsummary.com/submit-ai-tool/,paid,,,,403,oiov+krsna,skip: paid only
+topai.tools,,AI tools,https://topai.tools/submit,paid,dofollow,,,403,linkdr+cmo+krsna,skip: paid only
 topapps.ai,TopApps.Ai,AI tools,https://topapps.ai/submit,paid,,,,000,oiov,skip: dead
-tyy.ai,,AI tools,https://tyy.ai/submit,paid,dofollow,,,200,linkdr,skip: paid only
+tyy.ai,,AI tools,https://tyy.ai/submit,paid,dofollow,,,200,linkdr+krsna,skip: paid only
 usemyai.pro,,AI tools,https://usemyai.pro/launches,free,unknown,,,402,linkdr,skip: dead
-victrays.com,Victrays,AI tools,https://victrays.com/submit-ai-tool,paid,dofollow,,,200,linkdr+oiov,skip: paid only
-whatsthebigdata.com,,AI tools,https://whatsthebigdata.com/submit-new-ai-tool,free,nofollow,yes,,200,linkdr,listed
+victrays.com,Victrays,AI tools,https://victrays.com/submit-ai-tool,paid,dofollow,,,200,linkdr+oiov+krsna,skip: paid only
+whatsthebigdata.com,,AI tools,https://whatsthebigdata.com/submit-new-ai-tool,free,nofollow,yes,,200,linkdr+krsna,listed
 zplatform.ai,,AI tools,https://zplatform.ai/submit-ai-tool,free,nofollow,,,200,linkdr,listed
+aitoolhouse.gumroad.com,AI Toolhouse,web directory,https://aitoolhouse.gumroad.com/l/submit-tool,paid,dofollow,,92,200,krsna,skip: paid only
+angel.co,Angellist,web directory,https://angel.co,free,dofollow,,87,404,krsna,skip: dead
+read.cv,Read.cv,web directory,https://read.cv,free,dofollow,,81,402,krsna,skip: dead
+smartcustomer.com,Smart Customer,web directory,https://www.smartcustomer.com,paid,dofollow,,81,200,krsna,skip: paid only
+elocal.com,eLocal,web directory,https://elocal.com,paid,dofollow,,74,200,krsna,skip: paid only
+botw.org,BOTW (Best of the Web),web directory,https://botw.org,paid,dofollow,,72,403,krsna,skip: paid only
+jasminedirectory.com,Jasmine Directory,web directory,https://jasminedirectory.com,paid,dofollow,,70,200,krsna,skip: paid only
+rockethub.com,RocketHub,web directory,https://www.rockethub.com,paid,dofollow,,70,200,krsna,skip: paid only
+tap4.ai,Tap4 AI,web directory,https://tap4.ai/submit,paid,dofollow,,62,200,krsna,skip: paid only
+directoryworld.net,Directory World,web directory,https://directoryworld.net,paid,dofollow,,61,200,krsna,skip: paid only
+dealify.com,Dealify,web directory,https://www.dealify.com/run-a-deal,paid,dofollow,,58,200,krsna,skip: paid only
+abilogic.com,Abi Logic,web directory,https://abilogic.com,paid,dofollow,,57,200,krsna,skip: paid only
+alternatives.co,Alternatives.co,web directory,https://alternatives.co,free,dofollow,,55,000,krsna,skip: dead
+launchitx.com,LaunchitX,web directory,https://launchitx.com,free,dofollow,,50,200,krsna,listed
+tapscape.com,Tapscape,web directory,http://www.tapscape.com/submit-app-re,paid,dofollow,,50,200,krsna,skip: paid only
+fastlaunch.io,FastLaunch,web directory,https://fastlaunch.io,free,dofollow,,46,200,krsna,listed
+popularaitools.ai,Popular AI Tools,web directory,https://www.popularaitools.ai/submit-a-tool,paid,dofollow,,41,200,krsna,skip: paid only
+secretsearchenginelabs.com,Secret Search Engine Labs,web directory,http://www.secretsearchenginelabs.com,free,dofollow,,41,000,krsna,skip: dead
+kenmoo.me,KEN Moo,web directory,https://kenmoo.me,free,dofollow,,38,502,krsna,skip: dead
+roozna.com,Roozna,web directory,https://roozna.com,paid,dofollow,,38,200,krsna,skip: paid only
+aigo.tools,AIGO.tools,web directory,https://aigo.tools/submit,paid,dofollow,,36,200,krsna,skip: paid only
+aieducator.tools,Educator Tools,web directory,https://aieducator.tools,paid,dofollow,,35,200,krsna,skip: paid only
+apps400.com,Apps 400,web directory,https://apps400.com,paid,dofollow,,34,200,krsna,skip: paid only
+ai-search.io,AI Search,web directory,https://ai-search.io/submit,paid,dofollow,,33,200,krsna,skip: paid only
+aitoolmate.com,AI Tool Mate,web directory,https://aitoolmate.com,paid,dofollow,,32,200,krsna,skip: paid only
+allyourtech.ai,AllYourTech,web directory,https://allyourtech.ai,free,dofollow,,32,503,krsna,skip: dead
+osssoftware.org,OSSsoftware.org,web directory,https://osssoftware.org,paid,dofollow,,32,200,krsna,skip: paid only
+robopost.app,ToolPasta (by Robopost),web directory,https://robopost.app/en/toolpasta/submit,paid,dofollow,,32,200,krsna,skip: paid only
+saaszilla.co,SaaSZilla,web directory,https://saaszilla.co,paid,dofollow,,32,200,krsna,skip: paid only
+webapprater.com,Web App Rater,web directory,https://webapprater.com/submit-your-web-application-for-review-html,paid,dofollow,,31,200,krsna,skip: paid only
+primeclub.co,Prime Club,web directory,https://primeclub.co,paid,dofollow,,30,200,krsna,skip: paid only
+91wink.com,91wink,web directory,https://91wink.com,free,dofollow,,29,000,krsna,skip: dead
+alivedirectory.com,Alive Directory,web directory,https://alivedirectory.com,paid,dofollow,,29,200,krsna,skip: paid only
+launchpad.ms,Launchpad,web directory,https://launchpad.ms,free,dofollow,,29,200,krsna,listed
+thepopularapps.com,The Popular Apps,web directory,http://thepopularapps.com/submit-app,paid,dofollow,,29,200,krsna,skip: paid only
+aiaccountingapps.com,AI Accounting Apps,web directory,https://www.aiaccountingapps.com,paid,dofollow,,28,200,krsna,skip: paid only
+awesomeaitools.com,Awesome AI Tools,web directory,https://awesomeaitools.com/submit-your-tool,paid,dofollow,,28,200,krsna,skip: paid only
+payonceuseforever.io,PayOnceUseForever,web directory,https://payonceuseforever.io,paid,dofollow,,28,200,krsna,skip: paid only
+productcanyon.com,Product Canyon,web directory,https://productcanyon.com,paid,dofollow,,28,200,krsna,skip: paid only
+appiod.com,Appoid,web directory,http://appiod.com/submit-app-for-review,paid,dofollow,,23,200,krsna,skip: paid only
+racetoship.com,RaceToShip,web directory,https://racetoship.com,free,dofollow,,20,000,krsna,skip: dead
+launchurapp.com,LaunchYourApp,web directory,https://launchurapp.com,free,dofollow,,19,404,krsna,skip: dead
+directory.indie-starter.dev,Indie Directory,web directory,https://directory.indie-starter.dev,paid,dofollow,,17,404,krsna,skip: dead
+monkeyaitools.com,Monkey Ai Tools,web directory,https://www.monkeyaitools.com/submit-tool,paid,dofollow,,17,200,krsna,skip: paid only
+growdr.io,GrowDR,web directory,https://growdr.io,free,dofollow,,16,000,krsna,skip: dead
+hdrobots.com,HD Robots,web directory,https://hdrobots.com/submit-ai-tool,paid,dofollow,,16,200,krsna,skip: paid only
+indiemap.world,IndieMap,web directory,https://www.indiemap.world,free,dofollow,,16,503,krsna,skip: dead
+toolspedia.io,ToolsPedia,web directory,https://www.toolspedia.io/submit-tool,paid,dofollow,,16,000,krsna,skip: dead
+appsmirror.com,Apps Mirror,web directory,http://www.appsmirror.com/submit-your-app-for-review,paid,dofollow,,15,200,krsna,skip: paid only
+freeappsai.com,Free AI Apps,web directory,https://freeappsai.com/add,paid,dofollow,,14,000,krsna,skip: dead
+mavtools.com,MavTools,web directory,https://mavtools.com/list-my-tool,paid,dofollow,,14,525,krsna,skip: paid only
+appsandwebsites.com,Apps and Websites,web directory,https://appsandwebsites.com,free,dofollow,,13,000,krsna,skip: dead
+appsmamma.com,Apps Mamma,web directory,http://appsmamma.com/submit-your-app,paid,dofollow,,13,200,krsna,skip: paid only
+startupheroes.io,Startup Heroes,web directory,https://startupheroes.io/submit,paid,dofollow,,13,403,krsna,skip: paid only
+makermove.com,MakerMove,web directory,https://www.makermove.com/tools,paid,dofollow,,10,200,krsna,skip: paid only
+aidir.wiki,AIDir Wiki,web directory,https://aidir.wiki,free,dofollow,,9,000,krsna,skip: dead
+kyi.ai,Kyi AI Directory,web directory,https://kyi.ai,free,dofollow,,5,000,krsna,skip: dead
+saasgallery.com,SaaS Gallery,web directory,https://saasgallery.com,paid,dofollow,,5,200,krsna,skip: paid only
+starticorn.com,Starticorn,web directory,https://starticorn.com,free,dofollow,,3,000,krsna,skip: dead
+seowins.org,SEO Wins,web directory,https://seowins.org,paid,dofollow,,1,200,krsna,skip: paid only
+viesearch.com,Viesearch,web directory,https://viesearch.com/submit,paid,,,,200,oiov+krsna,skip: paid only

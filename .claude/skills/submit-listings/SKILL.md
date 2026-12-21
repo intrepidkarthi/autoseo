@@ -14,9 +14,9 @@ The public record of where DailyVox is listed is https://getdailyvox.com/feature
 on 11 Dec 2026, 40 checked live). Before submitting anywhere, search that page for the domain. A
 domain already there is done, whatever the kit says.
 
-The full target list is `.claude/skills/submit-listings/directories.csv`: 759 directories merged from three public
+The full target list is `.claude/skills/submit-listings/directories.csv`: 1,359 directories merged from five public
 lists plus our own picks, with each site's liveness checked. Work rows where `state` is `todo`, in
-file order (open source and awesome lists first, AI-tool directories last). When a submission
+file order (open source and awesome lists first, AI-tool and old web directories last). When a submission
 goes through, change that row's `state` to `submitted`, then `live` once the listing shows.
 Rows marked `skip: paid only` stay skipped unless Karthik approves spending on that one.
 
