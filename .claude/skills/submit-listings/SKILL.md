@@ -10,7 +10,11 @@ writes the copy to `state/kit/submissions.md`. Nothing has ever been submitted, 
 listing needs an account in Karthik's name. This skill is the submitting half. It drives the
 owner's signed-in browser, fills what can be filled, and stops wherever a person has to decide.
 
-The kit is the only list of targets. To add a place, add it to `autoseo/decide/kit.py` with its
+The public record of where DailyVox is listed is https://getdailyvox.com/featured (131 listings
+on 11 Dec 2026, 40 checked live). Before submitting anywhere, search that page for the domain. A
+domain already there is done, whatever the kit says.
+
+The kit is the only list of new targets. To add a place, add it to `autoseo/decide/kit.py` with its
 evidence, never to this file. A target named in a skill outlives the reason it was added.
 
 ## 0. Refresh the kit

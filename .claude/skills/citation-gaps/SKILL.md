@@ -48,7 +48,7 @@ decide which kind it is:
 | An OS vendor's docs (Apple, Google) | The engine wants the platform fact. Make sure the matching DailyVox page states it plainly near the top. |
 | Video | Note it. Video is parked; say so rather than plan one. |
 | Our own page | Keep it. Check the facts on it still match `BRAND`. |
-| Forum or Q&A | Reddit is ruled out. For Quora, note the thread for Karthik to answer himself. |
+| Forum or Q&A (Reddit, Quora) | Note the thread. Karthik answers from the DailyVox account, disclosed as the maker, one reply per thread. Draft it; never post it unapproved. |
 
 Skip domains cited only once.
 
