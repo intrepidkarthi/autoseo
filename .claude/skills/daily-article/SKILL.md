@@ -133,6 +133,19 @@ Direct answer in the first 100 words. Someone who reads only this paragraph has 
 
 750 to 1000 words. Write to `drafts/<slug>.md` in the repo root. It is gitignored scratch, not committed.
 
+Answer engines quote passages, not pages, so write each section to stand on its own:
+
+- Each H2 opens with a sentence or two that answers it. A reader who sees only that passage gets the point.
+- A passage names its subject. "Apple Journal encrypts..." can be quoted; "It encrypts..." cannot.
+- At least one H2 uses the searcher's question word for word.
+- Comparisons with three or more options go in a table. Steps go in a numbered list.
+- Before writing, name what this post adds that the pages ranking for the query don't. A tested
+  setting, a checked limit, or a fact from the source counts. More detail doesn't. If there's
+  nothing, pick another topic.
+- Look at what kind of page ranks for the query: a list, a comparison, or a how-to. Write that kind.
+
+These are habits, not scores. Never add words, keywords or "moreover"s to hit a number.
+
 The voice is Karthik's. It reads like a builder explaining something to a peer. Lead with the claim.
 Sentence lengths vary hard. "Is" beats "serves as". One honest limitation buys more trust than three
 benefits. Have an opinion and mark it as one. Never use: emoji, hashtags, em dashes, "delve",
