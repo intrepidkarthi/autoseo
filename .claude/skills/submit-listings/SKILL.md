@@ -14,24 +14,48 @@ The public record of where DailyVox is listed is https://getdailyvox.com/feature
 on 11 Dec 2026, 40 checked live). Before submitting anywhere, search that page for the domain. A
 domain already there is done, whatever the kit says.
 
-The full target list is `.claude/skills/submit-listings/directories.csv`: 1,359 directories merged from five public
-lists plus our own picks, with each site's liveness checked. Work rows where `state` is `todo`, in
-file order (open source and awesome lists first, AI-tool and old web directories last). When a submission
-goes through, change that row's `state` to `submitted`, then `live` once the listing shows.
-Rows marked `skip: paid only` stay skipped unless Karthik approves spending on that one.
+## The list and the daily batch
 
-Besides the CSV, the kit is the only list of new targets. To add a place, add it to `autoseo/decide/kit.py` with its
-evidence, never to this file. A target named in a skill outlives the reason it was added.
+`directories.csv` in this folder is the whole plan: 1,359 directories merged from five public
+lists plus our own picks, each checked for liveness, sorted for fit and split into daily batches
+of 50 (`batch`, `planned`). The `state` column says what to do with each row:
 
-## 0. Refresh the kit
+| state | Meaning |
+|---|---|
+| `todo` | Submit it in its batch |
+| `submitted` | Form sent; check for the listing after a week |
+| `live` | Listing found; `listing_url` holds it |
+| `rejected` | The directory said no or removed it |
+| `press: pitch` | A publication, not a directory. Goes to outreach, never a form |
+| `channel: post` | A community or our own channel. One disclosed post, drafted for approval |
+| `skip: ...` | Paid only, dead, or not a fit for an app. Leave it |
 
-```bash
-git pull --rebase -q origin main
-rm -f state/autoseo.db && .venv/bin/autoseo restore
-.venv/bin/autoseo kit
-```
+`method` says how the form is reached (`github PR`, `form`, `login:google`, `login:account`,
+`check in browser`), and `flags` notes `captcha`, `badge` (wants our badge on the site) and
+`paid?`. Within a batch, rows are grouped by method so one sign-in covers several.
 
-Read `state/kit/submissions.md`. Work only rows still marked `[ ]`.
+The words and images for every form are in `COPY.md` and `assets/`.
+
+### A day's run
+
+1. `git pull`, then list today's batch: rows where `batch` is the lowest number that still has
+   `todo` rows.
+2. Ask Karthik to sign in to Google (and GitHub, for the PR rows) in Chrome once at the start.
+   The approval for each "Sign in with Google" consent screen still comes per site, but it can be
+   given for the day's list in one message that names the sites.
+3. GitHub PR rows: fork, add one line in the list's own format, open the PR with a short
+   description that says DailyVox is ours. Show the diff and PR text first.
+4. Form rows: open the submit page in a new tab, fill from `COPY.md`, upload from `assets/`,
+   screenshot the filled form, and wait for a yes before Submit.
+5. After each submit, set `state` to `submitted` and `submitted_at` to today. If the page shows
+   the listing URL, put it in `listing_url`.
+6. A form that turns out to be paid, dead, a CAPTCHA wall or wants our badge as the price of a
+   free listing: set `state` to `skip: <reason>` and move on. Don't add a badge to the site
+   without asking; it's an outbound link from every page that shows it.
+7. Commit the CSV at the end of the session: `kit: batch <n>, <k> submitted`. No AI attribution.
+
+A week after each batch, revisit its `submitted` rows. Live ones go to `live` with their URL and
+get added to `/featured` in the site repo; gone ones go to `rejected`.
 
 ## 1. Before each target
 
@@ -74,13 +98,12 @@ them. Never ask anyone to upvote, on any site.
 
 ## 4. Record
 
-After a submission goes through, add a row to `state/kit/submissions-log.csv`
-(`date,target,url,state,note`), where state is `submitted`, `live`, `skipped` or `rejected`.
-Rerun `autoseo kit`, which moves a live listing to done on its own. Commit `state/` with
-`kit: <target> <state>`. No AI attribution in the commit.
+`directories.csv` is the record. Update the row's `state`, `submitted_at` and `listing_url` as
+described in "A day's run", and commit it with `kit: batch <n>, <k> submitted`. No AI attribution
+in the commit.
 
 A week later, open each `submitted` row. If the listing is live, check that the link points to
-getdailyvox.com and note whether it is `nofollow`. Then mark it `live`.
+getdailyvox.com and note whether it is `nofollow` in `link`. Then mark it `live`.
 
 ## 5. Report
 
