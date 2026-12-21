@@ -49,10 +49,15 @@ The words and images for every form are in `COPY.md` and `assets/`.
    screenshot the filled form, and wait for a yes before Submit.
 5. After each submit, set `state` to `submitted` and `submitted_at` to today. If the page shows
    the listing URL, put it in `listing_url`.
-6. A form that turns out to be paid, dead, a CAPTCHA wall or wants our badge as the price of a
-   free listing: set `state` to `skip: <reason>` and move on. Don't add a badge to the site
-   without asking; it's an outbound link from every page that shows it.
-7. Commit the CSV at the end of the session: `kit: batch <n>, <k> submitted`. No AI attribution.
+6. A form that turns out to be paid, dead or a CAPTCHA wall: set `state` to `skip: <reason>`
+   and move on.
+7. Badge-gated boards (decided 21 Dec 2026): submit, then add the board's badge to the badge
+   section of `/featured` only, with `rel="nofollow"` added and the image saved to our own site
+   rather than hotlinked. Never the homepage or footer. Collect the day's badges into one PR on
+   the site repo for Karthik to merge, then verify each badge with its board and set `state` to
+   `badge: verify` until the board confirms. A board that insists on a homepage or followed
+   badge is a skip.
+8. Commit the CSV at the end of the session: `kit: batch <n>, <k> submitted`. No AI attribution.
 
 A week after each batch, revisit its `submitted` rows. Live ones go to `live` with their URL and
 get added to `/featured` in the site repo; gone ones go to `rejected`.
