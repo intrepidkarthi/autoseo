@@ -35,14 +35,18 @@ Apple's on-device frameworks; the App Store privacy label reads "Data Not Collec
 recogniser and requests no internet permission at all. There is a "Digital Twin" that models the
 writer's emotional patterns locally. iPhone has optional iCloud sync between Apple devices; Android
 has no sync, and nothing syncs between iPhone and Android (an encrypted backup file moves a journal
-between phones). There is no web, Mac or Windows app. Android does not have the on-device AI chat,
-health data or photo attachments that iPhone has. Both apps can send journaling reminders. On
-iPhone there is also a Face ID / Touch ID lock, weekly journaling goals, and a suggested mood on
-each entry that the writer can change with one tap.
+between phones). There is no web, Mac or Windows app. Both apps have "Ask your Twin", which
+answers questions from the writer's own entries on the phone. Entries can be typed or spoken on
+both. Both can seal an entry for a month, six months, a year or a picked date (hidden until then,
+not encrypted, with an "Open early" behind a confirmation), keep a one-tap daily mood check-in
+that fills a "Your year" calendar, and show a Privacy check page read from the device. Android
+does not have the health data or photo attachments that iPhone has. Both apps can send journaling
+reminders. On iPhone there is also a Face ID / Touch ID lock, weekly journaling goals, and a
+suggested mood on each entry that the writer can change with one tap.
 
-Never claim: a web or desktop version, sync between iPhone and Android, AI chat, health data or
-photos on Android, any feature not listed above. Never mention pricing beyond "free". Never mention
-acquisition or exit intent."""
+Never claim: a web or desktop version, sync between iPhone and Android, health data or photos on
+Android, encryption of sealed entries, any feature not listed above. Never mention pricing beyond
+"free". Never mention acquisition or exit intent."""
 
 STYLE = """Write like a builder explaining something to a peer, not like marketing copy.
 
