@@ -78,6 +78,12 @@ SAME_AS: tuple[str, ...] = (
     "https://www.youtube.com/@dailyvoxapp",
     "https://www.reddit.com/user/getDailyVox/",
     "https://www.quora.com/profile/DailyVox",
+    # Added 22 Dec 2026. Pinterest returns 200. Behance and Medium return 403 to non-browser
+    # clients, as Quora does, and load in a browser. Dribbble (dribbble.com/dailyvox-app) is left
+    # out on purpose: it is a "limited account" and logged-out visitors get a 404.
+    "https://www.pinterest.com/dailyvoxa/",
+    "https://www.behance.net/dailyvoxapp",
+    "https://medium.com/@dailyvoxapp",
 )
 
 
