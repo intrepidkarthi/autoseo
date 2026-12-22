@@ -210,7 +210,7 @@ date,url,check_name,severity,detail
 2026-12-22,https://getdailyvox.com/faq,image-missing-alt,notice,1 image(s)
 2026-12-22,https://getdailyvox.com/featured,heading-skip,notice,h2 -> h4
 2026-12-22,https://getdailyvox.com/featured,image-missing-alt,notice,133 image(s)
-2026-12-22,https://getdailyvox.com/for-students,description-length,warning,217 chars (want 70-158)
+2026-12-22,https://getdailyvox.com/for-students,description-length,warning,204 chars (want 70-158)
 2026-12-22,https://getdailyvox.com/for-students,heading-skip,notice,h2 -> h4
 2026-12-22,https://getdailyvox.com/for-students,image-missing-alt,notice,1 image(s)
 2026-12-22,https://getdailyvox.com/for-students,link-to-redirect,notice,/blog/best-journal-app-for-anxiety -> /blog/best-offline-journal-app
