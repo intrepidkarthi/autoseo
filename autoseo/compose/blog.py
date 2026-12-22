@@ -28,7 +28,9 @@ log = get_logger(__name__)
 
 MAX_ATTEMPTS = 2
 
-BRAND = """DailyVox is a free, open-source (MIT) voice journaling app for iPhone and Android.
+BRAND = """DailyVox is a free voice journaling app for iPhone and Android. Its app code is MIT licensed on
+GitHub, but the "Twin engine" (name detection and mood scoring) is proprietary and not in the
+public repository, so the public code alone does not build the app.
 Everything runs on the phone — no servers, no accounts, no data collection. On iPhone it uses
 Apple's on-device frameworks; the App Store privacy label reads "Data Not Collected". On Android
 (Google Play, Android 13 or newer, since October 2026) it uses the phone's own on-device speech
@@ -44,7 +46,7 @@ does not have the health data or photo attachments that iPhone has. Both apps ca
 reminders. On iPhone there is also a Face ID / Touch ID lock, weekly journaling goals, and a
 suggested mood on each entry that the writer can change with one tap.
 
-Never claim: a web or desktop version, sync between iPhone and Android, health data or photos on
+Never claim: that the app is fully open source or buildable from public code, a web or desktop version, sync between iPhone and Android, health data or photos on
 Android, encryption of sealed entries, any feature not listed above. Never mention pricing beyond
 "free". Never mention acquisition or exit intent."""
 
