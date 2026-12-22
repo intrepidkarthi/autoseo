@@ -49,13 +49,13 @@ LONG = (
     "turns it into a written entry. Transcription runs on the device, so there is no account and "
     "no server to send anything to. On Android the app does not request internet permission at "
     "all, which anyone can check in the app's permission settings. On iPhone the App Store privacy "
-    "label reads \"Data Not Collected\". The app source is MIT licensed on GitHub.\n\n"
+    "label reads \"Data Not Collected\". The app code is MIT licensed on GitHub; the Twin engine is closed.\n\n"
     "What it does not do: there is no web or desktop app, and nothing syncs between iPhone and "
     "Android. An encrypted backup file moves a journal from one phone to the other."
 )
 CATEGORIES = ("Journaling", "Productivity", "Privacy")
 TAGS = ("voice journal", "audio diary", "speech to text", "on-device", "offline", "privacy",
-        "open source", "no account")
+        "no account")
 ALTERNATIVE_TO = ("Day One", "Apple Journal", "Rosebud", "Daylio", "Journey", "Diarium",
                   "AudioPen")
 
@@ -69,12 +69,12 @@ HN_BODY = (
     "Settings, Apps, DailyVox, Permissions. There is no account and no backend.\n\n"
     "The trade-off is real: no web app, and no sync between iPhone and Android. An encrypted "
     "backup file is how a journal moves between phones.\n\n"
-    f"The app source is MIT licensed: https://github.com/{REPO}\n\n"
+    f"The app code is MIT licensed (the Twin engine is closed): https://github.com/{REPO}\n\n"
     "I'd like to hear where on-device transcription falls short for you."
 )
 
-REPO_DESCRIPTION = ("Free open-source voice journal for iPhone and Android. Transcribes on the "
-                    "device: no account, no server. MIT licensed.")
+REPO_DESCRIPTION = ("Free voice journal for iPhone and Android. Transcribes on the "
+                    "device: no account, no server. App code MIT licensed; the Twin engine is closed.")
 # The topics a searcher would browse: github.com/topics/journaling alone was cited 43 times.
 REPO_TOPICS = ("journaling", "diary", "voice-journal", "privacy", "on-device-ai", "android", "ios")
 # GitHub allows 20 topics. When there is no room, these go first: implementation detail nobody

@@ -78,7 +78,7 @@ def write(topic: str, search_terms: str = "journal writing calm morning",
             return VideoScript(
                 topic=topic, script=script,
                 title=f"{title} #Shorts",
-                description=(f"{script[:280]}\n\nDailyVox is a free, open-source voice journal for "
+                description=(f"{script[:280]}\n\nDailyVox is a free voice journal for "
                              f"iPhone. Everything runs on-device.\nhttps://getdailyvox.com\n\n"
                              f"#Shorts #journaling #privacy"),
                 search_terms=search_terms,
