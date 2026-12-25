@@ -119,6 +119,7 @@ date,url,check_name,severity,detail
 2026-12-25,https://getdailyvox.com/blog/journal-app-privacy-comparison,image-missing-alt,notice,1 image(s)
 2026-12-25,https://getdailyvox.com/blog/journal-app-privacy-labels-explained,description-length,warning,170 chars (want 70-158)
 2026-12-25,https://getdailyvox.com/blog/journal-app-privacy-labels-explained,image-missing-alt,notice,1 image(s)
+2026-12-25,https://getdailyvox.com/blog/journal-app-with-reminders,description-length,warning,162 chars (want 70-158)
 2026-12-25,https://getdailyvox.com/blog/journal-every-day-90-days,description-length,warning,160 chars (want 70-158)
 2026-12-25,https://getdailyvox.com/blog/journal-every-day-90-days,image-missing-alt,notice,1 image(s)
 2026-12-25,https://getdailyvox.com/blog/journaling-app-that-calls-you,title-length,warning,64 chars (want 10-62)
