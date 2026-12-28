@@ -1681,7 +1681,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 13,2027-01-03,skip: site shows notice that StartupLibrary has permanently closed,startuplibrary.net,StartupLibrary,launch board,,,https://startuplibrary.net/submit,free,unknown,31,,200,toast,,
 18,2027-01-08,skip: submissions paused (paid-only and closed),freeaitool.ai,Free AI Tool,AI tools,,,null,free,no-rel-observed,30,,200,toast,,
 18,2027-01-08,owner: captcha (pre-screen),pikkai.com,Pikkai,AI tools,,,null,free,no-rel-observed,29,,200,toast,,
-13,2027-01-03,todo,launchandloop.com,LaunchandLoop,launch board,,,https://launchandloop.com/dashboard/submit,free,unknown,27,,200,toast,,
+13,2027-01-03,skip: publishing requires dofollow badge on our site or an X post soliciting likes/comments (or paid Premium),launchandloop.com,LaunchandLoop,launch board,,,https://launchandloop.com/dashboard/submit,free,unknown,27,,200,toast,,
 15,2027-01-05,skip: a verified IndieFame badge on our site is required before submitting for approval,indiefa.me,IndieFame,software directory,,,https://indiefa.me/dashboard/products/new,free,unknown,26,,200,toast,,
 18,2027-01-08,skip: unreachable/timeout/500 or no submit URL; effectively dead,nextaitool.com,Next AI Tool,AI tools,,,null,free,nofollow,26,,200,toast,,
 ,,skip: dead,launchgp.io,LaunchGP,launch board,,,null,free,no-rel-observed,25,,000,toast,,
