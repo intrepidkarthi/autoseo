@@ -92,7 +92,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 2,2026-12-23,skip: free plan publishes only after badge verification (SubmitSaaS network); paid $5/$10 otherwise,acidtools.com,,launch board,login:google,,https://acidtools.com/submit,free,unknown,,yes,200,linkdr+corey+krsna,,
 2,2026-12-23,skip: SubmitSaaS template,aitechviral.com,,launch board,login:google,,https://aitechviral.com/submit,free,nofollow,,,200,linkdr+krsna,,
 2,2026-12-23,skip: SubmitSaaS template,appalist.com,,launch board,login:google,,https://appalist.com/get-started,free,mixed,,,200,linkdr+krsna,,
-2,2026-12-23,"owner: BetaPage now redirects to PitchWall (free launch, 30-day wait, dofollow); Google sign-in hit a 'Verify it's yo",betapage.co,BetaPage,startup directory,login:google,badge,https://betapage.co,free,nofollow,53,,200,krsna+toast,,
+2,2026-12-23,submitted,betapage.co,BetaPage,startup directory,login:google,badge,https://betapage.co,free,nofollow,53,,200,krsna+toast,2026-12-28,https://pitchwall.co/product/dailyvox
 2,2026-12-23,owner: captcha (pre-screen),nextbigproduct.com,Next Big Product,launch board,login:google,badge,https://nextbigproduct.com/list-fast,free,,35,,200,oiov+krsna+toast,,
 2,2026-12-23,"skip: ad-heavy guest-article farm (manufacturing DPR reports, SEO posts), not a real product directory; low quality",promoteproject.com,promoteproject,launch board,login:google,"paid?,badge",https://promoteproject.com,free,unknown,51,,200,linkdr+oiov+corey+krsna,,
 2,2026-12-23,submitted,superlaunch.io,Super Launch,startup directory,login:google,badge,https://superlaunch.io,free,nofollow,12,,200,krsna,2026-12-25,
@@ -270,7 +270,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 6,2026-12-27,"skip: Paid subscription UX flows library, no listing submission",pageflows.com,,design gallery,form,badge,https://pageflows.com,free,unknown,,,200,linkdr,,
 6,2026-12-27,submitted,seesaw.website,,design gallery,form,badge,https://tally.so/r/wd90Pd,free,unknown,,,200,linkdr,2026-12-25,
 6,2026-12-27,owner: minimalist web-design gallery; form needs a 30+ word critique of the site's design (not in COPY.md) and an ema,siiimple.com,,design gallery,form,captcha,https://siiimple.com/submit,free,unknown,,,200,linkdr,,
-6,2026-12-27,"owner: free curated web-design showcase; needs member sign-in (email link or Google, Google currently wants a passkey",siteinspire.com,,design gallery,form,paid?,https://siteinspire.com/about,free,unknown,,,429,linkdr+krsna+toast,,
+6,2026-12-27,submitted,siteinspire.com,,design gallery,form,paid?,https://siteinspire.com/about,free,unknown,,,429,linkdr+krsna+toast,2026-12-28,https://www.siteinspire.com/account/submissions
 6,2026-12-27,owner: captcha (pre-screen),toplistly.com,Toplistly,software directory,form,"captcha,badge",https://toplistly.com,free,nofollow,7,,200,krsna,,
 6,2026-12-27,skip: free submissions temporarily paused (only paid $10/$99 open),websurl.com,WebsURL,directory,form,,https://www.websurl.com/submit,free,,15,,200,oiov,,
 6,2026-12-27,skip: domain parked/for sale,apprater.com,AppRater,software directory,check in browser,,https://apprater.com,free,nofollow,18,,200,krsna,,
