@@ -1947,7 +1947,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 21,2026-12-28,owner: sent but unconfirmed,mobilelaby.com,モバイルラボ (Mobile Laby),smartphone/app blog (Japan),form,,https://mobilelaby.com/contact.html,,,,,,discovery 2026-12-28,,
 21,2026-12-28,submitted,taisy0.com,気になる、記になる… (taisy0),Apple news (Japan),form,,https://taisy0.com/contact,,,,,,discovery 2026-12-28,2026-12-28,
 21,2026-12-28,submitted,moshbox.jp,MoshBox,Apple/gadget blog (Japan),form,,https://moshbox.jp/page-4214,,,,,,discovery 2026-12-28,2026-12-28,
-21,2026-12-28,todo,enjoypclife.net,Enjoy PC Life,gadget/app blog (Japan),form,,https://enjoypclife.net/2011/09/01/contact/,,,,,,discovery 2026-12-28,,
+21,2026-12-28,"owner: CF7 form (explicitly accepts レビュー依頼) hangs on submitting, no confirmation after two attempts; retry manually",enjoypclife.net,Enjoy PC Life,gadget/app blog (Japan),form,,https://enjoypclife.net/2011/09/01/contact/,,,,,,discovery 2026-12-28,,
 21,2026-12-28,owner: news-tip form needs reCAPTCHA (등록방지) and a phone number; owner can submit in Korean,bloter.net,Bloter (블로터),tech news (Korea),form,,https://www.bloter.net/com/jb.html,,,,,,discovery 2026-12-28,,
 21,2026-12-28,owner: news-tip form requires phone number and reCAPTCHA,techm.kr,TechM (테크M),tech news (Korea),form,,https://www.techm.kr/com/jb.html,,,,,,discovery 2026-12-28,,
 21,2026-12-28,todo,platum.kr,Platum (플래텀),startup media (Korea),form,,https://platum.kr/press_release,,,,,,discovery 2026-12-28,,
