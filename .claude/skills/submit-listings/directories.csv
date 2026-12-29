@@ -1741,12 +1741,12 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,submitted,nextrankhq.com,NextRankHQ App Directory,app directory,account,,https://nextrankhq.com/submit-app,,,,,,discovery 2026-12-25,2026-12-28,https://nextrankhq.com/apps/dailyvox
 19,2026-12-25,owner: needs 600+ word write-up and phone number,appedus.com,Appedus,app review site,form,,https://appedus.com/submit-app-for-review/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,"owner: Galaxy Store publishing — needs Samsung seller registration (Samsung account, DOB/seller details) and APK/AAB ",seller.samsungapps.com,Samsung Galaxy Store,alternative Android app store,account,,https://seller.samsungapps.com/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,todo,developer.huawei.com,Huawei AppGallery,alternative Android app store,account,,https://developer.huawei.com/consumer/en/agconnect/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,todo,developer.amazon.com,Amazon Appstore,alternative Android app store,account,,https://developer.amazon.com/apps-and-games,,,,,,discovery 2026-12-25,,
+19,2026-12-25,owner: password signup,developer.huawei.com,Huawei AppGallery,alternative Android app store,account,,https://developer.huawei.com/consumer/en/agconnect/,,,,,,discovery 2026-12-25,,
+19,2026-12-25,"skip: Amazon Appstore now targets Fire devices (Fire TV/Fire OS, Android-based but below Android 13); DailyVox is minSdk",developer.amazon.com,Amazon Appstore,alternative Android app store,account,,https://developer.amazon.com/apps-and-games,,,,,,discovery 2026-12-25,,
 19,2026-12-25,owner: Aptoide/Catappult publishing — developer account (Join Now) then APK upload and store release; not a directory,connect.aptoide.com,Aptoide (Catappult),alternative Android app store,account,,https://catappult.io/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,"owner: Xiaomi GetApps publishing — needs Xiaomi Account + developer registration, then APK upload and version review",global.developer.mi.com,Xiaomi GetApps,alternative Android app store,account,,https://global.developer.mi.com/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,todo,developer.phonepeappstore.com,Indus Appstore,alternative Android app store (India),account,,https://developer.phonepeappstore.com/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,todo,developer.apkpure.com,APKPure Developer Console,Android app catalog,account,,https://developer.apkpure.com/,,,,,,discovery 2026-12-25,,
+19,2026-12-25,owner: password signup,developer.phonepeappstore.com,Indus Appstore,alternative Android app store (India),account,,https://developer.phonepeappstore.com/,,,,,,discovery 2026-12-25,,
+19,2026-12-25,owner: visible Cloudflare 'Verify you are human' challenge on apkpure.com/login; also a store listing means distribut,developer.apkpure.com,APKPure Developer Console,Android app catalog,account,,https://developer.apkpure.com/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,getindieapps.com,Get Indie Apps,indie iOS/Android app directory,form,,https://getindieapps.com/submit,,,,,,discovery 2026-12-25,2026-12-25,https://getindieapps.com/app/dailyvox-voice-journal-diary
 19,2026-12-25,submitted,offline.directory,Offline Directory,offline-ready apps catalogue,form,,https://offline.directory/submit,,,,,,discovery 2026-12-25,2026-12-25,
 19,2026-12-25,skip: form broken,appcomrade.com,App Comrade,app review site,form,,https://appcomrade.com/submit-app,,,,,,discovery 2026-12-25,,
@@ -1755,7 +1755,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,submitted,firfun.com,firfun,indie apps/games directory,form,,https://firfun.com/submit,,,,,,discovery 2026-12-25,2026-12-25,
 19,2026-12-25,owner: password signup,accessibleandroid.com,Accessible Android,accessibility app directory (Android),account,,https://accessibleandroid.com/submit-content/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,skip: site unreachable,reports.exodus-privacy.eu.org,Exodus Privacy report,Android privacy audit listing,form,,https://reports.exodus-privacy.eu.org/en/analysis/submit/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,todo,edit.tosdr.org,ToS;DR,privacy policy rating,account,,https://edit.tosdr.org/services/new,,,,,,discovery 2026-12-25,,
+19,2026-12-25,owner: password signup,edit.tosdr.org,ToS;DR,privacy policy rating,account,,https://edit.tosdr.org/services/new,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,mindscout.net,MindScout,self-care/journaling app directory,account,,https://mindscout.net/submit-project,,,,,,discovery 2026-12-25,2026-12-28,https://mindscout.net/submit-project/submitted?id=236
 19,2026-12-25,todo,heypsych.com,HeyPsych,mental health tools directory,email,,https://heypsych.com/tools/list-your-tool,,,,,,discovery 2026-12-25,,
 19,2026-12-25,"skip: unconfirmed, page crashed after submit",finderslist.com,FindersList,curated tools directory (has mental health apps list),form,,https://www.finderslist.com/submit,,,,,,discovery 2026-12-25,,
@@ -1851,7 +1851,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 20,2026-12-28,owner: account account needed,appsapk.com,AppsApk,Android app catalog (APK download site),account,,https://developers.appsapk.com/#submit,,,,,,discovery 2026-12-27,,
 20,2026-12-28,submitted,worthatap.com,Worth a Tap,"indie app directory (has privacy, local and offline collections)",form,,https://worthatap.com/submit,,,,,,discovery 2026-12-27,2026-12-28,https://worthatap.com/dashboard/7a0d0f9b-7ad5-41fc-ae34-f26d9d99353c
 20,2026-12-28,submitted,appcharts.app,AppCharts,iOS/Android/Mac app directory with community rankings,login:google,,https://appcharts.app/submit.html,,,,,,discovery 2026-12-27,2026-12-28,
-20,2026-12-28,todo,dealmyapp.com,DealMyApp,indie app showcase + marketplace,login:google,,https://dealmyapp.com/register,,,,,,discovery 2026-12-27,,
+20,2026-12-28,submitted,dealmyapp.com,DealMyApp,indie app showcase + marketplace,login:google,,https://dealmyapp.com/register,,,,,,discovery 2026-12-27,2026-12-28,https://dealmyapp.com/dashboard/listings/2672
 20,2026-12-28,submitted,androidnewswire.com,AndroidNewswire,Android app launch listings (press-style),form,,https://androidnewswire.com/app-launch-service,,,,,,discovery 2026-12-27,2026-12-28,
 20,2026-12-28,owner: account account needed,forum.earlybird.club,"Android Forums (Early Bird Club, ex androidforums.com)","Android app forum, dev announcement threads",account,,https://forum.earlybird.club/forums/apps-games.4/,,,,,,discovery 2026-12-27,,
 20,2026-12-28,owner: account account needed,forums.macrumors.com,MacRumors Forums (iOS Apps forum),"iOS app forum, dev promotion threads allowed",account,,https://forums.macrumors.com/forums/ios-apps.135/,,,,,,discovery 2026-12-27,,
@@ -1880,7 +1880,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 20,2026-12-28,owner: account account needed,zapstore.dev,Zapstore,"Android app store (Nostr-based, privacy-focused)",account,,https://zapstore.dev/help/publish,,,,,,discovery 2026-12-27,,
 20,2026-12-28,owner: account account needed,itch.io,"itch.io (Tools, Android)",indie app/game marketplace,account,,https://itch.io/game/new,,,,,,discovery 2026-12-27,,
 20,2026-12-28,submitted,igeeksblog.com,iGeeksBlog,Apple news and app review blog (India-run),form,,https://www.igeeksblog.com/contact/,,,,,,discovery 2026-12-27,2026-12-28,
-20,2026-12-28,todo,iphoneincanada.ca,iPhone in Canada,Apple news blog (Canada),form,,https://www.iphoneincanada.ca/contact/,,,,,,discovery 2026-12-27,,
+20,2026-12-28,owner: contact-form pitch,iphoneincanada.ca,iPhone in Canada,Apple news blog (Canada),form,,https://www.iphoneincanada.ca/contact/,,,,,,discovery 2026-12-27,,
 20,2026-12-28,owner: account account needed,sspai.com,少数派 sspai Matrix,app review media + community (China),account,,https://sspai.com/matrix,,,,,,discovery 2026-12-27,,
 20,2026-12-28,submitted,ifanr.com,爱范儿 ifanr (AppSo),app/tech media (China),form,,https://www.ifanr.com/about/contribute/,,,,,,discovery 2026-12-27,2026-12-28,
 20,2026-12-28,submitted,github.com/onmaynec/awesome-local-first,Awesome Local-First (Onmaynec),awesome list (local-first / offline-first software),github PR,,https://github.com/Onmaynec/awesome-local-first,,,,,,discovery 2026-12-27,2026-12-28,https://github.com/Onmaynec/awesome-local-first/pull/38
