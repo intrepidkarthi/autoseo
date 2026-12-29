@@ -1808,7 +1808,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,todo,9to5mac.com,9to5Mac Indie App Spotlight,weekly indie iOS app feature (editorial),email,,mailto:michaelb@9to5mac.com,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,github.com/mylofi/lofi.so,lofi.so (Local-first Software directory),local-first software directory ('Apps to try'),github PR,,https://github.com/mylofi/lofi.so,,,,,,discovery 2026-12-25,2026-12-25,https://github.com/mylofi/lofi.so/pull/175
 19,2026-12-25,owner: password signup,openmakers.io,Open Makers,build-in-public maker community with product pages,account,,https://openmakers.io/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,"owner: passwordless email-code sign-in only (no Google) — owner signs in with hello@getdailyvox.com, then /submit",actuallygoodtools.com,Actually Good Tools,curated tool directory,account,,https://actuallygoodtools.com/submit,,,,,,discovery 2026-12-25,,
+19,2026-12-25,submitted,actuallygoodtools.com,Actually Good Tools,curated tool directory,account,,https://actuallygoodtools.com/submit,,,,,,discovery 2026-12-25,2026-12-28,
 19,2026-12-25,todo,projecthunt.me,Projecthunt,product directory (human-edited),email,,mailto:info@projecthunt.me,,,,,,discovery 2026-12-25,,
 20,2026-12-28,"skip: submit form missing (page text only, no form rendered) and site dormant — latest review May 2014",appsafari.com,AppSafari,iOS app review directory,form,,https://appsafari.com/submit/,,,,,,discovery 2026-12-27,,
 20,2026-12-28,submitted,vucense.com,Vucense Privacy Tools Directory,privacy tools directory,form,,https://vucense.com/tools/apply/,,,,,,discovery 2026-12-27,2026-12-28,
