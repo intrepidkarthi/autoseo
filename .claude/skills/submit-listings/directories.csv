@@ -482,7 +482,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 10,2026-12-31,listed,openupvote.com,OpenUpvote,web directory,check in browser,,https://openupvote.com,free,dofollow,6,,200,krsna+toast,,
 10,2026-12-31,listed,pavelaunch.com,PaveLaunch,web directory,check in browser,badge,https://www.pavelaunch.com,free,dofollow,33,,200,krsna+toast,,
 10,2026-12-31,"skip: maker tech-stack 'link in bio' profiles, not a product directory",ramen.tools,Ramen.Tools,web directory,check in browser,badge,https://ramen.tools,free,dofollow,46,,200,krsna+toast,,
-10,2026-12-31,"owner: free listing; signed in with Google as dailyvoxapp, filled the 3-step form and clicked Submit Register, but no",scoutforge.net,Scout Forge,web directory,check in browser,badge,https://scoutforge.net,free,dofollow,49,,200,krsna+toast,,
+10,2026-12-31,live,scoutforge.net,Scout Forge,web directory,check in browser,badge,https://scoutforge.net,free,dofollow,49,,200,krsna+toast,2026-12-25,https://scoutforge.net/apps/dailyvox
 10,2026-12-31,owner: free form step 2 requires a phone number (with country code); no phone in COPY.md. Owner must finish at startu,startupdope.com,Startup Dope,web directory,check in browser,badge,https://startupdope.com/submit-news,free,dofollow,29,,200,krsna,,
 10,2026-12-31,"skip: founder resources site, no product directory submission",startupproject.org,The Startup Project,web directory,check in browser,,https://www.startupproject.org,free,dofollow,26,,200,krsna+toast,,
 10,2026-12-31,"skip: City startup lists, no submission form found",startups-list.com,Startups List,web directory,check in browser,,https://www.startups-list.com,free,dofollow,41,,200,krsna,,
