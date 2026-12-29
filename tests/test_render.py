@@ -72,3 +72,70 @@ def test_the_rendered_page_carries_the_social_card(rendered):
     assert 'property="og:image"' in html
     assert 'content="summary_large_image"' in html
     assert "max-image-preview:large" in html
+
+
+def _ld_article(html: str) -> dict:
+    import json
+    import re
+    for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+        data = json.loads(raw)
+        if isinstance(data, dict) and data.get("@type") in ("Article", "BlogPosting"):
+            return data
+    raise AssertionError("no Article JSON-LD")
+
+
+def test_a_first_publish_is_dated_today(rendered):
+    today = dt.date.today().isoformat()
+    html = rendered[f"website/public/blog/{FILED_SLUG}.html"]
+    art = _ld_article(html)
+    assert art["datePublished"] == today and art["dateModified"] == today
+    assert f'<meta property="article:published_time" content="{today}">' in html
+    assert f'<meta property="article:modified_time" content="{today}">' in html
+
+
+def test_a_frontmatter_date_is_the_publish_date(site_stub, monkeypatch):
+    monkeypatch.setattr(blog, "fetch_articles", dict)
+    md = BAD_SLUG_MARKDOWN.replace("voice: karthik\n", 'voice: karthik\ndate: "2026-11-02"\n')
+    html = blog.render({FILED_SLUG: md}, day=dt.date(2026, 12, 29))[f"website/public/blog/{FILED_SLUG}.html"]
+    art = _ld_article(html)
+    assert (art["datePublished"], art["dateModified"]) == ("2026-11-02", "2026-12-29")
+
+
+def test_a_re_render_keeps_the_live_publish_date(site_stub, monkeypatch):
+    monkeypatch.setattr(blog, "fetch_articles", dict)
+    site_stub[f"website/public/blog/{FILED_SLUG}.html"] = (
+        '<meta property="og:type" content="article">'
+        '<meta property="article:published_time" content="2026-09-14">')
+    html = blog.render({FILED_SLUG: BAD_SLUG_MARKDOWN}, day=dt.date(2026, 12, 29))[
+        f"website/public/blog/{FILED_SLUG}.html"]
+    art = _ld_article(html)
+    assert (art["datePublished"], art["dateModified"]) == ("2026-09-14", "2026-12-29")
+
+
+def test_the_stamp_matches_the_site_script_byte_for_byte():
+    """website/stamp_dates.py re-run over a page autoseo stamped must change nothing."""
+    import importlib.util
+    import pathlib
+    import tempfile
+
+    from autoseo.publish import dates
+
+    script = pathlib.Path("/Users/karthikeyanng/CascadeProjects/voicetotext/website/stamp_dates.py")
+    if not script.exists():
+        pytest.skip("site repo not checked out")
+    spec = importlib.util.spec_from_file_location("stamp_dates", script)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    raw = ('<meta property="og:type" content="article"><meta property="og:title" content="x">\n'
+           '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", '
+           '"headline": "Caf\\u00e9 notes"}</script>\n'
+           '<script type="application/ld+json">{"@type": "BreadcrumbList"}</script>')
+    with tempfile.TemporaryDirectory() as tmp:
+        public = pathlib.Path(tmp)
+        (public / "blog").mkdir()
+        (public / "blog" / "p.html").write_text(raw, encoding="utf-8")
+        mod.PUBLIC = public
+        mod.stamp_article("p", "2026-11-02", "2026-12-29")
+        theirs = (public / "blog" / "p.html").read_text(encoding="utf-8")
+    assert dates.stamp(raw, "2026-11-02", "2026-12-29") == theirs
+    assert dates.stamp(theirs, "2026-11-02", "2026-12-29") == theirs
