@@ -52,8 +52,9 @@ DailyVox is a free voice journal for iPhone, iPad and Android. Talk for a minute
 DailyVox is a free voice journal for iPhone, iPad and Android. You talk, and the phone writes the entry down. Transcription runs on the device, so there is no account, no server and nothing to sync unless you turn on iCloud. On Android the app requests no internet permission at all. You can seal an entry for a month, a year or a date you pick, keep one mood a day in a year calendar, and ask questions of your own journal. The app code is on GitHub.
 
 **What it does not do** (for review sites with a cons field)
-No web or desktop app. Nothing syncs between iPhone and Android. Android has fewer features than
-iPhone: no on-device AI questions, health data or photo attachments.
+No web or desktop app. Nothing syncs between iPhone and Android, and Android has no sync at all.
+Android reads no health data, and its Ask your Twin quotes your entries rather than writing an
+answer. No photo attachments on either platform.
 
 ## Images (in `assets/`)
 
