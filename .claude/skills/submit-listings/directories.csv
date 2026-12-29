@@ -2643,3 +2643,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 25,2026-12-31,todo,appclimb.co,AppClimb,app directory,login,,https://appclimb.co/submit,free,,,no,200,discovery overnight,,
 25,2026-12-31,todo,buyorfry.app,Buy or Fry,indie app launch board,login,,https://buyorfry.app/signin?next=/dashboard/products/new,free,,,no,200,discovery overnight,,
 25,2026-12-31,todo,appkdrop.com,AppkDrop,app/game launch,login,,https://appkdrop.com/en,free,,,no,200,discovery overnight,,
+25,2026-12-31,submitted,intelligenttools.co,,,,,,,,,,,blocked-candidates overnight,2026-12-31,
+25,2026-12-31,submitted,zivvi.app,,,,,,,,,,,blocked-candidates overnight,2026-12-31,
+25,2026-12-31,submitted,thejoai.com,,,,,,,,,,,blocked-candidates overnight,2026-12-31,
+25,2026-12-31,submitted,aipicks.jp,,,,,,,,,,,blocked-candidates overnight,2026-12-31,
