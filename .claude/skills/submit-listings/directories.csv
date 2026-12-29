@@ -1651,7 +1651,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 14,2027-01-04,"skip: free listing requires picking one of badge, 'a free article we write', or $49",gappsy.com,Gappsy,software directory,,,null,free,nofollow,44,,200,toast,,
 17,2027-01-07,skip: free community queue requires backlink badge; no-badge option is paid $29.70,aitrustlist.com,AITrustList,AI tools,,,https://aitrustlist.com/submit,free,unknown,43,,200,toast,,
 12,2027-01-02,owner: captcha (pre-screen),launchscaler.com,LaunchScaler,launch board,,,null,free,no-rel-observed,43,,200,toast,,
-12,2027-01-02,owner: Google sign-in opens a popup window outside the agent tab (other option is email link); sign in by hand at pro,productperch.com,ProductPerch,launch board,,,https://productperch.com/submit/,free,unknown,43,,200,toast,,
+12,2027-01-02,submitted,productperch.com,ProductPerch,launch board,,,https://productperch.com/submit/,free,unknown,43,,200,toast,2026-12-28,https://productperch.com/products/dailyvox/
 17,2027-01-07,skip: paid-only ($19.99 one-time),publicprompts.art,Public Prompts,AI tools,,,null,free,nofollow,43,,200,toast,,
 17,2027-01-07,submitted,utilo.io,utilo,AI tools,,,https://utilo.io/submit,free,unknown,43,,200,toast,2026-12-25,https://utilo.io/account/dashboard
 12,2027-01-02,listed,debutpin.com,DebutPin,launch board,,,https://debutpin.com/submit,free,unknown,41,,200,toast,,
@@ -1800,7 +1800,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,owner: form submits via mailto (sends an email from owner mail client),saasplace.io,saasplace.io,software directory,form,,https://saasplace.io/submit/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,startupalternatives.com,Startup Alternatives,alternatives directory (small tools vs big names),account,,https://startupalternatives.com/submit,,,,,,discovery 2026-12-25,2026-12-28,
 19,2026-12-25,owner: requires country (not in COPY.md),joinly.xyz,Joinly,startup/product directory,form,,https://joinly.xyz/submit-startup,,,,,,discovery 2026-12-25,,
-19,2026-12-25,"owner: email magic-link login only (no Google) behind Cloudflare Turnstile — owner signs up at disquiet.io/login, the",disquiet.io,Disquiet,Korean maker community (product listings),account,,https://disquiet.io/products,,,,,,discovery 2026-12-25,,
+19,2026-12-25,submitted,disquiet.io,Disquiet,Korean maker community (product listings),account,,https://disquiet.io/products,,,,,,discovery 2026-12-25,2026-12-28,https://disquiet.io/products/dailyvox
 19,2026-12-25,owner: password signup,apprecs.com,AppRecs,iOS/Android app search & recommendations,account,,https://apprecs.com/submit,,,,,,discovery 2026-12-25,,
 19,2026-12-25,owner: password signup,startup.info,Startup.info,startup/company directory + magazine,account,,https://startup.info/add-listing/companies/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,skip: suggest page gone,screensdesign.com,ScreensDesign,iOS app design library,form,,https://screensdesign.com/suggest-app/,,,,,,discovery 2026-12-25,,
@@ -1867,7 +1867,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 20,2026-12-28,owner: account account needed,news.hada.io,GeekNews Show GN,tech community launch board (Korea),account,,https://news.hada.io/show,,,,,,discovery 2026-12-27,,
 20,2026-12-28,owner: Google sign-in fails on the site side twice (server_error: failed to sign in with vendor). Owner can try Conti,stampedios.com,Stamped iOS,iPhone/iPad app discovery directory (community rated),login:google,,https://stampedios.com/submit,,,,,,discovery 2026-12-27,,
 20,2026-12-28,todo,lofi.so,Local-First Software directory (Apps),local-first / on-device apps directory,github PR,,https://github.com/mylofi/lofi.so/blob/main/src/lib/data/content.json,,,,,,discovery 2026-12-27,,
-20,2026-12-28,owner: answer the required 'Use of AI' question (is the app vibe coded? generative art assets?) then submit,tapsmart.com,TapSmart Indie Apps Showcase,"iPhone/iPad app site, monthly indie app showcase",form,,https://forms.gle/tmaj68CVjYQt68tp8,,,,,,discovery 2026-12-27,,
+20,2026-12-28,submitted,tapsmart.com,TapSmart Indie Apps Showcase,"iPhone/iPad app site, monthly indie app showcase",form,,https://forms.gle/tmaj68CVjYQt68tp8,,,,,,discovery 2026-12-27,2026-12-28,
 20,2026-12-28,owner: page is behind a Webedia pay-or-accept cookie wall (pay 2 EUR or accept advertising cookies); decide whether t,genbeta.com,Genbeta,software/app news (ES),form,,https://www.genbeta.com/contacto,,,,,,discovery 2026-12-27,,
 20,2026-12-28,press: pitch,showmetech.com.br,Showmetech,tech/app news (BR),email,,pautas@showmetech.com.br,,,,,,discovery 2026-12-27,,
 20,2026-12-28,press: pitch,hipertextual.com,Hipertextual,tech news (ES/LatAm),email,,prensa@hipertextual.com,,,,,,discovery 2026-12-27,,
@@ -1972,7 +1972,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 21,2026-12-28,submitted,iphonefaq.org,iPhoneFAQ,iPhone tips/apps,form,,https://www.iphonefaq.org/contact,,,,,,discovery 2026-12-28,2026-12-28,
 21,2026-12-28,owner: contact-form pitch,gizchina.com,Gizchina,Android/Chinese OEM news,form,,https://www.gizchina.com/contact-us,,,,,,discovery 2026-12-28,,
 22,2026-12-29,owner: Google sign-in opens a popup the agent cannot reach; sign in with dailyvoxapp@gmail.com then submit at /submit,launchmori.com,LaunchMori,launch platform,login:google,,https://launchmori.com/submit,,,,,,discovery 2026-12-29,,
-22,2026-12-29,owner: form requires Country (no Remote option; not in COPY.md),ystartups.com,YStartUps,launch platform,login:google,,https://ystartups.com/submit,,,,,,discovery 2026-12-29,,
+22,2026-12-29,submitted,ystartups.com,YStartUps,launch platform,login:google,,https://ystartups.com/submit,,,,,,discovery 2026-12-29,2026-12-28,https://ystartups.com/products/dailyvox
 22,2026-12-29,submitted,techtools.cz,TechTools Launchpad,software directory,form,,https://techtools.cz/tools/launchpad/,,,,,,discovery 2026-12-29,2026-12-28,https://techtools.cz/tools/launchpad/?tool=32299
 22,2026-12-29,"skip: marketing-tools-only directory, 14-month free waitlist; Airtable form needs 100-500 word description, company name",marketertools.co,Marketer Tools,software directory,form,,https://www.marketertools.co/add-listing.html,,,,,,discovery 2026-12-29,,
 22,2026-12-29,owner: email,toolscout.app,ToolScout,software reviews,email,,https://toolscout.app/submit/,,,,,,discovery 2026-12-29,,
