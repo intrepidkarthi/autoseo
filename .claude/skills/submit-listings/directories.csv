@@ -2742,15 +2742,15 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 26,2026-12-31,skip: no free launch type on submit form (only Premium $9.9 / Premium Plus $12.9),linksalad.me,LinkSalad,launch platform,login,,https://linksalad.me/projects/submit,free,,,no,200,discovery overnight 2,,
 26,2026-12-31,submitted,pitchground.com,PitchGround,product discovery,login,,https://pitchground.com/submit,free,,,no,200,discovery overnight 2,2026-12-28,https://pitchground.com/dailyvox-app/dailyvox
 26,2026-12-31,submitted,iahunt.com,IA Hunt,AI directory,form,,https://www.iahunt.com/en/submit,free,,,no,200,discovery overnight 2,2026-12-28,
-26,2026-12-31,todo,aifinderz.com,AI Finderz,AI directory,form,,https://aifinderz.com/submit-ai-tool/,free,,,no,200,discovery overnight 2,,
+26,2026-12-31,submitted,aifinderz.com,AI Finderz,AI directory,form,,https://aifinderz.com/submit-ai-tool/,free,,,no,200,discovery overnight 2,2026-12-28,
 26,2026-12-31,"skip: free launch requires adding ShipX badge or upvoting 10 products; also requires ""which AI agent built it""; paid $5 ",shipx.live,ShipX,launch platform,login,,https://shipx.live/launch,free,,,no,200,discovery overnight 2,,
 26,2026-12-31,owner: image CAPTCHA (验证码) required on free URL-only submit form cxgn.cn/submit; site auto-generates listing text wit,cxgn.cn,AI创作导航 (CXGN),AI directory (CN),form,,https://www.cxgn.cn/submit,free,,,no,200,discovery overnight 2,,
-26,2026-12-31,todo,ai-explorer.io,AI Explorer,AI directory (FR),login,,https://ai-explorer.io/contact,free,,,no,200,discovery overnight 2,,
+26,2026-12-31,submitted,ai-explorer.io,AI Explorer,AI directory (FR),login,,https://ai-explorer.io/contact,free,,,no,200,discovery overnight 2,2026-12-28,https://ai-explorer.io/en/profile/my-tools
 26,2026-12-31,"skip: paid-only listing now ($19, 本站为付费收录模式)",nav.jiamingai.cn,JiamingAI Nav,AI directory (CN),form,,https://nav.jiamingai.cn/submit,free,,,no,200,discovery overnight 2,,
-26,2026-12-31,todo,saashunt.net,SaaSHunt,software directory,login,,https://saashunt.net/submit,free,,,no,200,discovery overnight 2,,
+26,2026-12-31,"skip: paid only now (submit page says paid submission, Pro $19; no free plan offered)",saashunt.net,SaaSHunt,software directory,login,,https://saashunt.net/submit,free,,,no,200,discovery overnight 2,,
 26,2026-12-31,"skip: paid 100 CNY per listing, or free only for sites that add a reciprocal link first (link exchange); login required",8nav.com,8nav AI导航,AI directory (CN),login,,https://www.8nav.com/contribute,free,,,no,200,discovery overnight 2,,
-26,2026-12-31,todo,ai.0xnav.com,0xnav AI工具集,AI directory (CN),login,,https://ai.0xnav.com/contribute/,free,,,no,200,discovery overnight 2,,
+26,2026-12-31,"owner: password login (WordPress username/password only, no Google); contribute page requires login",ai.0xnav.com,0xnav AI工具集,AI directory (CN),login,,https://ai.0xnav.com/contribute/,free,,,no,200,discovery overnight 2,,
 26,2026-12-31,submitted,tigg.cc,tigg,product discovery (CN),login,,https://tigg.cc/submit,free,,,no,200,discovery overnight 2,2026-12-28,https://tigg.cc/zcptdm
-26,2026-12-31,todo,toolifyai.cn,ToolifyAI CN,AI directory (CN),form,,https://toolifyai.cn/submit,free,,,no,200,discovery overnight 2,,
+26,2026-12-31,owner: image captcha (验证码) required on submit form,toolifyai.cn,ToolifyAI CN,AI directory (CN),form,,https://toolifyai.cn/submit,free,,,no,200,discovery overnight 2,,
 26,2026-12-31,submitted,aitags.cn,AI标签页,AI directory (CN),form,,https://tally.so/r/31lEaL,free,,,no,200,discovery overnight 2,2026-12-28,
 26,2026-12-31,todo,ai.vocino.com,vocino AI Tools,AI directory,github PR,,https://github.com/vocino/ai-tools,free,,,no,200,discovery overnight 2,,
