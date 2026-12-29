@@ -49,6 +49,10 @@ on:
         description: "One-time: pull the full 16-month GSC history (true/false)"
         required: false
         default: "false"
+      post_burst:
+        description: "One-run allowance of posts to publish today (blank = the daily cap)"
+        required: false
+        default: ""
 
 concurrency:
   group: autoseo-state
@@ -272,6 +276,7 @@ jobs:
           # App Store Connect provider token for campaign links (public; a repo variable).
           AUTOSEO_APPSTORE_PT: ${{ vars.AUTOSEO_APPSTORE_PT }}
           AUTOSEO_PAUSE: ${{ vars.AUTOSEO_PAUSE }}
+          AUTOSEO_POST_BURST: ${{ github.event.inputs.post_burst }}
           DRY: ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
         run: |
           set -e
