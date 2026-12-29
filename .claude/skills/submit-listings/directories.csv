@@ -2046,3 +2046,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 22,2026-12-29,skip: network clone,bizlaunches.com,Biz Launches,launch platform,form,,https://bizlaunches.com/submit,,,,,,discovery 2026-12-29,,
 22,2026-12-29,skip: network clone,newbizlaunches.com,New Biz Launches,launch platform,form,,https://newbizlaunches.com/submit,,,,,,discovery 2026-12-29,,
 22,2026-12-29,skip: network clone,newproductlaunches.com,New Product Launches,launch platform,form,,https://newproductlaunches.com/submit,,,,,,discovery 2026-12-29,,
+22,2026-12-29,submitted,github.com/psanders/awesome-coffee,awesome-coffee,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/psanders/awesome-coffee/pull/9
+22,2026-12-29,submitted,github.com/ygit/swiftui,swiftui,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/ygit/swiftui/pull/56
+22,2026-12-29,submitted,github.com/mehmetkahya0/AI-Catalog,AI-Catalog,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/mehmetkahya0/AI-Catalog/pull/481
+22,2026-12-29,submitted,github.com/AI-Atlaas/AI-Atlaas,AI-Atlaas,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/AI-Atlaas/AI-Atlaas/pull/121
