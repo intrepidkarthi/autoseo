@@ -2008,7 +2008,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 22,2026-12-29,submitted,siftfox.com,SiftFox,software directory,login:google,,https://siftfox.com/submit,,,,,,discovery 2026-12-29,2026-12-28,https://siftfox.com/tool/dailyvox
 22,2026-12-29,"owner: free launch requires upvoting 5 other startups (""Support fellow makers - Required"") before submitting; not don",showstartup.com,ShowStartup,launch platform,form,,https://showstartup.com/submit,,,,,,discovery 2026-12-29,,
 22,2026-12-29,submitted,vanetools.com,VaneTools,AI directory,form,,https://vanetools.com/submit,,,,,,discovery 2026-12-29,2026-12-28,
-22,2026-12-29,todo,produk.co,Produk.co,launch platform,form,,https://produk.co/submit,,,,,,discovery 2026-12-29,,
+22,2026-12-29,owner: submit step 2 requires voting + writing a public comment (30+ chars) on another maker's product before Send; n,produk.co,Produk.co,launch platform,form,,https://produk.co/submit,,,,,,discovery 2026-12-29,,
 22,2026-12-29,skip: submissions paused (Submissions are paused for a moment. Try again later) on two attempts ~10 min apart; retry ano,curatetheinternet.com,Curate the Internet,curated web collection,form,,https://curatetheinternet.com/submit,,,,,,discovery 2026-12-29,,
 22,2026-12-29,skip: submit page now only shows a Promote on LaunchPedia (paid promotion) link; the free form is hidden on the page,launchpedia.co,LaunchPedia,launch resources,form,,https://launchpedia.co/submit/,,,,,,discovery 2026-12-29,,
 22,2026-12-29,todo,aicompare.to,AI Compare,AI directory,form,,https://aicompare.to/submit,,,,,,discovery 2026-12-29,,
@@ -2037,7 +2037,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 22,2026-12-29,submitted,aitoolindex.io,AI Tool Index,AI directory,form,,https://aitoolindex.io/submit,,,,,,discovery 2026-12-29,2026-12-28,
 22,2026-12-29,submitted,productrally.com,Product Rally,software directory,login:google,,https://productrally.com/submit,,,,,,discovery 2026-12-29,2026-12-28,
 22,2026-12-29,todo,product-tower.com,Product-Tower,launch platform,login:google,,https://www.product-tower.com/en/submit,,,,,,discovery 2026-12-29,,
-22,2026-12-29,todo,randomsaas.com,Random SaaS,software directory,login:google,,https://randomsaas.com/submit,,,,,,discovery 2026-12-29,,
+22,2026-12-29,"owner: form needs a Content field of min 200 words and a Total users number, neither covered by COPY.md; signed in wi",randomsaas.com,Random SaaS,software directory,login:google,,https://randomsaas.com/submit,,,,,,discovery 2026-12-29,,
 22,2026-12-29,owner: account,technologycounter.com,TechnologyCounter,software reviews,account,,https://vendor.technologycounter.com,,,,,,discovery 2026-12-29,,
 22,2026-12-29,todo,affirmostools.com,AffirmOS Tools,software directory,form,,https://affirmostools.com/submit/,,,,,,discovery 2026-12-29,,
 22,2026-12-29,owner: account,launchdir.com,LaunchDir,launch platform,account,,https://launchdir.com/dashboard/launches/new/,,,,,,discovery 2026-12-29,,
