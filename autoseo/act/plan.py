@@ -742,8 +742,10 @@ def _plan_translations(result: Planned, dry_run: bool) -> None:
             continue
         ledger.plan(ledger.Item(
             kind=ledger.Kind.TRANSLATE, title=f"/{c.lang}/blog/{c.slug}", body=md[:3000],
-            rationale=(f"/blog/{c.slug} had {c.impressions:.0f} impressions in "
-                       f"{localize.DAYS} days. Translated into {intl.LANGS[c.lang]['english']}: links, "
+            rationale=((f"/blog/{c.slug} is listed in state/{localize.PRIORITY_FILE}. "
+                        if c.first else f"/blog/{c.slug} had {c.impressions:.0f} impressions in "
+                        f"{localize.DAYS} days. ")
+                       + f"Translated into {intl.LANGS[c.lang]['english']}: links, "
                        f"numbers, headings and product names checked against the English; the "
                        f"English AI-ism rules do not apply to it."),
             meta={"slug": c.slug, "lang": c.lang, "markdown": md},

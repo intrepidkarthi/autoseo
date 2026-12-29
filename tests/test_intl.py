@@ -109,6 +109,34 @@ def test_every_language_of_the_strongest_page_comes_first(db):
     assert all(c.slug != "tiny" for c in found)
 
 
+def test_the_priority_file_goes_first_with_no_impressions_floor(db):
+    import datetime as dt
+
+    from autoseo.core.db import session
+    today = dt.date.today().isoformat()
+    with session() as conn:
+        conn.execute("INSERT INTO gsc_page_daily (date, page, clicks, impressions, position) "
+                     "VALUES (?,?,0,900,8)", (today, "https://getdailyvox.com/blog/big"))
+        conn.commit()
+    (db.parent / localize.PRIORITY_FILE).write_text(
+        "# German first for the dictation post\n"
+        "new-post de   # no impressions yet\n"
+        "/blog/done-post de,es\n"
+        "big it\n")
+    assert localize.priority() == [("new-post", ["de"]), ("done-post", ["de", "es"]),
+                                   ("big", ["it"])]
+    found = localize.candidates(done={("done-post", "de")})
+    assert [(c.slug, c.lang, c.first) for c in found[:3]] == [
+        ("new-post", "de", True), ("done-post", "es", True), ("big", "it", True)]
+    rest = [(c.slug, c.lang) for c in found[3:]]
+    assert rest == [("big", lg) for lg in intl.LANGS if lg != "it"]     # it is not repeated
+
+
+def test_no_priority_file_means_impressions_order(db):
+    assert localize.priority() == []
+    assert localize.candidates(first=[("x", ["de"])])[0].slug == "x"
+
+
 def test_planning_queues_two_a_run_and_skips_what_is_live(db, monkeypatch):
     from autoseo.act import ledger, plan, policy
     from autoseo.publish import site

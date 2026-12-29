@@ -1,0 +1,4 @@
+# English pages to translate before the impressions-ranked queue (read by autoseo/act/localize.py).
+# One per line: `slug` for every language, or `slug de,es` for some. A page that is not live yet
+# waits; one already translated is skipped. Translations still pass every check in localize.
+diary-app-you-dictate-to de   # written for the German "Tagebuch diktieren" queries, 29 Dec 2026

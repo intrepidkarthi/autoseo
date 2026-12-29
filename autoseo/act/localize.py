@@ -13,6 +13,13 @@ English copy gets, and it is stated in every ledger rationale rather than hidden
 
 Which articles: English blog posts by impressions over 90 days, best first, each one translated
 into all five languages before the next one starts, so the strongest pages lead in every market.
+
+The exception is `state/translate_first.txt`: pages named there go first, in file order, whatever
+their impressions. It exists for an English page written for another market (a post aimed at a
+German query has no English impressions to rank by). One line per page, `slug` for every language
+or `slug de,es` for some; `#` starts a comment. A line for a page that is not live yet waits, and a
+line already translated is skipped, so the file never needs cleaning up. The translation still goes
+through `compose` and every check in `problems`.
 """
 
 from __future__ import annotations
@@ -399,15 +406,47 @@ def _frontmatter(slug: str, lang: str, title: str, description: str, body: str) 
             f'meta_description: "{description.replace(chr(34), chr(39))}"\n---\n{body}\n')
 
 
+PRIORITY_FILE = "translate_first.txt"   # in the state directory
+
+
+def priority(path=None) -> list[tuple[str, list[str]]]:
+    """(slug, languages) from the priority file, in file order. Missing file: nothing."""
+    from pathlib import Path
+
+    from autoseo.core import db
+    # The file sits beside the database, so a test database brings its own.
+    path = Path(path) if path else db.settings.state_dir / PRIORITY_FILE
+    if not path.exists():
+        return []
+    out = []
+    for line in path.read_text().splitlines():
+        line = line.split("#", 1)[0].strip()
+        if not line:
+            continue
+        slug, _, langs = line.partition(" ")
+        slug = slug.strip("/").rsplit("/", 1)[-1]
+        wanted = [lg.strip() for lg in langs.replace(",", " ").split() if lg.strip()]
+        unknown = [lg for lg in wanted if lg not in LANGS]
+        if unknown:
+            log.warning("translate_first: %s: unknown language(s) %s", slug, ", ".join(unknown))
+        out.append((slug, [lg for lg in LANGS if lg in wanted] if wanted else list(LANGS)))
+    return out
+
+
 @dataclass
 class Candidate:
     slug: str
     lang: str
     impressions: float
+    first: bool = False           # named in the priority file
 
 
-def candidates(days: int = DAYS, done: set[tuple[str, str]] | None = None) -> list[Candidate]:
-    """(slug, lang) pairs, strongest English page first, every language of it before the next."""
+def candidates(days: int = DAYS, done: set[tuple[str, str]] | None = None,
+               first: list[tuple[str, list[str]]] | None = None) -> list[Candidate]:
+    """(slug, lang) pairs, strongest English page first, every language of it before the next.
+
+    Pages in the priority file (or `first`) lead, in its order, with no impressions floor.
+    """
     from autoseo.act import ledger
     from autoseo.core.db import session
 
@@ -420,8 +459,14 @@ def candidates(days: int = DAYS, done: set[tuple[str, str]] | None = None) -> li
                GROUP BY page HAVING imp >= ? ORDER BY imp DESC""",
             (start, MIN_IMPRESSIONS),
         ).fetchall()
-    done = done or set()
+    done = set(done or ())
+    first = priority() if first is None else first
     out = []
+    for slug, langs in first:
+        if slug in gone:
+            continue
+        out += [Candidate(slug, lg, 0.0, True) for lg in langs if (slug, lg) not in done]
+        done |= {(slug, lg) for lg in langs}
     for r in rows:
         slug = r["page"].rstrip("/").rsplit("/", 1)[-1]
         if slug in gone or "/page/" in r["page"] or slug == "blog":
