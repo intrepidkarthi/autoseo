@@ -12,6 +12,12 @@ Pick the variant that fits the field. Never stretch a short one or pad a long on
 | Website | `https://getdailyvox.com/?utm_source=<domain>&utm_medium=listing` |
 | Contact email | hello@getdailyvox.com |
 | Maker | Karthikeyan NG |
+| Based in | Bangalore, India |
+| Founded | January 2026 |
+| Team | 1 (solo, Karthikeyan NG) |
+| Funding | None, bootstrapped |
+| AI use | AI tools used for design work; not vibe coded |
+| Phone | Never give one |
 | Pricing | Free. No ads, no in-app purchases to mention. |
 | Platforms | iPhone, iPad, Android (13 or newer) |
 | Launched | March 2026 (iOS), October 2026 (Android) |
