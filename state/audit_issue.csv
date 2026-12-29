@@ -2,6 +2,7 @@ date,url,check_name,severity,detail
 2026-12-28,https://getdailyvox.com/,heading-skip,notice,h2 -> h4
 2026-12-28,https://getdailyvox.com/,image-missing-alt,notice,5 image(s)
 2026-12-28,https://getdailyvox.com/about,description-length,warning,161 chars (want 70-158)
+2026-12-29,https://getdailyvox.com/about,description-length,warning,183 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/about,heading-skip,notice,h2 -> h4
 2026-12-28,https://getdailyvox.com/about,image-missing-alt,notice,1 image(s)
 2026-12-28,https://getdailyvox.com/ai-journaling-app,image-missing-alt,notice,1 image(s)
@@ -186,6 +187,7 @@ date,url,check_name,severity,detail
 2026-12-28,https://getdailyvox.com/blog/your-journal-app-should-predict-not-just-record,description-length,warning,161 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/blog/your-journal-app-should-predict-not-just-record,image-missing-alt,notice,1 image(s)
 2026-12-28,https://getdailyvox.com/changelog,image-missing-alt,notice,1 image(s)
+2026-12-29,https://getdailyvox.com/compare,description-length,warning,178 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/compare,image-missing-alt,notice,1 image(s)
 2026-12-28,https://getdailyvox.com/compare,link-to-redirect,notice,/blog/best-journal-app-for-students -> /blog/best-offline-journal-app
 2026-12-28,https://getdailyvox.com/de,description-length,warning,161 chars (want 70-158)
@@ -195,6 +197,7 @@ date,url,check_name,severity,detail
 2026-12-28,https://getdailyvox.com/de/blog,thin-content,warning,62 words
 2026-12-28,https://getdailyvox.com/de/support,image-missing-alt,notice,2 image(s)
 2026-12-28,https://getdailyvox.com/demo,description-length,warning,190 chars (want 70-158)
+2026-12-29,https://getdailyvox.com/demo,description-length,warning,208 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/demo,heading-skip,notice,h2 -> h4
 2026-12-28,https://getdailyvox.com/demo,image-missing-alt,notice,1 image(s)
 2026-12-28,https://getdailyvox.com/demo,title-length,warning,69 chars (want 10-62)
@@ -211,6 +214,7 @@ date,url,check_name,severity,detail
 2026-12-28,https://getdailyvox.com/featured,heading-skip,notice,h2 -> h4
 2026-12-28,https://getdailyvox.com/featured,image-missing-alt,notice,133 image(s)
 2026-12-28,https://getdailyvox.com/for-students,description-length,warning,204 chars (want 70-158)
+2026-12-29,https://getdailyvox.com/for-students,description-length,warning,233 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/for-students,heading-skip,notice,h2 -> h4
 2026-12-28,https://getdailyvox.com/for-students,image-missing-alt,notice,1 image(s)
 2026-12-28,https://getdailyvox.com/for-students,link-to-redirect,notice,/blog/best-journal-app-for-anxiety -> /blog/best-offline-journal-app
