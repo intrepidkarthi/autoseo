@@ -2050,3 +2050,12 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 22,2026-12-29,submitted,github.com/ygit/swiftui,swiftui,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/ygit/swiftui/pull/56
 22,2026-12-29,submitted,github.com/mehmetkahya0/AI-Catalog,AI-Catalog,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/mehmetkahya0/AI-Catalog/pull/481
 22,2026-12-29,submitted,github.com/AI-Atlaas/AI-Atlaas,AI-Atlaas,,github PR,,,,,,,,gh search 2026-12-29,2026-12-29,https://github.com/AI-Atlaas/AI-Atlaas/pull/121
+23,2026-12-29,skip: backlink farm,backlinkdirs.com,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,skip: vibe-coded apps only,leanvibe.io,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,skip: vibe-coded apps only,vibetoyou.com,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,skip: free tier requires a visible backlink/badge on homepage or footer,shiporsleep.com,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,skip: free listing requires a visible submitby.ai badge on our website (else $4.99),submitby.ai,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,skip: free launch goes live only after badge verification on our site (else $19/mo),launchbear.co,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,"owner: required field ""Why did you build it?"" (maker story in own words, up to 1500 chars) not in COPY/FACTS; then co",postyourbuildideas.com,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,skip: free listing reviewed only once the SaaSRow badge is on our site (else $2 paid),saasrow.com,,,,,,,,,,,public dofollow list 2026-12-29,,
+23,2026-12-29,"owner: needs_email_verify — open the sign-in link sent to hello@getdailyvox.com (valid 15 min, sent ~now) in this Chr",pushmyproject.com,,,,,,,,,,,public dofollow list 2026-12-29,,
