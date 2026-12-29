@@ -1437,7 +1437,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 17,2027-01-07,skip: badge — free listing requires adding their badge and upvoting 3 products,listbulb.com,ListBulb,AI tools,,,https://listbulb.com/submit,free,no-rel-observed,64,,200,toast,,
 14,2027-01-04,skip: free plan requires badge verification (keep badge permanently),saastool.site,SaaSTool,software directory,,,https://saastool.site/submit,free,no-rel-observed,64,,200,toast,,
 12,2027-01-02,skip: free launch reviewed only after LaunchAF badge is verified on our site,launchaf.com,LaunchAF,launch board,,,https://launchaf.com/submit,free,no-rel-observed,62,,200,toast,,
-12,2027-01-02,skip: free listing only goes live after badge is installed on our site and verified; otherwise paid ($19+),launchbuck.com,LaunchBuck,launch board,,,https://launchbuck.com/submit,free,no-rel-observed,62,,200,toast,,
+12,2027-01-02,submitted,launchbuck.com,LaunchBuck,launch board,,,https://launchbuck.com/submit,free,no-rel-observed,62,,200,toast,2026-12-31,
 16,2027-01-06,skip: Only apps built with Lovable,lovableapp.org,Lovable App,startup directory,,,https://lovableapp.org/submit,free,no-rel-observed,62,,200,toast,,
 14,2027-01-04,skip: free path requires validated dofollow backlink; otherwise $9.99,justsimple.tools,JustSimple.tools,software directory,,,https://www.justsimple.tools/submit,free,no-rel-observed,61,,200,toast,,
 17,2027-01-07,owner: captcha (pre-screen),aitoolfame.com,AIToolFame,AI tools,,,https://aitoolfame.com/submit,free,no-rel-observed,60,,200,toast,,
