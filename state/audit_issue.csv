@@ -206,6 +206,7 @@ date,url,check_name,severity,detail
 2026-12-28,https://getdailyvox.com/es,image-missing-alt,notice,2 image(s)
 2026-12-28,https://getdailyvox.com/es/blog,description-length,warning,60 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/es/blog,thin-content,warning,53 words
+2026-12-29,https://getdailyvox.com/es/blog,thin-content,warning,92 words
 2026-12-28,https://getdailyvox.com/es/support,image-missing-alt,notice,2 image(s)
 2026-12-28,https://getdailyvox.com/facts,image-missing-alt,notice,1 image(s)
 2026-12-28,https://getdailyvox.com/facts,title-length,warning,81 chars (want 10-62)
@@ -224,6 +225,7 @@ date,url,check_name,severity,detail
 2026-12-28,https://getdailyvox.com/fr,heading-skip,notice,h2 -> h4
 2026-12-28,https://getdailyvox.com/fr,image-missing-alt,notice,2 image(s)
 2026-12-28,https://getdailyvox.com/fr/blog,thin-content,warning,53 words
+2026-12-29,https://getdailyvox.com/fr/blog,thin-content,warning,87 words
 2026-12-28,https://getdailyvox.com/fr/support,image-missing-alt,notice,2 image(s)
 2026-12-28,https://getdailyvox.com/glossary,description-length,warning,162 chars (want 70-158)
 2026-12-28,https://getdailyvox.com/glossary,heading-skip,notice,h1 -> h3
