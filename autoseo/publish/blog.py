@@ -29,7 +29,7 @@ import httpx
 from autoseo.compose.blog import Draft
 from autoseo.core.config import settings
 from autoseo.core.log import get_logger
-from autoseo.publish import agent_layer, blog_index, dates, entity, page, site, social
+from autoseo.publish import agent_layer, blog_index, dates, entity, page, site, social, video
 from autoseo.publish import sitemap as sitemaps
 from autoseo.publish.site import BASE_BRANCH
 
@@ -188,16 +188,21 @@ def render(changes: dict[str, str], day: dt.date | None = None) -> dict[str, str
             # hreflang has to be on every page of the set or Google drops it from all of them.
             if langs := intl.translated(slug):
                 doc = intl.with_also_in(intl.with_alternates(doc, slug, langs), slug, langs)
+            # Hand-added YouTube embeds (facade, its CSS and handler, the VideoObject JSON-LD) live
+            # only in the committed HTML; the renderer escapes raw HTML and has no video support,
+            # so they are lifted from the live page and put back, each part at most once.
+            page_path = f"{site_root}/public/blog/{slug}.html"
+            live_page = site.read_text(page_path)
+            doc = video.carry(live_page, doc)
             # Dates last, so nothing after it can rewrite the Article node and drop them. The
             # renderer emits none, and an undated post is what website/stamp_dates.py exists to
             # backfill; stamping here in its exact format leaves that script nothing to change.
             # Published is the frontmatter `date:`, else whatever the live page already claims,
             # else today (a first publish); modified is the day of this render.
-            page_path = f"{site_root}/public/blog/{slug}.html"
             today = (day or dt.date.today()).isoformat()
             fm_day = publish_day(changes[slug])
             published = (fm_day.isoformat() if fm_day else None) \
-                or dates.existing_published(site.read_text(page_path)) or today
+                or dates.existing_published(live_page) or today
             doc = dates.stamp(doc, published, max(published, today))
             files[page_path] = doc
         # `lastmod` is added to the renderer's output, and only the changed slugs get today's
