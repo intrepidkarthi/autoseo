@@ -489,3 +489,11 @@ date,check_name,n
 2026-12-29,orphan-page,1
 2026-12-29,thin-content,5
 2026-12-29,title-length,30
+2026-12-30,_pages,195
+2026-12-30,description-length,53
+2026-12-30,heading-skip,6
+2026-12-30,image-missing-alt,134
+2026-12-30,link-to-redirect,3
+2026-12-30,orphan-page,1
+2026-12-30,thin-content,5
+2026-12-30,title-length,30
