@@ -76,6 +76,11 @@ def body_to_html(body):
             h = ln[3:].strip()
             in_q = h.lower().startswith("question")
             html.append(f"<h2>{inline(h)}</h2>"); i += 1; continue
+        mh = re.match(r'^(#{3,4}) (.*)$', ln)
+        if mh:                             # H3 / H4 subheadings
+            flush_para(); flush_list()
+            lvl = len(mh.group(1))
+            html.append(f"<h{lvl}>{inline(mh.group(2).strip())}</h{lvl}>"); i += 1; continue
         mq = re.match(r'^\*\*(.+\?)\*\*$', ln)
         if in_q and mq:                    # FAQ question
             flush_para(); flush_list()
