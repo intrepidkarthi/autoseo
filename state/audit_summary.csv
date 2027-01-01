@@ -505,3 +505,11 @@ date,check_name,n
 2026-12-31,orphan-page,1
 2026-12-31,thin-content,5
 2026-12-31,title-length,30
+2027-01-01,_pages,203
+2027-01-01,description-length,54
+2027-01-01,heading-skip,6
+2027-01-01,image-missing-alt,135
+2027-01-01,link-to-redirect,3
+2027-01-01,orphan-page,1
+2027-01-01,thin-content,5
+2027-01-01,title-length,29
