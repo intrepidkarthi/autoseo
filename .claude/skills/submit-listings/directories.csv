@@ -192,7 +192,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 4,2026-12-25,"skip: free path requires a Featured-on badge/backlink on our site (pricing: premium $9.99 = no badge required, no 14-day",softwarera.com,,launch board,login:google,,https://softwarera.com/sign-in,free,dofollow,,,200,linkdr,,
 4,2026-12-25,draft: saved; free tier needs dofollow badge on homepage/footer (SubmitSaaS network),solvertools.com,,launch board,login:google,,https://solvertools.com/submit,free,mixed,,,200,linkdr+krsna,,
 4,2026-12-25,skip: SubmitSaaS-network template site (badge-required free tier) - excluded by owner policy,startupbenchmarks.com,,launch board,login:google,,https://startupbenchmarks.com/submit,free,unknown,,,200,linkdr+krsna,,
-4,2026-12-25,submitted,superpublic.org,,launch board,login:google,paid?,https://superpublic.org/login,free,dofollow,,,200,linkdr,2026-12-25,https://superpublic.org/tools/dailyvox
+4,2026-12-25,live,superpublic.org,,launch board,login:google,paid?,https://superpublic.org/login,free,dofollow,,,200,linkdr,2026-12-25,https://superpublic.org/tools/dailyvox
 4,2026-12-25,owner: captcha (pre-screen),toolfame.com,ToolFame,launch board,login:google,"captcha,paid?",https://toolfame.com/auth/login,free,unknown,,yes,200,linkdr+oiov+cmo+krsna+toast,,
 4,2026-12-25,skip: SubmitSaaS-network template site (listed in theapptools.com paid bundle),unitelist.com,,launch board,login:google,,https://unitelist.com/submit,free,mixed,,yes,200,linkdr+krsna,,
 4,2026-12-25,owner: password signup,sideprojects.net,,launch board,login:account,,https://sideprojects.net/login,free,unknown,,,200,linkdr+krsna+toast,,
@@ -1568,7 +1568,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 18,2027-01-08,skip: Free tier is badge-verified queue; otherwise paid,toolifynav.com,ToolifyNav,AI tools,,,https://toolifynav.com/submit,free,nofollow,31,,200,toast,,
 18,2027-01-08,skip: badge — placing their badge on our site is a mandatory condition for inclusion,ai-webcatalog.space,AI Webcatalog,AI tools,,,https://ai-webcatalog.space/ru/submit,free,nofollow,30,,200,toast,,
 13,2027-01-03,listed,indietorch.com,Indie Torch,launch board,,,https://indietorch.com/submit,free,nofollow,30,,200,toast,,
-13,2027-01-03,submitted,toolaunch.app,Toolaunch,launch board,,,https://toolaunch.app/submit,free,no-rel-observed,30,,200,toast,2026-12-25,https://toolaunch.app/product/dailyvox
+13,2027-01-03,live,toolaunch.app,Toolaunch,launch board,,,https://toolaunch.app/submit,free,nofollow,30,,200,toast,2026-12-25,https://toolaunch.app/product/dailyvox
 18,2027-01-08,skip: free tier requires badge backlink; else paid,aidirhub.com,AIDirHub,AI tools,,,https://aidirhub.com/submit,free,no-rel-observed,29,,200,toast,,
 13,2027-01-03,listed,launchvoid.com,LaunchVoid,launch board,,,https://www.launchvoid.com/submit,free,no-rel-observed,29,,200,toast,,
 13,2027-01-03,owner: captcha (pre-screen),lots.directory,LotsDirectory,launch board,,,https://lots.directory/submit,free,no-rel-observed,29,,200,toast,,
@@ -1579,7 +1579,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 13,2027-01-03,skip: badge — FAQ: 'Free submissions are saved privately as drafts until you add our small badge snippet'; no-badge free,productarena.net,ProductArena,launch board,,,null,free,no-rel-observed,28,,200,toast,,
 13,2027-01-03,skip: paid $9.90 per launch; free path implies backlink,productdirs.com,productdirs,launch board,,,https://productdirs.com/projects/submit,free,nofollow,28,,200,toast,,
 18,2027-01-08,"owner: Google asked to verify it is you with a passkey during sign-in; owner must complete Google sign-in, then submi",saasvault.pro,SaaSVault,AI tools,,,https://saasvault.pro/founder/submit,free,no-rel-observed,28,,200,toast,,
-16,2027-01-06,submitted,junkstartups.com,JunkStartups,startup directory,,,https://junkstartups.com/submit,free,no-rel-observed,27,,200,toast,2026-12-25,https://junkstartups.com/startups/dailyvox
+16,2027-01-06,live,junkstartups.com,JunkStartups,startup directory,,,https://junkstartups.com/submit,free,dofollow,27,,200,toast,2026-12-25,https://junkstartups.com/startups/dailyvox
 15,2027-01-05,skip: free listing requires SaaSRove badge + verified backlink on our site (sister site of LaunchRove),saasrove.com,SaaSRove,software directory,,,https://saasrove.com/submit,free,nofollow,27,,200,toast,,
 13,2027-01-03,skip: free launch requires visiting and upvoting 5 other launches (vote exchange),shipdesk.dev,ShipDesk.dev,launch board,,,https://shipdesk.dev/p/resourceshunt,free,no-rel-observed,27,,200,toast,,
 18,2027-01-08,skip: free plan requires their badge before publishing; otherwise paid,findings24.com,Findings24,AI tools,,,https://findings24.com/submit,free,nofollow,26,,200,toast,,
@@ -1691,7 +1691,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 18,2027-01-08,skip: AI agents only,aiagentslive.com,AI Agents Live,AI tools,,,https://aiagentslive.com/agents/submit/1,free,unknown,23,,200,toast,,
 18,2027-01-08,owner: captcha (pre-screen),bestaitools.online,BestAITools,AI tools,,,null,free,no-rel-observed,23,,200,toast,,
 13,2027-01-03,skip: badge — free launch requires the AppBoard banner on your site,appboard.pro,AppBoard.pro,launch board,,,https://appboard.pro/submit/,free,unknown,21,,200,toast,,
-13,2027-01-03,submitted,launchef.com,Launchef,launch board,,,https://launchef.com/submit,free,unknown,21,,200,toast,2026-12-25,https://launchef.com/products/dailyvox
+13,2027-01-03,live,launchef.com,Launchef,launch board,,,https://launchef.com/submit,free,nofollow,21,,200,toast,2026-12-25,https://launchef.com/products/dailyvox
 ,,skip: dead,upplaunch.com,UppLaunch,launch board,,,null,free,nofollow,20,,402,toast,,
 16,2027-01-06,submitted,betaneon.com,BetaNeon,startup directory,,,https://betaneon.com/submit,free,unknown,18,,200,toast,2026-12-25,https://betaneon.com/dashboard/products
 18,2027-01-08,owner: sign-in is Google (blocked by passkey prompt) or email+password; free tier unclear until signed in,launchaijam.com,LaunchAIJam,AI tools,,,https://launchaijam.com/posts/new,free,unknown,16,,200,toast,,
@@ -1736,7 +1736,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,owner: email+password account needed,thegreatapps.com,TheGreatApps,app directory,form,,https://www.thegreatapps.com/submit-apps,,,,,,discovery 2026-12-25,,
 19,2026-12-25,skip: paid only,appslisto.com,AppsListo,app review/directory,form,,https://amp2.wufoo.com/forms/rui13yh1m1vpy5,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,indie-apps.com,Indie Apps,indie iOS app directory,form,,https://indie-apps.com/list-your-app,,,,,,discovery 2026-12-25,2026-12-25,https://indie-apps.com/apps/dailyvox-voice-journal-diary-6760454642
-19,2026-12-25,submitted,findupapp.com,FindUpApp,iOS/Android app directory,form,,https://findupapp.com/submit,,,,,,discovery 2026-12-25,2026-12-25,https://findupapp.com/app/android/com.dailyvox.app
+19,2026-12-25,live,findupapp.com,FindUpApp,iOS/Android app directory,form,,https://findupapp.com/submit,,store-only,,,,discovery 2026-12-25,2026-12-25,https://findupapp.com/app/android/com.dailyvox.app
 19,2026-12-25,"owner: email magic-link sign-in only (no Google, no password) — owner must request link to hello@getdailyvox.com and ",udonboost.com,UdonBoost,indie Apple app directory,account,,https://udonboost.com/my-apps/add,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,nextrankhq.com,NextRankHQ App Directory,app directory,account,,https://nextrankhq.com/submit-app,,,,,,discovery 2026-12-25,2026-12-28,https://nextrankhq.com/apps/dailyvox
 19,2026-12-25,owner: needs 600+ word write-up and phone number,appedus.com,Appedus,app review site,form,,https://appedus.com/submit-app-for-review/,,,,,,discovery 2026-12-25,,
@@ -1747,11 +1747,11 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,"owner: Xiaomi GetApps publishing — needs Xiaomi Account + developer registration, then APK upload and version review",global.developer.mi.com,Xiaomi GetApps,alternative Android app store,account,,https://global.developer.mi.com/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,owner: password signup,developer.phonepeappstore.com,Indus Appstore,alternative Android app store (India),account,,https://developer.phonepeappstore.com/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,owner: visible Cloudflare 'Verify you are human' challenge on apkpure.com/login; also a store listing means distribut,developer.apkpure.com,APKPure Developer Console,Android app catalog,account,,https://developer.apkpure.com/,,,,,,discovery 2026-12-25,,
-19,2026-12-25,submitted,getindieapps.com,Get Indie Apps,indie iOS/Android app directory,form,,https://getindieapps.com/submit,,,,,,discovery 2026-12-25,2026-12-25,https://getindieapps.com/app/dailyvox-voice-journal-diary
+19,2026-12-25,live,getindieapps.com,Get Indie Apps,indie iOS/Android app directory,form,,https://getindieapps.com/submit,,store-only,,,,discovery 2026-12-25,2026-12-25,https://getindieapps.com/app/dailyvox-voice-journal-diary
 19,2026-12-25,submitted,offline.directory,Offline Directory,offline-ready apps catalogue,form,,https://offline.directory/submit,,,,,,discovery 2026-12-25,2026-12-25,
 19,2026-12-25,skip: form broken,appcomrade.com,App Comrade,app review site,form,,https://appcomrade.com/submit-app,,,,,,discovery 2026-12-25,,
 19,2026-12-25,"owner: draft saved, not published — Publish requires trying another listed app and posting a 50+ char feedback commen",truelaunch.app,TrueLaunch,app & game launch board,account,,https://truelaunch.app/submit,,,,,,discovery 2026-12-25,,
-19,2026-12-25,submitted,toprankedapps.com,Top Ranked Apps,app ranking/discovery site,login:google,,https://toprankedapps.com/suggest,,,,,,discovery 2026-12-25,2026-12-25,https://toprankedapps.com/cool-apps/1051-dailyvox
+19,2026-12-25,live,toprankedapps.com,Top Ranked Apps,app ranking/discovery site,login:google,,https://toprankedapps.com/suggest,,store-only,,,,discovery 2026-12-25,2026-12-25,https://toprankedapps.com/cool-apps/1051-dailyvox
 19,2026-12-25,submitted,firfun.com,firfun,indie apps/games directory,form,,https://firfun.com/submit,,,,,,discovery 2026-12-25,2026-12-25,
 19,2026-12-25,owner: password signup,accessibleandroid.com,Accessible Android,accessibility app directory (Android),account,,https://accessibleandroid.com/submit-content/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,skip: site unreachable,reports.exodus-privacy.eu.org,Exodus Privacy report,Android privacy audit listing,form,,https://reports.exodus-privacy.eu.org/en/analysis/submit/,,,,,,discovery 2026-12-25,,
@@ -1759,7 +1759,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,submitted,mindscout.net,MindScout,self-care/journaling app directory,account,,https://mindscout.net/submit-project,,,,,,discovery 2026-12-25,2026-12-28,https://mindscout.net/submit-project/submitted?id=236
 19,2026-12-25,todo,heypsych.com,HeyPsych,mental health tools directory,email,,https://heypsych.com/tools/list-your-tool,,,,,,discovery 2026-12-25,,
 19,2026-12-25,"skip: unconfirmed, page crashed after submit",finderslist.com,FindersList,curated tools directory (has mental health apps list),form,,https://www.finderslist.com/submit,,,,,,discovery 2026-12-25,,
-19,2026-12-25,submitted,justbidder.com,JustBidder,product discovery board,form,,https://www.justbidder.com/submit,,,,,,discovery 2026-12-25,2026-12-25,https://www.justbidder.com/listing/2390f5d3-6e45-46a4-8a29-b810320895cd
+19,2026-12-25,live,justbidder.com,JustBidder,product discovery board,form,,https://www.justbidder.com/submit,,store-only,,,,discovery 2026-12-25,2026-12-25,https://www.justbidder.com/listing/2390f5d3-6e45-46a4-8a29-b810320895cd
 19,2026-12-25,owner: free launch requires visiting and upvoting 3 other launches before submit (vote exchange); not submitted,greateststartups.com,GreatestStartups,launch board,account,,https://greateststartups.com/submit,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,ethical.net,Ethical.net,ethical alternatives directory,form,,https://ethical.net/suggest-an-alternative/,,,,,,discovery 2026-12-25,2026-12-25,
 19,2026-12-25,owner: Google sign-in (passkey screen),appreviews.dpoisn.com,App Reviews by DPoisn,Android app review site,login:google,,https://appreviews.dpoisn.com/,,,,,,discovery 2026-12-25,,
@@ -1774,7 +1774,7 @@ batch,planned,state,domain,name,category,method,flags,submit_url,price,link,dr,n
 19,2026-12-25,owner: App Store featuring nomination is filed inside the Apple Developer account / App Store Connect (Apple ID with ,developer.apple.com,App Store Featuring Nominations,App Store editorial nomination,account,,https://developer.apple.com/app-store/getting-featured/,,,,,,discovery 2026-12-25,,
 19,2026-12-25,skip: already listed (Mood section); repo has pull requests disabled,github.com/woop/awesome-quantified-self,awesome-quantified-self,awesome list,github PR,,https://github.com/woop/awesome-quantified-self/blob/master/contributing.md,,,,,,discovery 2026-12-25,,
 19,2026-12-25,submitted,github.com/gendotnew/ios-apps,Awesome iOS apps (gendotnew),awesome list,github PR,,https://github.com/gendotnew/ios-apps/blob/master/contributing.md,,,,,,discovery 2026-12-25,2026-12-25,https://github.com/gendotnew/ios-apps/pull/66
-19,2026-12-25,submitted,github.com/alantriesagain/awesome-local-first,awesome-local-first (alantriesagain),awesome list,github PR,,https://github.com/alantriesagain/awesome-local-first/blob/main/CONTRIBUTING.md,,,,,,discovery 2026-12-25,2026-12-25,https://github.com/alantriesagain/awesome-local-first/pull/212
+19,2026-12-25,live,github.com/alantriesagain/awesome-local-first,awesome-local-first (alantriesagain),awesome list,github PR,,https://github.com/alantriesagain/awesome-local-first/blob/main/CONTRIBUTING.md,,nofollow,,,,discovery 2026-12-25,2026-12-25,https://github.com/alantriesagain/awesome-local-first
 19,2026-12-25,skip: already listed in MOBILE.md (PR #105 merged),github.com/axorax/awesome-free-apps,awesome-free-apps (Axorax),awesome list,github PR,,https://github.com/Axorax/awesome-free-apps/blob/main/contributing.md,,,,,,discovery 2026-12-25,,
 19,2026-12-25,todo,github.com/lissy93/awesome-privacy,Awesome Privacy (Lissy93),awesome list,github PR,,https://github.com/Lissy93/awesome-privacy/blob/main/.github/CONTRIBUTING.md,,,,,,discovery 2026-12-25,,
 19,2026-12-25,todo,github.com/paulaime/awesome-privacy,awesome-privacy (paulaime),awesome list,github PR,,https://github.com/paulaime/awesome-privacy,,,,,,discovery 2026-12-25,,
