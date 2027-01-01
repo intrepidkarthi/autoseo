@@ -64,7 +64,6 @@ date,url,check_name,severity,detail
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-otter,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-penzu,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-reflection,description-length,warning,160 chars (want 70-158)
-2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-reflection,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-reflectly,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-rosebud,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-speakwise,description-length,warning,159 chars (want 70-158)
@@ -76,6 +75,7 @@ date,url,check_name,severity,detail
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-voicescriber,description-length,warning,162 chars (want 70-158)
 2027-01-01,https://getdailyvox.com/blog/dailyvox-vs-voicescriber,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/dazie-vs-day-one-for-talking,description-length,warning,159 chars (want 70-158)
+2027-01-01,https://getdailyvox.com/blog/diary-app-with-lock,title-length,warning,66 chars (want 10-62)
 2027-01-01,https://getdailyvox.com/blog/digital-clone-personal-use,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/blog/digital-clone-personal-use,title-length,warning,66 chars (want 10-62)
 2027-01-01,https://getdailyvox.com/blog/digital-journal-apps-market,image-missing-alt,notice,1 image(s)
@@ -184,13 +184,13 @@ date,url,check_name,severity,detail
 2027-01-01,https://getdailyvox.com/demo,title-length,warning,69 chars (want 10-62)
 2027-01-01,https://getdailyvox.com/es,image-missing-alt,notice,2 image(s)
 2027-01-01,https://getdailyvox.com/es/blog,description-length,warning,60 chars (want 70-158)
-2027-01-01,https://getdailyvox.com/es/blog,thin-content,warning,92 words
+2027-01-01,https://getdailyvox.com/es/blog,thin-content,warning,130 words
 2027-01-01,https://getdailyvox.com/es/support,image-missing-alt,notice,2 image(s)
 2027-01-01,https://getdailyvox.com/facts,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/facts,title-length,warning,81 chars (want 10-62)
 2027-01-01,https://getdailyvox.com/faq,description-length,warning,162 chars (want 70-158)
 2027-01-01,https://getdailyvox.com/faq,image-missing-alt,notice,1 image(s)
-2027-01-01,https://getdailyvox.com/featured,image-missing-alt,notice,133 image(s)
+2027-01-01,https://getdailyvox.com/featured,image-missing-alt,notice,142 image(s)
 2027-01-01,https://getdailyvox.com/for-students,description-length,warning,233 chars (want 70-158)
 2027-01-01,https://getdailyvox.com/for-students,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/for-students,link-to-redirect,notice,/blog/best-journal-app-for-anxiety -> /blog/best-offline-journal-app
@@ -204,7 +204,7 @@ date,url,check_name,severity,detail
 2027-01-01,https://getdailyvox.com/glossary,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/it,image-missing-alt,notice,2 image(s)
 2027-01-01,https://getdailyvox.com/it/blog,description-length,warning,54 chars (want 70-158)
-2027-01-01,https://getdailyvox.com/it/blog,thin-content,warning,87 words
+2027-01-01,https://getdailyvox.com/it/blog,thin-content,warning,122 words
 2027-01-01,https://getdailyvox.com/it/support,image-missing-alt,notice,2 image(s)
 2027-01-01,https://getdailyvox.com/personal-digital-twin,image-missing-alt,notice,1 image(s)
 2027-01-01,https://getdailyvox.com/privacy,image-missing-alt,notice,1 image(s)
